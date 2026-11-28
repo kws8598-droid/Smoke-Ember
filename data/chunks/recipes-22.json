@@ -11405,8 +11405,7 @@
       {
         "group": "The ham",
         "items": [
-          "1 bone-in spiral-cut half ham, pre-smoked (7–9 lb)",
-          "Honey mustard, for a thin coat"
+          "1 bone-in spiral-cut half ham, pre-smoked (7–9 lb)"
         ]
       },
       {
@@ -11432,9 +11431,9 @@
         "label": "Prep the ham"
       },
       {
-        "hint": "Thin coat of honey mustard; thermometer kept off the bone.",
+        "hint": "Thermometer kept off the bone.",
         "id": "binder",
-        "label": "Binder and temp check"
+        "label": "Temp check"
       },
       {
         "hint": "Pit at 275°F over pecan with a little cherry; spritz every 20 minutes once the bark sets up.",
@@ -11483,8 +11482,8 @@
         "title": "Prep the ham"
       },
       {
-        "body": "Give the outside a thin coat of honey mustard. Check the temp with whatever thermometer you've got — no fancy leave-in probe needed, most folks don't have one — and keep it out of the bone, or it'll read false.",
-        "title": "Binder and temp check"
+        "title": "Temp check",
+        "body": "Check the temp with whatever thermometer you’ve got — no fancy leave-in probe needed, most folks don’t have one — and keep it out of the bone, or it’ll read false."
       },
       {
         "body": "275°F over pecan with a little cherry — apple if you want it lighter. Spritz with cherry Dr Pepper every 20 minutes once the bark sets up, on all sides. The sugars build the bark and caramelize.",
