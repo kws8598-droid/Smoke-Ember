@@ -16634,5 +16634,232 @@
     "summary": "Fresh cranberries soaked in a simple syrup with a little orange zest, then rolled in sugar till they sparkle like frost — a sweet-tart Christmas garnish and snack.",
     "title": "Ember Christmas Cranberries",
     "wood": "Pantry"
+  },
+  {
+    "difficulty": "weeknight",
+    "finish": "Chocolate set, each square crowned with a pecan half",
+    "hours": {
+      "max": 1.5,
+      "min": 1
+    },
+    "image": "/images/ember-chocolate-pecan-caramels.jpg",
+    "ingredients": [
+      {
+        "group": "The caramels",
+        "items": [
+          "1 cup butter",
+          "2 1/4 cups sugar",
+          "1 cup light corn syrup",
+          "1 (14-ounce) can sweetened condensed milk",
+          "2 cups chopped pecans",
+          "1 1/2 tsp vanilla"
+        ]
+      },
+      {
+        "group": "The chocolate dip",
+        "items": [
+          "1 cup semisweet chocolate chips",
+          "1 Tbsp shortening",
+          "64 pecan halves, for the tops"
+        ]
+      }
+    ],
+    "pitTemp": "Stovetop to 244°F, then chill",
+    "proTips": [
+      {
+        "text": "Don't scrape the saucepan when pouring — that's how grit gets in.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "A candy thermometer is the call here: 244°F firm-ball is the set point, not a time.",
+        "voice": "Kelly"
+      }
+    ],
+    "protein": "desserts",
+    "region": "backyard",
+    "school": null,
+    "servings": "64 pieces",
+    "slug": "ember-chocolate-pecan-caramels",
+    "steps": [
+      {
+        "body": "Line a 13x9 pan with foil and grease it.",
+        "title": "Line the pan"
+      },
+      {
+        "body": "Cook the butter, sugar, corn syrup, and sweetened condensed milk together over medium heat, stirring, until a candy thermometer hits 244°F — firm-ball stage.",
+        "title": "Cook the caramel"
+      },
+      {
+        "body": "Off the heat, stir in the chopped pecans and vanilla. Pour into the pan (don't scrape the saucepan) and chill until firm.",
+        "title": "Add pecans and vanilla"
+      },
+      {
+        "body": "Lift out of the pan and cut into 64 pieces.",
+        "title": "Cut"
+      },
+      {
+        "body": "Dip each piece in the melted chocolate chips and shortening, set on waxed paper, and chill until set. Top each with a pecan half.",
+        "title": "Dip"
+      }
+    ],
+    "story": "Taste of Home's Christmas Chocolate Pecan Caramels, as Kelly found it. Written up as found; Kelly hasn't baked it yet.",
+    "summary": "Pecan caramel cut into squares and dipped in chocolate, a pecan half on top of each — made like a pan of upside-down bars, tastes like pecan caramel turtles.",
+    "title": "Ember Chocolate Pecan Caramels",
+    "wood": "Pantry"
+  },
+  {
+    "difficulty": "weeknight",
+    "finish": "Glossy buttered rum coat, set firm — tastes like Butter Rum Lifesavers",
+    "hours": {
+      "max": 0.25,
+      "min": 0.15
+    },
+    "image": "/images/ember-butter-rum-setting-glaze.jpg",
+    "ingredients": [
+      {
+        "group": "The glaze",
+        "items": [
+          "1/2 cup white sugar",
+          "1/2 cup dark rum, or 2 tsp imitation rum",
+          "8 Tbsp unsalted butter (1 full stick)",
+          "1 tsp vanilla extract",
+          "Pinch kosher salt"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "hint": "Sugar, rum, butter, vanilla, and salt in the pan.",
+        "id": "mix",
+        "label": "Mixed"
+      },
+      {
+        "hint": "Glaze simmered to 225–230°F.",
+        "id": "simmer",
+        "label": "Simmered to 225°F"
+      },
+      {
+        "hint": "Glaze brushed on at about 120°F.",
+        "id": "brushed",
+        "label": "Brushed on"
+      },
+      {
+        "hint": "Hot finish set the glaze into a glossy coat.",
+        "id": "set",
+        "label": "Set glossy"
+      }
+    ],
+    "pitTemp": "Simmer",
+    "proTips": [
+      {
+        "text": "White sugar sets a harder crust than brown — that's why it's in this glaze instead of brown sugar.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Imitation rum is strong stuff — 2 teaspoons is enough. Don't use half a cup of it.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "No-alcohol version: use the 2 tsp imitation rum instead of dark rum. Rum extract works too, 1–2 tsp in place of the rum.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Don't spritz right before glazing — wet skin keeps the glaze from setting.",
+        "voice": "Bruno"
+      }
+    ],
+    "protein": "sauces",
+    "region": "southern",
+    "school": null,
+    "servings": "About 1 cup",
+    "slug": "ember-butter-rum-setting-glaze",
+    "steps": [
+      {
+        "body": "Stir the white sugar, dark rum (or imitation rum), butter, vanilla, and salt together in a small saucepan over medium heat.",
+        "title": "Stir it together"
+      },
+      {
+        "body": "Bring it to a simmer and let it bubble, stirring every couple of minutes, until it hits 225–230°F on the thermometer — same as the Cherry Dr Pepper glaze. It will thicken and set as it cools, so pull it off the heat and keep it warm.",
+        "title": "Simmer to 225°F"
+      },
+      {
+        "body": "Brush the glaze over the meat when it is at about 120°F inside, working it into the cuts and slices. Finish hot at 325–350°F so the glaze sets into a glossy coat — watch it close, sugar goes from perfect to burnt in seconds. Give it a second coat if you want it thicker.",
+        "title": "Brush it on and set it"
+      }
+    ],
+    "story": "This one started with a candy — Butter Rum Lifesavers — and a question: could a glaze taste like that and still set up the way the Cherry Dr Pepper glaze does? White sugar so it sets hard and clean, dark rum or a couple teaspoons of imitation rum, a full stick of butter, and vanilla, simmered to 225–230°F. Brush it on at 120°F, finish it hot, and it sets into a glossy coat. It is not the warm pour-over butter rum glaze already on the app — that one stays soft and gets spooned over sliced meat. This one is built to set, so you can put it on whatever you like.",
+    "summary": "A buttered rum glaze that tastes like Butter Rum Lifesavers and sets firm — simmered to 225°F so it firms up on ham, turkey, or whatever you brush it on, the way the Cherry Dr Pepper glaze does.",
+    "title": "Ember Butter Rum Setting Glaze",
+    "wood": "Pantry"
+  },
+  {
+    "difficulty": "weeknight",
+    "finish": "Golden streusel top, toothpick clean",
+    "hours": {
+      "max": 1.25,
+      "min": 1
+    },
+    "image": "/images/blueberry-coffee-cake.jpg",
+    "ingredients": [
+      {
+        "group": "The cake",
+        "items": [
+          "1 cup sugar",
+          "1 3/4 cups flour",
+          "2 tsp baking powder",
+          "5 Tbsp butter, softened",
+          "1 egg",
+          "1/2 cup light cream or milk",
+          "1 to 2 cups blueberries, fresh or frozen"
+        ]
+      },
+      {
+        "group": "The streusel",
+        "items": [
+          "1/2 cup packed brown sugar",
+          "1/3 cup flour",
+          "1/4 cup butter, softened",
+          "1 tsp cinnamon"
+        ]
+      }
+    ],
+    "pitTemp": "350°F",
+    "proTips": [
+      {
+        "text": "Frozen blueberries go in without thawing — just add 5 minutes to the bake.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "Don't over-stir once the berries are in — gentle keeps them whole.",
+        "voice": "Kelly"
+      }
+    ],
+    "protein": "desserts",
+    "region": "backyard",
+    "school": null,
+    "servings": "8",
+    "slug": "blueberry-coffee-cake",
+    "steps": [
+      {
+        "body": "Combine the sugar, flour, and baking powder. Cut in the butter until the mixture resembles cornmeal. Beat the egg, combine with the cream or milk, and add to the batter. Stir until combined.",
+        "title": "Mix the batter"
+      },
+      {
+        "body": "Gently stir in the blueberries, then spoon the batter into a greased 8-inch pan. If using frozen blueberries, they can go in without thawing — just add 5 minutes to the bake.",
+        "title": "Fold in the berries"
+      },
+      {
+        "body": "Cut the butter into the brown sugar, flour, and cinnamon, then sprinkle the streusel over the cake.",
+        "title": "Top with streusel"
+      },
+      {
+        "body": "Bake at 350°F for 50 minutes, or until a toothpick comes out clean.",
+        "title": "Bake"
+      }
+    ],
+    "story": "From a page in Carla's family German cookbook — Emily Kratzwald Mayberry's Blueberry Coffee Cake. Carla went with her Great Granny and Great Aunt Emily to pick blueberries one summer in Forkland. Even though she was ready to go home after ten minutes, she stayed and helped pick thirteen and a half pounds of fresh blueberries.",
+    "summary": "A blueberry coffee cake from Carla's family German cookbook — tender crumb, berries all through it, cinnamon streusel on top.",
+    "title": "Blueberry Coffee Cake",
+    "wood": "Pantry"
   }
 ]
