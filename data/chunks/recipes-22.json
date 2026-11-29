@@ -16576,5 +16576,63 @@
     "summary": "Leftover holiday turkey on sweet rolls with a sweet-tart cranberry orange sauce, garlic Dijon herb butter, and melty Swiss cheese.",
     "title": "Ember Cranberry Orange Turkey Sliders",
     "wood": "Pantry"
+  },
+  {
+    "difficulty": "weeknight",
+    "finish": "Sparkling sugar coat, dry and crisp",
+    "hours": {
+      "max": 2.5,
+      "min": 2
+    },
+    "image": "/images/ember-christmas-cranberries.jpg",
+    "ingredients": [
+      {
+        "group": "The cranberries",
+        "items": [
+          "3 cups fresh cranberries, rinsed and dried",
+          "1 1/2 cups granulated sugar, divided",
+          "1/2 cup water",
+          "1 tsp orange zest"
+        ]
+      }
+    ],
+    "pitTemp": "Stovetop",
+    "proTips": [
+      {
+        "text": "Use fresh cranberries, not frozen — frozen berries don't coat evenly and come out shriveled.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "Don't pour boiling syrup over the berries — they'll pop and split. Let it simmer, then coat.",
+        "voice": "Kelly"
+      }
+    ],
+    "protein": "desserts",
+    "region": "backyard",
+    "school": null,
+    "servings": "12",
+    "slug": "ember-christmas-cranberries",
+    "steps": [
+      {
+        "body": "In a medium saucepan, combine 1/2 cup water, 1/2 cup sugar, and the orange zest. Bring to a simmer over low heat and let it simmer 3 minutes, till the sugar has dissolved.",
+        "title": "Simmer the syrup"
+      },
+      {
+        "body": "Stir in the cranberries to fully coat in the syrup, then remove from the heat and stir 1 minute more.",
+        "title": "Coat the berries"
+      },
+      {
+        "body": "Lift the cranberries out with a slotted spoon and spread them on a parchment-lined baking sheet or a rack. Let them dry out for 1 hour — they'll be sticky, not dry, at this point.",
+        "title": "Dry them out"
+      },
+      {
+        "body": "Roll the cranberries in batches in the remaining 1 cup sugar till they're coated all over. Spread them back out and let them dry at least 1 hour more, till the sugar shell feels dry and crisp.",
+        "title": "Roll in sugar"
+      }
+    ],
+    "story": "Natasha's Kitchen's top-rated sugared cranberries — 5 stars from 130 cooks — with a little orange zest stirred into the syrup, Kelly's touch. Kelly hasn't cooked this one yet.",
+    "summary": "Fresh cranberries soaked in a simple syrup with a little orange zest, then rolled in sugar till they sparkle like frost — a sweet-tart Christmas garnish and snack.",
+    "title": "Ember Christmas Cranberries",
+    "wood": "Pantry"
   }
 ]
