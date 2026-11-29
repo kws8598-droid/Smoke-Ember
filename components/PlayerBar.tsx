@@ -14,6 +14,13 @@ const BLUEGRASS_PICKS = [
   { title: "You'll Never Leave Harlan Alive", artist: "Patty Loveless", id: "MjFcllICjUc" },
 ];
 
+// 432Hz Christmas music (YouTube embed, tap-to-play — costs the site nothing).
+const CHRISTMAS_432 = {
+  title: "Christmas Carols Vol. 1 (432Hz)",
+  artist: "William Poetic Solace",
+  id: "F_SCcvQxPKo",
+};
+
 // A single persistent player that lives in the site layout, so it keeps
 // playing while you click between pages (the layout does not remount on
 // in-app navigation). The picks panel is collapsed with height 0, never
@@ -57,8 +64,6 @@ export default function PlayerBar() {
 
   return (
     <div className="fixed inset-x-0 bottom-0 z-50 print:hidden">
-      
-      
       <div className={`mx-auto max-w-6xl px-4 ${picksOpen ? "" : "h-0 overflow-hidden"}`}>
         <div className="rounded-t-2xl border border-white/10 border-b-0 bg-bark">
           <iframe
@@ -105,9 +110,6 @@ export default function PlayerBar() {
               {radioPlaying && currentStream === CHRISTMAS_STREAM ? "❚❚ Christmas Classics" : "▶ Christmas Classics"}
             </button>
           )}
-          
-          
-          
           <button
             type="button"
             onClick={() => {
@@ -119,6 +121,21 @@ export default function PlayerBar() {
           >
             Bluegrass Picks {picksOpen ? "▲" : "▼"}
           </button>
+          {showChristmas && (
+            <button
+              type="button"
+              onClick={() => {
+                track("play_pick", { song: CHRISTMAS_432.title, artist: CHRISTMAS_432.artist });
+                setPicksAutoplay(true);
+                setCurrentPick(CHRISTMAS_432);
+                setPicksOpen(true);
+              }}
+              aria-label={`Play ${CHRISTMAS_432.title} by ${CHRISTMAS_432.artist}`}
+              className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm text-parchment hover:text-cream"
+            >
+              🎄 432Hz Christmas
+            </button>
+          )}
           <span className="text-xs text-subtle">Streams from the stations — costs the site nothing.</span>
         </div>
       </div>
