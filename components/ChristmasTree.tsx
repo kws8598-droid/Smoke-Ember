@@ -1,8 +1,11 @@
-// Kelly's Christmas tree video standing in the snowy backdrop behind the
-// homepage content — a real snowy tree on a hillside out in the country,
-// lights twinkling, with our falling snow over it. Muted autoplay loop,
-// about 1 MB. The GIF it replaced is still in public/images if we ever
-// want it back.
+// Kelly's Christmas tree video as a full-width band at the top of the
+// snowy homepage section — a real snowy tree on a hillside out in the
+// country, lights twinkling, with our falling snow over it. Muted autoplay
+// loop, about 1 MB. The video spans the whole screen left to right (the
+// whole 16:9 frame on phones; cropped top and bottom on wide screens so
+// the band stays a sane height). No blend or blur — the old blend washed
+// it out into a blue block. The GIF it replaced is still in public/images
+// if we ever want it back.
 const FLAKES: Array<[number, number, number, number]> = [
   [6, 4, 13, 0], [12, 3, 11, 2.5], [18, 5, 15, 1], [24, 3, 10, 4],
   [30, 4, 14, 0.5], [36, 6, 16, 3], [42, 3, 11, 1.5], [48, 4, 12, 5],
@@ -13,7 +16,7 @@ const FLAKES: Array<[number, number, number, number]> = [
 
 export default function ChristmasTree() {
   return (
-    <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 flex justify-center overflow-hidden">
+    <div aria-hidden className="pointer-events-none relative w-full overflow-hidden">
       <style>{`
         @keyframes ember-snow {
           0% { top: -2%; opacity: 0; }
@@ -25,14 +28,14 @@ export default function ChristmasTree() {
           .ember-flake { animation: none !important; opacity: 1 !important; }
         }
       `}</style>
-      <div className="relative h-[700px] w-[min(115vw,680px)] shrink-0">
+      <div className="relative aspect-video max-h-[480px] w-full">
         <video
           src="/images/christmas-tree.mp4"
           autoPlay
           muted
           loop
           playsInline
-          className="absolute inset-0 h-full w-full object-cover mix-blend-screen blur-[3px]"
+          className="absolute inset-0 h-full w-full object-cover"
         />
         {FLAKES.map(([left, size, duration, delay], i) => (
           <span
