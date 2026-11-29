@@ -15137,5 +15137,617 @@
     "pitTemp": "Oven 375°F",
     "finish": "Golden, brie melted through, cranberry in every pull",
     "school": null
+  },
+  {
+    "title": "Ember Honey Baked Ham",
+    "slug": "ember-honey-baked-ham",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 2,
+      "max": 2.5
+    },
+    "servings": "10–12",
+    "wood": "Apple or cherry",
+    "summary": "A fully cooked spiral ham warmed through on the pit at 250°F, brushed with honey butter and coated in a sugar-and-spice mix that caramelizes into the crackly crust of the HoneyBaked Ham company kind.",
+    "story": "Christmas dinner wants a centerpiece, and a honey baked ham is the easiest one there is. The ham comes already cooked, so all you're doing is warming it through on the pit and building the crust on it — honey butter brushed into every slice, then a sugar and spice mix patted on top and finished hot until it bubbles into a crackly caramel coat, just like the HoneyBaked Ham store kind. It feeds a crowd, the leftovers keep for days, and the bone makes soup after.",
+    "ingredients": [
+      {
+        "group": "The ham",
+        "items": [
+          "1 fully cooked bone-in spiral ham, 8–10 lb"
+        ]
+      },
+      {
+        "group": "The honey butter",
+        "items": [
+          "2 Tbsp unsalted butter, melted",
+          "3 Tbsp honey"
+        ]
+      },
+      {
+        "group": "The sugar and spice mix",
+        "items": [
+          "1 1/2 cups granulated sugar",
+          "1/2 tsp seasoned salt",
+          "1/2 tsp onion powder",
+          "1/2 tsp ground cinnamon",
+          "1/2 tsp ground nutmeg",
+          "1/4 tsp ground ginger",
+          "1/4 tsp ground cloves",
+          "1/4 tsp paprika",
+          "1/8 tsp allspice"
+        ]
+      },
+      {
+        "group": "The finishing glaze",
+        "items": [
+          "3 Tbsp ham drippings or water"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cold ham straight on the pit",
+        "body": "Get the pit running at 250°F indirect, with one or two chunks of apple or cherry wood on at the start. Take the ham out of the fridge, take off the packaging, and put it straight on the grate cut-side down — no room-temp wait, cold meat takes the smoke better. Push the thermometer probe into the thickest part of the ham."
+      },
+      {
+        "title": "Mix the sugar and spice",
+        "body": "While the ham warms, stir together the sugar, seasoned salt, onion powder, cinnamon, nutmeg, ginger, cloves, paprika, and allspice in a small bowl. In another small bowl, whisk the melted butter and honey together."
+      },
+      {
+        "title": "Warm it through, then brush the honey butter",
+        "body": "Let the ham ride at 250°F, about 15 minutes per pound (roughly 2 to 2.5 hours for an 8–10 lb ham), until it's warmed through to about 120°F inside. Brush the honey butter all over the ham, working it down between the spiral slices."
+      },
+      {
+        "title": "Pat on half the sugar mix, hot finish",
+        "body": "Turn the pit up to 325–350°F. Pat half the sugar and spice mix over the top of the ham. Let it ride until the sugar bubbles and caramelizes into a crust — watch it close, sugar goes from perfect to burnt in seconds."
+      },
+      {
+        "title": "Finishing glaze",
+        "body": "Stir the rest of the sugar mix into a small saucepan with 3 tablespoons of the ham drippings from the pan (or water). Bring it to a boil and let it bubble 1 minute until thick and glossy. Drizzle it over the ham and give it one more short hot finish until it sets."
+      },
+      {
+        "title": "Rest and serve",
+        "body": "Pull the ham at 140°F — it's already cooked, you're just warming it through and setting the crust. Rest it 15-20 minutes, then slice and serve."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "The ham is already cooked — you're just warming it through. Overcook it and it dries out fast, so trust the thermometer, not the clock.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Watch the sugar like a hawk once the pit runs hot. It goes from perfectly caramelized to burnt in seconds.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Put the ham on cold, straight from the fridge — no room-temp wait. Cold meat takes the smoke better that way.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Brown sugar works in the mix if that's what you want — it gives a deeper molasses flavor, just a little less crackle than granulated.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-honey-baked-ham.jpg",
+    "finish": "Crackly caramelized sugar crust, ham pulled at 140°F",
+    "pitTemp": "250°F indirect",
+    "school": null,
+    "milestones": [
+      {
+        "hint": "Pit at 250°F indirect, apple or cherry wood on.",
+        "id": "pit",
+        "label": "Pit ready"
+      },
+      {
+        "hint": "Ham warmed through to about 120°F, ready for the honey butter and sugar mix.",
+        "id": "glaze",
+        "label": "Ready to glaze"
+      },
+      {
+        "hint": "Sugar bubbling and caramelized, ham pulled at 140°F.",
+        "id": "pull",
+        "label": "Pulled at 140°F"
+      },
+      {
+        "hint": "Rested 15 to 20 minutes, then sliced.",
+        "id": "rest",
+        "label": "Rested and sliced"
+      }
+    ]
+  },
+  {
+    "title": "Ember Gingerbread Ham",
+    "slug": "ember-gingerbread-ham",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 2,
+      "max": 3
+    },
+    "servings": "8–10",
+    "wood": "Cherry",
+    "summary": "A boneless ham warmed slow over cherry wood, finished with a thick gingerbread-spice glaze — brown sugar, molasses, ginger, cinnamon, clove and nutmeg — broiled until it crackles.",
+    "story": "A Christmas ham already smells like the holidays, and the gingerbread spices are the same ones as the cookies on the table — ginger, cinnamon, clove, nutmeg and molasses, cooked down into a dark, sticky glaze. This one starts from a published winter-spiced ham recipe and moves it to the pit: the ham warms slow over cherry wood, then the thick sugar glaze goes on at the very end and gets broiled until it caramelizes and crackles. Sweet, warm-spiced, and built for the middle of the Christmas table.",
+    "ingredients": [
+      {
+        "group": "The ham",
+        "items": [
+          "1 boneless ham, 4 to 5 lb, spiral cut if you can get it",
+          "Water for the pan, 1/2 to 1 inch deep"
+        ]
+      },
+      {
+        "group": "The gingerbread glaze",
+        "items": [
+          "1/4 cup brown sugar",
+          "1/2 tsp ground ginger",
+          "1/2 tsp ground clove",
+          "1/2 tsp nutmeg",
+          "1/4 tsp cinnamon",
+          "1/2 tsp ground mustard",
+          "2 Tbsp molasses",
+          "1 to 2 tsp water"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Get the pit ready",
+        "body": "Set the pit up for indirect cooking at 250°F with cherry wood, and put a drip pan under the grate."
+      },
+      {
+        "title": "Warm the ham low and slow",
+        "body": "Put the ham flat side down in a baking dish, pour in 1/2 to 1 inch of water, and cover it tight with foil. Smoke at 250°F until it reads 140°F inside — plan on roughly 2 to 3 hours for a 4 to 5 pound ham. The water keeps it from drying out while it warms through."
+      },
+      {
+        "title": "Mix the gingerbread glaze",
+        "body": "Stir the brown sugar, ginger, clove, nutmeg, cinnamon, mustard, molasses and water together in a small bowl. Use less water for a thick glaze and more if you want just a light coat."
+      },
+      {
+        "title": "Glaze it and set the crust",
+        "body": "Drain most of the water out of the pan. Pour the glaze over the top of the ham and spread it down the sides with the back of a spoon. Set the oven to broil and broil on high for 3 to 5 minutes, until the sugar starts to caramelize. Watch it close — sugar burns fast."
+      },
+      {
+        "title": "Slice and serve",
+        "body": "Serve right away, while the glaze is still crackly."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "This glaze as written coats a 4 to 5 pound boneless spiral ham. For a bigger or bone-in ham, make 1 1/2 to 2 times the glaze.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Don't glaze early. Sugar burns long before the ham is warm through — glaze only once it reads 140°F.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "No broiler? A kitchen torch sets the glaze just as well, it just takes a little longer.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "The glaze is thick on purpose. Pour it over the top and spread it down the sides with the back of a spoon.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-gingerbread-ham.jpg",
+    "finish": "Glaze caramelized and tacky, ham warmed to 140°F",
+    "pitTemp": "250°F indirect",
+    "school": null,
+    "milestones": [
+      {
+        "hint": "Pit at 250°F indirect, cherry wood.",
+        "id": "pit",
+        "label": "Pit ready"
+      },
+      {
+        "hint": "Ham at 140°F inside, ready to glaze.",
+        "id": "warm",
+        "label": "Ham warmed"
+      },
+      {
+        "hint": "Glaze spread, under the broiler.",
+        "id": "glaze",
+        "label": "Glazed"
+      },
+      {
+        "hint": "Glaze caramelized and tacky, ham at 140°F.",
+        "id": "serve",
+        "label": "Sliced and served"
+      }
+    ]
+  },
+  {
+    "title": "Ember Praline Honey Ham",
+    "slug": "ember-praline-honey-ham",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 3,
+      "max": 4
+    },
+    "servings": "10–12",
+    "wood": "Cherry",
+    "summary": "A fully cooked bone-in ham warmed on the pit and finished with a sticky praline-honey glaze — brown sugar, honey, Dijon, and a full cup of chopped pecans that set up golden and crunchy.",
+    "story": "A Christmas ham ought to look like Christmas when it comes to the table, and this one does — glossy, golden, and covered in pecans. The glaze is a Southern praline at heart: brown sugar and honey cooked down with Dijon mustard, a little orange juice, cloves, and a pinch of cayenne, then loaded with chopped pecans and brushed on in two coats so it builds up instead of running off. It goes on a ham that is already cooked, so the pit is just warming it through and letting the glaze set. It is a centerpiece dish, made for a holiday table with plenty of people around it.",
+    "ingredients": [
+      {
+        "group": "The ham",
+        "items": [
+          "1 bone-in fully cooked ham, 10 to 12 lb"
+        ]
+      },
+      {
+        "group": "The praline-honey glaze",
+        "items": [
+          "1 cup brown sugar, packed",
+          "1/4 cup honey",
+          "1/3 cup orange juice",
+          "3 Tbsp Dijon mustard",
+          "1/4 tsp cloves",
+          "1 large pinch cayenne pepper",
+          "1 cup pecans, rough chopped"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Get the pit ready",
+        "body": "Set the pit up for indirect cooking at 250°F with cherry wood, and put a drip pan under the grate."
+      },
+      {
+        "title": "Score the ham",
+        "body": "Trim off the skin and some of the excess fat. Score the ham 1/4 inch deep in a diamond pattern, so the glaze has somewhere to go."
+      },
+      {
+        "title": "Make the praline glaze",
+        "body": "Put the brown sugar, honey, orange juice, mustard, cloves, and cayenne in a small saucepan and bring it to a simmer. Let it cook until thickened and slightly reduced, about 6 to 8 minutes. Take it off the heat and stir in the pecans."
+      },
+      {
+        "title": "Warm it on the pit",
+        "body": "Put the ham on the grate and smoke at 250°F until it reaches about 120°F inside, roughly 2 1/2 to 3 hours."
+      },
+      {
+        "title": "Glaze it in two coats",
+        "body": "Brush half the pecan glaze over the ham and let it cook uncovered for 15 minutes. Then brush on the second half and cook 15 minutes more, until the pecans are golden and the ham reads 140°F inside. Watch it close — sugar burns fast."
+      },
+      {
+        "title": "Rest and slice",
+        "body": "Pull the ham at 140°F and let it sit 15 to 20 minutes, spooning glaze over it as it sits. Then slice and serve, with any pan glaze spooned over the slices."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Don't glaze early. Sugar burns long before the ham is warm through — the glaze goes on in the last 30 minutes only.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Brush the glaze on in two halves with 15 minutes between them. That's how it builds up instead of running off.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Spoon the glaze over the ham as it rests. It keeps soaking in while the ham sits.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-praline-honey-ham.jpg",
+    "finish": "Glaze set and tacky, pecans golden, ham warmed to 140°F",
+    "pitTemp": "250°F indirect",
+    "school": null,
+    "milestones": [
+      {
+        "hint": "Pit at 250°F indirect, cherry wood.",
+        "id": "pit",
+        "label": "Pit ready"
+      },
+      {
+        "hint": "Ham at about 120°F, ready for glaze.",
+        "id": "glaze",
+        "label": "Ready to glaze"
+      },
+      {
+        "hint": "Glaze tacky and caramelized, pecans golden, ham at 140°F.",
+        "id": "pull",
+        "label": "Pulled at 140°F"
+      },
+      {
+        "hint": "Rested 15 to 20 minutes.",
+        "id": "rest",
+        "label": "Rested and sliced"
+      }
+    ]
+  },
+  {
+    "title": "Ember Smoked Deep-Fried Turkey",
+    "slug": "ember-smoked-deep-fried-turkey",
+    "region": "kentucky",
+    "protein": "poultry",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 2.5,
+      "max": 3.5
+    },
+    "servings": "8–12",
+    "wood": "pecan",
+    "summary": "Smoked low till the breast hits 135°F, then dropped in 350°F peanut oil till the skin shatters and the breast reads 165°F — Cajun-brined, butter-injected, and juicier than any bird that only ever saw an oven.",
+    "story": "Two ways of cooking a turkey are each worth the trouble on their own: smoke for flavor that goes all the way to the bone, and a deep fryer for skin so crisp it crackles when the knife touches it. This bird gets both. It brines overnight in salt, brown sugar, and Cajun seasoning, takes a Cajun butter injection in the morning, rides the smoker till the breast is most of the way there, and finishes in hot peanut oil in about fifteen minutes. It is a Christmas bird for a house that likes a little noise at the table — the fryer stays outside, the bird comes in golden, and there is nothing quiet about the skin.",
+    "ingredients": [
+      {
+        "group": "The brine",
+        "items": [
+          "1 cup kosher salt",
+          "1/2 cup brown sugar",
+          "1 Tbsp peppercorns",
+          "2 cups water",
+          "1 1/2 gallons cold water",
+          "1/2 cup Cajun seasoning"
+        ]
+      },
+      {
+        "group": "The injection",
+        "items": [
+          "4 oz butter, softened",
+          "1/4 cup Cajun seasoning"
+        ]
+      },
+      {
+        "group": "The bird",
+        "items": [
+          "1 whole turkey, 10–12 lbs, fully thawed"
+        ]
+      },
+      {
+        "group": "The rub",
+        "items": [
+          "1/4 cup Cajun seasoning (the rest of the 1 cup total)",
+          "1 Tbsp garlic powder",
+          "1 tsp cayenne"
+        ]
+      },
+      {
+        "group": "The fryer",
+        "items": [
+          "Peanut oil, enough to fully submerge the bird without passing the fryer's max fill line (or another high-smoke-point oil)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Brine (the day before)",
+        "body": "Combine the kosher salt, brown sugar, and peppercorns in a pot with the 2 cups of water. Bring to a boil, stirring until dissolved, then cool it down with ice. Put the turkey in a large brine bag with the brine base, the 1 1/2 gallons of cold water, and the 1/2 cup of Cajun seasoning. Make sure the bird is fully submerged before sealing it up, then set the bag in a cooler with ice or in the fridge overnight."
+      },
+      {
+        "title": "Inject and season",
+        "body": "The next morning, preheat the smoker to 275°F. Mix the 4 ounces of softened butter with the 1/4 cup of Cajun seasoning. Pull the turkey out of the brine, pat it dry with paper towels, and load an injection syringe — pump the Cajun butter into the breast, thighs, legs, and wings. Then coat the whole bird with the rub: the remaining Cajun seasoning, garlic powder, and cayenne."
+      },
+      {
+        "title": "Smoke",
+        "body": "Place the seasoned turkey in the smoker, breast side up, with even heat all around it. Let it cook at 275°F until the breast reaches an internal temperature of 135°F. This step locks in the smoky flavor and gets the skin ready for the fryer. While it smokes, set up the fryer outside."
+      },
+      {
+        "title": "Fry — read the safety first",
+        "body": "Set the fryer and propane tank up on flat, open ground outside. Fill with peanut oil — enough to submerge the bird, but never past the max fill line — and heat the oil to 350°F, holding it steady with a thermometer. Double-check the oil level before frying: too much oil overflows when the bird goes in. When the turkey comes off the smoker, TURN THE BURNER OFF, then carefully lower the bird into the hot oil to avoid dangerous splatter. Wear long sleeves. Keep a fire extinguisher on hand — water will not put out a grease fire. Fry 10–15 minutes, until the thickest part of the breast hits 165°F."
+      },
+      {
+        "title": "Rest and carve",
+        "body": "Pull the bird out, let it drain, and move it to a cutting board. Rest at least 10 minutes before carving so the juices settle and the skin stays crisp."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "The bird must be fully thawed and patted dry before it ever meets hot oil — water in the fryer is what causes the boil-over.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Set the fryer and propane tank on flat, open ground, turn the burner off before lowering the turkey in, and keep a fire extinguisher nearby. Water will not put out a grease fire.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Feeding a big crowd? The source's own advice: cook two smaller turkeys instead of one massive bird — they fry more evenly and stay juicier.",
+        "voice": "bruno"
+      },
+      {
+        "text": "No Cajun seasoning on hand? The source's DIY blend: paprika, garlic powder, onion powder, cayenne pepper, dried oregano, thyme, black pepper, and a pinch of salt — adjust the cayenne for heat.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Leftovers keep 3–4 days in the fridge or up to 6 months in the freezer. Reheat at 300°F on a rimmed baking sheet with a splash of chicken broth, covered in foil, 20–30 minutes.",
+        "voice": "bruno"
+      }
+    ],
+    "image": "/images/ember-smoked-deep-fried-turkey.jpg",
+    "finish": "Breast 165°F out of the fryer; rest at least 10 minutes",
+    "pitTemp": "275°F (smoker); fryer oil 350°F",
+    "school": null
+  },
+  {
+    "title": "Ember Buttered Rum Glazed Turkey",
+    "slug": "ember-buttered-rum-glazed-turkey",
+    "region": "backyard",
+    "protein": "poultry",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 4,
+      "max": 5
+    },
+    "servings": "10–12",
+    "wood": "Cherry or apple, one chunk smaller than a fist",
+    "summary": "A whole injected turkey smoked Kelly's way — 225°F for the first 45 minutes, then 300–325°F — finished with a buttered rum glaze that tastes like Butter Rum Lifesavers and sets on the bird like the Cherry Dr Pepper glaze does.",
+    "story": "The Cherry Dr Pepper bird proved a sweet glaze can set on a turkey and hold. This one trades the cherry soda for butter rum — the candy flavor, white sugar so it sets hard and clean, dark rum, butter, and vanilla, simmered to 225–230°F. It goes on near the end of the cook, once the breast is about 140°F, and the hot finish sets it into a glossy coat. Same bird, same way Kelly cooks it — just a different glaze on top.",
+    "ingredients": [
+      {
+        "group": "The bird",
+        "items": [
+          "1 whole turkey, 12–14 lb, thawed",
+          "Tony's butter injection, or your favorite butter injection"
+        ]
+      },
+      {
+        "group": "The buttered rum glaze",
+        "items": [
+          "1/2 cup white sugar",
+          "1/2 cup dark rum, or 2 tsp imitation rum",
+          "8 Tbsp unsalted butter (1 full stick)",
+          "1 tsp vanilla extract",
+          "Pinch kosher salt",
+          "1/2 tsp orange zest (optional — lifts it on turkey)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Inject and get the pit going",
+        "body": "Inject the turkey all over with the butter injection — move the needle around quite a bit while you inject so too much doesn't go in one spot. Get the pit running at 225°F with one chunk of cherry or apple wood on, smaller than your fist. Put the bird on straight from the fridge — cold meat takes the smoke better."
+      },
+      {
+        "title": "Low and slow first, then bump it up",
+        "body": "Run the bird at 225°F for the first 45 minutes, then bump the pit to 300–325°F. Spritz lightly every 20 minutes or so once the bark sets — but don't spritz right before glazing, wet skin keeps the glaze from setting."
+      },
+      {
+        "title": "Simmer the glaze to 225°F",
+        "body": "While the bird cooks, stir the white sugar, dark rum (or imitation rum), butter, vanilla, salt, and orange zest if you're using it together in a small saucepan over medium heat. Bring it to a simmer and let it bubble, stirring every couple of minutes, until it hits 225–230°F on the thermometer — same as the Cherry Dr Pepper glaze. It will thicken and set as it cools, so pull it off the heat and keep it warm."
+      },
+      {
+        "title": "Glaze at 140°F and finish hot",
+        "body": "When the breast hits about 140°F, brush the buttered rum glaze all over the bird. Let the pit finish hot at 300–325°F so the glaze sets into a glossy coat. Give it a second coat if you want it thicker."
+      },
+      {
+        "title": "Pull, rest, carve",
+        "body": "Pull the bird when the breast hits 155–160°F and the thighs hit 175°F. Rest it loose-tented for 20–30 minutes so the juices settle and the skin doesn't steam soft, then carve and serve."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "White sugar sets a harder crust than brown — that's why it's in this glaze instead of brown sugar.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Move the needle around quite a bit while you inject, so too much doesn't go in one spot.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Don't spritz right before glazing — wet skin keeps the glaze from setting.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "No-alcohol version: use 2 tsp imitation rum instead of the 1/2 cup dark rum. Rum extract works too, 1–2 tsp in place of the rum.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Rest first unwrapped 20–30 minutes so the juices settle and the skin doesn't steam soft, then hold loose-tented.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-buttered-rum-glazed-turkey.jpg",
+    "finish": "Glossy buttered rum coat, set firm, breast 155–160°F, thighs 175°F",
+    "pitTemp": "225°F first 45 min, then 300–325°F",
+    "school": null,
+    "milestones": [
+      {
+        "hint": "Pit at 225°F, one chunk of cherry or apple wood on, bird injected.",
+        "id": "pit",
+        "label": "Pit ready"
+      },
+      {
+        "hint": "45 minutes in at 225°F, pit bumped to 300–325°F.",
+        "id": "bump",
+        "label": "Bumped to 300–325°F"
+      },
+      {
+        "hint": "Glaze simmered to 225–230°F.",
+        "id": "glaze",
+        "label": "Glaze made"
+      },
+      {
+        "hint": "Breast about 140°F, glaze brushed on.",
+        "id": "glazed",
+        "label": "Glazed at 140°F"
+      },
+      {
+        "hint": "Breast 155–160°F, thighs 175°F.",
+        "id": "pull",
+        "label": "Pulled"
+      },
+      {
+        "hint": "Rested 20–30 minutes, then carved.",
+        "id": "rest",
+        "label": "Rested and carved"
+      }
+    ]
+  },
+  {
+    "title": "You're a Mean One Punch",
+    "slug": "youre-a-mean-one-punch",
+    "region": "backyard",
+    "protein": "sides",
+    "difficulty": "weeknight",
+    "hours": {
+      "min": 0.25,
+      "max": 0.5
+    },
+    "servings": "About 20 cups",
+    "wood": "Pantry",
+    "summary": "A bright green Christmas punch bowl — green Hawaiian Punch and pineapple juice under lemon-lime fizz, with vanilla ice cream scoops floating on top like the Grinch's heart growing three sizes. Family-friendly as poured.",
+    "story": "The Grinch punch from the Christmas cards — green Hawaiian Punch and pineapple juice, chilled and mixed, lemon-lime soda poured in last so it stays fizzy, vanilla ice cream scoops floating on top. Family-friendly as poured; the adults can add whatever they like to their own glass.",
+    "ingredients": [
+      {
+        "group": "The punch",
+        "items": [
+          "1 gallon green Hawaiian Punch (Green Berry Rush), chilled",
+          "1 can (46 oz) pineapple juice, chilled",
+          "1 bottle (2 liters) lemon-lime soda (Sprite or 7UP), chilled"
+        ]
+      },
+      {
+        "group": "Floats and garnish",
+        "items": [
+          "Vanilla ice cream, scoops",
+          "Red sanding sugar, for the glass rims (optional)",
+          "Maraschino cherries, for garnish",
+          "Lime slices, for garnish"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mix the punch",
+        "body": "Pour the green Hawaiian Punch and pineapple juice into the punch bowl and stir them together. Keep it cold."
+      },
+      {
+        "title": "Fizz last",
+        "body": "Pour the lemon-lime soda in last, right before serving, so it keeps its fizz."
+      },
+      {
+        "title": "Float the scoops",
+        "body": "Drop scoops of vanilla ice cream in so they float on top — that's the Grinch float."
+      },
+      {
+        "title": "Serve it",
+        "body": "Ladle into glasses (red sugar rim if you like) with a cherry and a lime slice on top."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Soda goes in last. Stir it in early and you've got sweet juice, not punch.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Freeze some of the punch mix into ice cubes the night before, so the bowl doesn't water down as the ice melts.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Scoops in at serving time, not ahead — they melt fast in a punch bowl.",
+        "voice": "bruno"
+      }
+    ],
+    "image": "/images/youre-a-mean-one-punch.jpg",
+    "pitTemp": "None — chilled",
+    "finish": "Fizzy, green, scoops floating",
+    "school": null
   }
 ]
