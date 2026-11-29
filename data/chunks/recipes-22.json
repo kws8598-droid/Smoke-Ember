@@ -15749,5 +15749,521 @@
     "pitTemp": "None — chilled",
     "finish": "Fizzy, green, scoops floating",
     "school": null
+  },
+  {
+    "title": "Smoked Gingerbread Ham",
+    "slug": "smoked-gingerbread-ham",
+    "region": "backyard",
+    "protein": "pork",
+    "difficulty": "weeknight",
+    "hours": {
+      "min": 2,
+      "max": 3
+    },
+    "servings": "12–16",
+    "wood": "Apple or cherry",
+    "summary": "A fully cooked boneless ham warmed on the pit and glazed with molasses, honey, brown sugar, and gingerbread spices until the glaze sets up like candy.",
+    "story": "This one's built on the honey baked ham, but dressed for Christmas — molasses and ginger lead, cinnamon, cloves, and nutmeg behind them, no allspice. The ham is already cooked, so the pit's job is to warm it through and lay on a glaze worth slicing into. Brush it on in thin coats so the sugar turns to candy instead of burning.",
+    "ingredients": [
+      {
+        "group": "The ham",
+        "items": [
+          "1 fully cooked boneless ham, 8–10 lb"
+        ]
+      },
+      {
+        "group": "The glaze",
+        "items": [
+          "1/2 cup molasses",
+          "1/2 cup honey",
+          "1/2 cup brown sugar",
+          "2 Tbsp butter",
+          "1 Tbsp ground ginger",
+          "1 tsp cinnamon",
+          "1/2 tsp ground cloves",
+          "1/2 tsp nutmeg"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Get the pit ready",
+        "body": "Set the pit up for indirect cooking at 250°F with apple or cherry wood, and put a drip pan under the grate."
+      },
+      {
+        "title": "Warm it through",
+        "body": "Set the ham in a foil pan, cut side down. Warm it low and slow until it reads about 120°F inside — the ham is already cooked, so this is about heat, not a finish line."
+      },
+      {
+        "title": "Glaze in thin coats",
+        "body": "Warm the molasses, honey, brown sugar, butter, ginger, cinnamon, cloves, and nutmeg together until the sugar dissolves. Brush a thin coat over the ham, then a second coat 20–30 minutes later. Sugar burns in a thick puddle — thin layers melt and set up into a crackling candy shell."
+      },
+      {
+        "title": "Rest and slice",
+        "body": "Pull the ham at 140°F, tent it loosely with foil, and rest it 15–20 minutes. Then slice and spoon any pan juices over."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Already cooked means already cooked — past 140°F you're just drying it out.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Glaze late. Sugar on a ham for two hours is a burnt ham.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Save the pan juices. Spooned over the slices, that's the best part.",
+        "voice": "bruno"
+      }
+    ],
+    "image": "/images/smoked-gingerbread-ham.jpg",
+    "finish": "140°F internal — already cooked, don't roast it dry",
+    "pitTemp": "250°F",
+    "school": null
+  },
+  {
+    "title": "Smoked Gingerbread Turkey",
+    "slug": "smoked-gingerbread-turkey",
+    "region": "backyard",
+    "protein": "poultry",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 4,
+      "max": 5
+    },
+    "servings": "10–12",
+    "wood": "Cherry or pecan",
+    "summary": "A whole turkey injected with honey butter and finished with a gingerbread glaze that crackles into a shell in the hot finish.",
+    "story": "Store-bought turkeys come pre-brined, so soaking one again barely does anything — the flavor goes in with the injector, not the bucket. Honey butter inside for juice, gingerbread glaze outside for the shell: molasses, brown sugar, and gingerbread spices brushed on late so the hot finish crackles them instead of burning them.",
+    "ingredients": [
+      {
+        "group": "The bird",
+        "items": [
+          "1 whole turkey, 12–14 lb"
+        ]
+      },
+      {
+        "group": "The injection (honey butter only)",
+        "items": [
+          "1 cup butter, melted",
+          "1/2 cup honey",
+          "1 Tbsp kosher salt"
+        ]
+      },
+      {
+        "group": "The glaze (skin)",
+        "items": [
+          "1/2 cup molasses",
+          "1/2 cup honey",
+          "1/2 cup brown sugar",
+          "2 Tbsp butter",
+          "1 Tbsp ground ginger",
+          "1 tsp cinnamon",
+          "1/2 tsp ground cloves",
+          "1/2 tsp nutmeg"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Get the pit ready",
+        "body": "Set the pit up for indirect cooking at 275–300°F with cherry or pecan wood."
+      },
+      {
+        "title": "Inject the honey butter",
+        "body": "Warm the butter, honey, and salt together until the honey melts in. Inject it into the breast, thighs, and legs — a little in a lot of places beats a lot in one spot. Cold meat goes straight on the pit."
+      },
+      {
+        "title": "Smoke",
+        "body": "Set the bird on breast up and smoke at 275–300°F until the breast reads about 150°F."
+      },
+      {
+        "title": "Glaze and crackle",
+        "body": "Warm the molasses, honey, brown sugar, butter, ginger, cinnamon, cloves, and nutmeg together until the sugar dissolves. Brush a thin coat over the skin, then turn the pit up to 375–400°F for the last 30–45 minutes until the breast hits 165°F and the skin is browned and crackled. Sugar burns in a thick coat — thin layers crackle, thick ones burn."
+      },
+      {
+        "title": "Rest and carve",
+        "body": "Rest the bird 20–30 minutes before carving so the juice settles back through the meat."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Don't brine a store bird — it's already brined. Inject it.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Glaze late. Sugar on the skin too early at high heat is a burnt bird.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Rest it. Juice settles, fibers relax, and the carve goes clean.",
+        "voice": "bruno"
+      }
+    ],
+    "image": "/images/smoked-gingerbread-turkey.jpg",
+    "finish": "165°F breast, skin browned and crackled",
+    "pitTemp": "275–300°F, then 375–400°F to finish",
+    "school": null
+  },
+  {
+    "title": "Ember Praline Honey Smoked Ham",
+    "slug": "ember-praline-honey-smoked-ham",
+    "region": "backyard",
+    "protein": "pork",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 4,
+      "max": 4.5
+    },
+    "servings": "10–12",
+    "wood": "Pecan and cherry",
+    "summary": "A bone-in spiral ham injected with Tony Chachere's Praline Honey Ham, Tony's Original Creole Seasoning on the outside, and a honey-mustard glaze brushed on late till it's dark mahogany and glossy.",
+    "story": "From Grillnation's October 2026 reel, 'The best smoked Ham' — a 20-second montage with no amounts, temps, or times in it, just the moves: praline honey injection, Creole seasoning straight from the can, glaze on late. The numbers here are Kelly's own double-smoked ham method filling the gaps. Kelly hasn't cooked it yet.",
+    "ingredients": [
+      {
+        "group": "The ham",
+        "items": [
+          "1 bone-in spiral-cut half ham, 7–9 lb"
+        ]
+      },
+      {
+        "group": "The injection",
+        "items": [
+          "1 bottle Tony Chachere's Injectables Praline Honey Ham marinade"
+        ]
+      },
+      {
+        "group": "The outside",
+        "items": [
+          "Tony Chachere's Original Creole Seasoning, shaken on liberally"
+        ]
+      },
+      {
+        "group": "The glaze",
+        "items": [
+          "1/2 cup honey",
+          "1/4 cup brown sugar",
+          "1 Tbsp yellow mustard",
+          "1 tsp Tony Chachere's Original Creole Seasoning",
+          "1 pinch cayenne"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Inject it",
+        "body": "Fill the injector from the bottle of Tony Chachere's Praline Honey Ham and inject the ham in several spots, working it in all through the spirals."
+      },
+      {
+        "title": "Season it",
+        "body": "Shake Tony's Original Creole Seasoning liberally over the whole ham, right onto the meat. No binder — the seasoning goes straight on, the way the reel shows it."
+      },
+      {
+        "title": "Smoke it",
+        "body": "Set the ham on a wire rack in the smoker at 275°F over pecan and a little cherry. Ride it till it hits 132°F, about 4 hours."
+      },
+      {
+        "title": "Glaze it late",
+        "body": "Whisk the honey, brown sugar, mustard, Creole seasoning, and cayenne in a pan till it comes together. Pour the glaze over the ham and brush it into the spirals while it's still on the rack, then let it ride till 140°F and the glaze is dark mahogany and glossy."
+      },
+      {
+        "title": "Rest it",
+        "body": "Pull at 140°F and rest it loose-tented 20–30 minutes so the glaze stays crackling, then slice through the spirals."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "A spiral ham is already cooked — you're warming it back up to 140 and putting smoke and glaze on it, not cooking it raw.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Glaze late. Sugar burns if it goes on too early — it goes on once the ham is already at 132°F.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Rest it loose-tented, not wrapped tight — wrapping steams the glaze soft.",
+        "voice": "bruno"
+      }
+    ],
+    "image": "/images/ember-praline-honey-smoked-ham.jpg",
+    "pitTemp": "275°F",
+    "finish": "Dark mahogany, glossy, 140°F",
+    "school": null
+  },
+  {
+    "title": "Cherry Winks",
+    "slug": "cherry-winks",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "weeknight",
+    "hours": {
+      "min": 1,
+      "max": 1.25
+    },
+    "servings": "About 4 dozen",
+    "wood": "Pantry",
+    "summary": "Round cookies rolled in crushed cornflakes, with dates, pecans, and chopped cherries in the dough and a quarter of a maraschino cherry pressed on top — the wink.",
+    "story": "The cherry wink cookie from Betty Crocker's Cooky Book — No. 4 on the OldGloryDays77 countdown of forgotten 1970s Christmas desserts. The cornflake coat gives the crunch, the cherry on top is the wink, and the recipe won real prize money back in 1950.",
+    "ingredients": [
+      {
+        "group": "The dough",
+        "items": [
+          "2 1/4 cups flour",
+          "1 tsp baking powder",
+          "1/2 tsp baking soda",
+          "1/2 tsp salt",
+          "3/4 cup shortening (or butter)",
+          "1 cup sugar",
+          "2 eggs",
+          "2 Tbsp milk",
+          "1 tsp vanilla",
+          "1 cup chopped pecans",
+          "1 cup chopped dates",
+          "1/3 cup chopped maraschino cherries"
+        ]
+      },
+      {
+        "group": "Rolling and topping",
+        "items": [
+          "About 2 1/2–3 cups cornflakes, crushed, for rolling",
+          "About 15 maraschino cherries, quartered, for the tops"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Preheat the oven",
+        "body": "Heat the oven to 375°F. Stir the flour, baking powder, baking soda, and salt together."
+      },
+      {
+        "title": "Cream it",
+        "body": "Cream the shortening and sugar, then beat in the eggs, milk, and vanilla."
+      },
+      {
+        "title": "Mix it up",
+        "body": "Stir in the flour mixture, then the pecans, dates, and chopped cherries."
+      },
+      {
+        "title": "Roll them",
+        "body": "Shape teaspoonfuls into balls and roll each one in the crushed cornflakes until coated."
+      },
+      {
+        "title": "Top them",
+        "body": "Set the balls about 2 inches apart on the sheet and press a quarter-cherry on top of each one."
+      },
+      {
+        "title": "Bake",
+        "body": "Bake 10–12 minutes, just until set and lightly browned at the edges. Don't overbake."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Pat the chopped cherries dry before they go in, so the dough doesn't get wet.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Crush the cornflakes in a sealed bag with a rolling pin.",
+        "voice": "bruno"
+      },
+      {
+        "text": "If the dough is too sticky to roll, chill it a half hour and try again.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Some versions swap the dates for raisins — the classic uses dates.",
+        "voice": "bruno"
+      }
+    ],
+    "image": "/images/cherry-winks.jpg",
+    "finish": "Set, lightly browned at the edges",
+    "pitTemp": "Oven 375°F",
+    "school": null
+  },
+  {
+    "title": "Christmas Spritz Cookies",
+    "slug": "christmas-spritz-cookies",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "weeknight",
+    "hours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "servings": "About 6 dozen",
+    "wood": "Pantry",
+    "summary": "Buttery pressed Christmas cookies from a cookie press — wreaths, trees, stars, and flowers in red and green dough, with sanding sugar and cherry halves baked right on.",
+    "story": "The spritz cookie from Betty Crocker's Cookie Book — No. 12 on the OldGloryDays77 countdown of forgotten 1970s Christmas desserts. You need the metal cookie press to make them; the press disks cut the wreaths, trees, stars, and flowers, and the decorating happens before they ever hit the oven.",
+    "ingredients": [
+      {
+        "group": "The dough",
+        "items": [
+          "1 cup butter, softened",
+          "2/3 cup sugar",
+          "3 egg yolks",
+          "1 tsp almond extract or vanilla",
+          "2 1/2 cups all-purpose flour"
+        ]
+      },
+      {
+        "group": "To decorate",
+        "items": [
+          "Red and green food coloring, a few drops",
+          "Colored sanding sugar, nonpareils, or jimmies",
+          "Maraschino cherries, halved (for the flower centers)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Preheat the oven",
+        "body": "Heat the oven to 400°F."
+      },
+      {
+        "title": "Mix it up",
+        "body": "Mix the butter, sugar, egg yolks, and extract together thoroughly. (Color the dough now if you want red or green cookies — a few drops of food coloring.)"
+      },
+      {
+        "title": "Work in the flour",
+        "body": "Work the flour in with your hands until the dough is soft and pliable."
+      },
+      {
+        "title": "Press them out",
+        "body": "Fill the cookie press with about a quarter of the dough at a time. Press the shapes onto an ungreased cookie sheet."
+      },
+      {
+        "title": "Decorate before baking",
+        "body": "Sprinkle the pressed shapes with colored sanding sugar or nonpareils while the dough is still soft. Press a halved cherry into the center of the flower shapes."
+      },
+      {
+        "title": "Bake",
+        "body": "Bake 7–10 minutes, until set but not brown. Cool on a wire rack."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Don't let the butter get too soft, don't over-cream the butter and sugar, and don't add all the flour at once — the dough should be soft and pliable, not crumbly.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Press onto ungreased sheets so the dough sticks and holds its shape.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Chocolate version: blend 2 oz melted unsweetened chocolate into the butter mixture.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Modern Betty Crocker version: 1 whole egg instead of 3 yolks, 2 1/4 cups flour, bake 5–8 minutes.",
+        "voice": "bruno"
+      }
+    ],
+    "image": "/images/christmas-spritz-cookies.jpg",
+    "finish": "Set but not brown",
+    "pitTemp": "Oven 400°F",
+    "school": null
+  },
+  {
+    "title": "Ember Apricot Honey Baked Ham",
+    "slug": "ember-honey-baked-ham-apricot",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 2.5,
+      "max": 3
+    },
+    "servings": "15–20",
+    "wood": "Apple or cherry",
+    "summary": "A fully cooked spiral ham warmed through on the pit at 250°F and brushed three times with an apricot, honey, brown sugar, and Dijon glaze that caramelizes into a sticky Christmas crust.",
+    "story": "Christmas dinner wants a centerpiece, and a honey baked ham is the easiest one there is. The ham comes already cooked, so all you're doing is warming it through on the pit and building a glaze on it. This one brushes on in three coats: apricot preserves, honey, brown sugar, Dijon mustard, and butter, simmered into a loose syrup. Each coat caramelizes a little deeper as the pit runs hot at the end until the outside is sticky and brown and the slices come away juicy. It feeds a crowd, the leftovers keep for days, and the bone makes soup after. Built from the highest-rated honey baked ham recipe found online, and picked for the Christmas section because a glazed ham belongs on a holiday table.",
+    "ingredients": [
+      {
+        "group": "The ham",
+        "items": [
+          "1 fully cooked bone-in ham, 11.5 lb, spiral cut (10–15 lb ham)"
+        ]
+      },
+      {
+        "group": "The glaze",
+        "items": [
+          "1/2 cup apricot preserves",
+          "1/4 cup honey",
+          "1/4 cup brown sugar, packed",
+          "1/4 cup Dijon mustard",
+          "3 Tbsp unsalted butter"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cold ham straight on the pit",
+        "body": "Get the pit running at 250°F indirect, with one or two chunks of apple or cherry wood on at the start. Take the ham out of the fridge, take off the packaging, and put it straight on the grate cut-side down — no room-temp wait, cold meat takes the smoke better. Push the thermometer probe into the thickest part of the ham."
+      },
+      {
+        "title": "Make the glaze",
+        "body": "In a small saucepan over medium heat, combine the apricot preserves, honey, brown sugar, Dijon, and butter. Bring it to a simmer and cook 1 minute, whisking constantly, then take it off the heat. It should be the consistency of loose honey."
+      },
+      {
+        "title": "Smoke it to 120°F",
+        "body": "Let the ham ride at 250°F, about 15 minutes per pound (roughly 2.5 to 3 hours for an 11.5 lb ham), until it reads about 120°F inside. Don't glaze it yet — the glaze goes on late so it sets instead of burning."
+      },
+      {
+        "title": "First glaze",
+        "body": "Brush on a third of the glaze and let it ride another 15 minutes or so, until the ham reads about 130°F."
+      },
+      {
+        "title": "Second and third glaze, hot finish",
+        "body": "Turn the pit up to 325–350°F. Brush on another third of the glaze, let it set a few minutes, then brush on the last third. Pull the ham at 140°F — it's already cooked, you're just warming it through and setting the crust."
+      },
+      {
+        "title": "Rest and serve",
+        "body": "Move the ham to a serving dish and rest it 15-20 minutes. Strain the pan juices through a sieve, skim the fat off the top, and spoon the juices over the slices when you serve."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "The ham is already cooked — you're just warming it through. Overcook it and it dries out fast, so trust the thermometer, not the clock.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Don't glaze it all at once. Three thin coats, letting each one set, is what builds the sticky caramel crust instead of a puddle in the pan.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Put the ham on cold, straight from the fridge — no room-temp wait. Cold meat takes the smoke better that way.",
+        "voice": "bruno"
+      },
+      {
+        "text": "Save the pan juices. Strain them, skim the fat, and spoon them over the slices — that's the best part.",
+        "voice": "bruno"
+      }
+    ],
+    "image": "/images/ember-honey-baked-ham.jpg",
+    "finish": "Brown caramelized crust, ham pulled at 140°F",
+    "pitTemp": "250°F indirect",
+    "school": null,
+    "milestones": [
+      {
+        "hint": "Pit at 250°F indirect, apple or cherry wood on.",
+        "id": "pit",
+        "label": "Pit ready"
+      },
+      {
+        "hint": "Ham at about 120°F, ready for the first glaze.",
+        "id": "glaze",
+        "label": "Ready to glaze"
+      },
+      {
+        "hint": "Caramelized crust, ham pulled at 140°F.",
+        "id": "pull",
+        "label": "Pulled at 140°F"
+      },
+      {
+        "hint": "Rested 15 to 20 minutes, pan juices spooned over.",
+        "id": "rest",
+        "label": "Rested and sliced"
+      }
+    ]
   }
 ]
