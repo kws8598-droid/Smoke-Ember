@@ -17140,5 +17140,105 @@
     "finish": "Serve warm, straight off the smoker — they will not last long.",
     "pitTemp": "250°F",
     "school": null
+  },
+  {
+    "title": "Ember Fireball Whiskey Spare Ribs",
+    "slug": "ember-fireball-whiskey-spare-ribs",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "medium",
+    "hours": {
+      "min": 5,
+      "max": 6
+    },
+    "servings": "4-6",
+    "wood": "apple",
+    "summary": "Spare ribs with a cinnamon-sweet rub, smoked low and slow, finished with a Fireball whiskey glaze that sets up sticky and sweet with a warm cinnamon kick. Serve with Ember Fireball Butterscotch Sauce on the side.",
+    "story": "Kelly's idea — Fireball whiskey on spare ribs. The cinnamon heat in the whiskey plays right off a sweet rub, and the glaze sets up like a candy shell on the bark. Red Hots melted into the glaze double the cinnamon and turn it a deep red.",
+    "ingredients": [
+      {
+        "group": "Ribs",
+        "items": [
+          "2 racks St. Louis-cut spare ribs (about 3 lb each), membrane pulled",
+          "2 Tbsp yellow mustard, as binder"
+        ]
+      },
+      {
+        "group": "Sweet cinnamon rub",
+        "items": [
+          "1/2 cup brown sugar",
+          "1 Tbsp kosher salt",
+          "1 Tbsp black pepper",
+          "1 Tbsp smoked paprika",
+          "1 tsp garlic powder",
+          "1 tsp onion powder",
+          "1 Tbsp ground cinnamon",
+          "1/2 tsp cayenne"
+        ]
+      },
+      {
+        "group": "Fireball glaze",
+        "items": [
+          "1/2 cup Fireball Cinnamon Whisky",
+          "1/2 cup brown sugar",
+          "1/4 cup Red Hots cinnamon candies",
+          "2 Tbsp butter",
+          "2 Tbsp honey",
+          "1 tsp apple cider vinegar"
+        ]
+      },
+      {
+        "group": "Wrap",
+        "items": [
+          "2 Tbsp butter, sliced",
+          "2 Tbsp brown sugar",
+          "1/4 cup Fireball whiskey"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prep the ribs",
+        "body": "Pull the membrane off the bone side of each rack. Rub a thin coat of mustard on both sides as a binder, then coat generously with the sweet cinnamon rub. Let them sit at room temperature while the smoker comes up to temp."
+      },
+      {
+        "title": "Smoke",
+        "body": "Spare ribs on at 225-250°F, bone side down, apple wood. Smoke 3 hours, spritzing lightly with water or apple juice every 30 minutes once the bark sets — don't spritz right before glazing later."
+      },
+      {
+        "title": "Wrap",
+        "body": "Lay each rack on foil, dot with butter and brown sugar, splash in the Fireball, wrap tight. Back on the smoker for 2 hours."
+      },
+      {
+        "title": "Glaze",
+        "body": "Unwrap, put the ribs back on bone side down. Combine the glaze ingredients in a small pan over low heat — Fireball, brown sugar, Red Hots, butter, honey, and vinegar — and simmer until the sugar dissolves and the Red Hots melt all the way in. The glaze will turn a deep red and thicken slightly. The alcohol cooks off in the simmer, leaving just the cinnamon-sweet flavor. Brush a heavy coat over the ribs. Smoke 30-45 minutes more until the glaze sets and gets tacky — about 1 hour total unwrapped."
+      },
+      {
+        "title": "Rest and slice",
+        "body": "Rest 15-20 minutes loose-tented, then slice between the bones and serve with Ember Fireball Butterscotch Sauce on the side."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "The Fireball glaze sets like a candy shell — don't brush it on too early or it burns. Wait until the wrap comes off.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "If the glaze tastes too sweet, add a little more vinegar — a teaspoon at a time until it balances.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "The Red Hots melt right into the glaze, doubling the cinnamon and turning it a deep red. The alcohol from the Fireball cooks off in the simmer, leaving just the cinnamon-sweet flavor behind.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "Cook to feel, not time — the ribs are done when they bend and the meat pulls back from the bone about 1/4 inch.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-fireball-whiskey-spare-ribs.jpg",
+    "finish": "Rest 15-20 minutes loose-tented, slice between bones, serve hot with Ember Fireball Butterscotch Sauce on the side.",
+    "pitTemp": "225-250°F",
+    "school": null
   }
 ]
