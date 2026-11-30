@@ -36,4 +36,5 @@ export type Wisdom = {
   readMinutes: number;
   body: BodyBlock[];
   takeaways?: string[];
+  video?: string;
 };
