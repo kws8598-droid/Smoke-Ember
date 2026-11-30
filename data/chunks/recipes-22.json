@@ -17474,5 +17474,100 @@
     "finish": "Brush on in the last 30-45 minutes of the cook. Let it set and get tacky before serving.",
     "pitTemp": "Stovetop",
     "school": null
+  },
+  {
+    "title": "Ember Blackberry Jalapeño Spare Ribs",
+    "slug": "ember-blackberry-jalapeno-spare-ribs",
+    "region": "backyard",
+    "protein": "pork",
+    "difficulty": "medium",
+    "hours": {
+      "min": 5,
+      "max": 6
+    },
+    "servings": "4-6",
+    "wood": "Cherry, apple, or peach",
+    "summary": "Spare ribs smoked 2-2-1 and finished in a blackberry jalapeño glaze — sweet, spicy, smoky, and shiny as candy.",
+    "story": "Ninjacue calls these the best thing he's ever made — baby backs in his reel, done Ember-style here on spare ribs with Kelly's 2-2-1. The glaze is sweet blackberry with a jalapeño kick, and it tacks up shiny as candy.",
+    "ingredients": [
+      {
+        "group": "The ribs",
+        "items": [
+          "1 rack spare ribs (about 3 lb)",
+          "2 Tbsp Ember House Rub (or salt, pepper, garlic powder)"
+        ]
+      },
+      {
+        "group": "The wrap",
+        "items": [
+          "2 Tbsp butter",
+          "2 Tbsp brown sugar",
+          "2 tsp blackberry jam",
+          "1 tsp Ember House Rub",
+          "Splash of apple juice"
+        ]
+      },
+      {
+        "group": "The blackberry jalapeño glaze",
+        "items": [
+          "1 cup blackberry preserves",
+          "1/2 cup barbecue sauce",
+          "2 Tbsp honey",
+          "2 Tbsp pickled jalapeño juice",
+          "Juice from 1 lemon"
+        ]
+      },
+      {
+        "group": "To finish",
+        "items": [
+          "1 fresh jalapeño, sliced into rings",
+          "Apple cider vinegar, for spritzing"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Trim and season",
+        "body": "Pull the membrane off the back of the ribs — a butter knife under the edge, then pull it off with your fingers. Season all sides with Ember House Rub."
+      },
+      {
+        "title": "Smoke two hours",
+        "body": "Smoke at 250°F over cherry, apple, or peach for 2 hours. Spritz with apple cider vinegar every 20–30 minutes once the bark sets."
+      },
+      {
+        "title": "Wrap two hours",
+        "body": "Lay the ribs on foil with the butter, brown sugar, blackberry jam, rub, and a splash of apple juice. Wrap tight and put them back on for 2 hours, till the meat pulls back from the bones."
+      },
+      {
+        "title": "Glaze and finish one hour",
+        "body": "While the ribs wrap, simmer the preserves, barbecue sauce, honey, pickled jalapeño juice, and lemon juice for 15 minutes till it thickens a little. Unwrap the ribs, paint the glaze on thick, lay the jalapeño rings over the top, and smoke 1 more hour till the sauce tacks up and the peppers soften."
+      },
+      {
+        "title": "Rest and slice",
+        "body": "Rest 15–20 minutes, then slice between the bones and serve."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Give the glaze its full hour — that's what tacks it up shiny instead of runny.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "The heat lives in the pickled jalapeño juice and the fresh jalapeño on top. Leave the fresh one off the kids' end and the glaze stays sweet.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Wrap by color — dark red mahogany, never black — and don't unwrap early to peek.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "The 2-2-1 is a starting point — every smoker runs different. Cook to feel, not the clock.",
+        "voice": "Kelly"
+      }
+    ],
+    "image": "/images/ember-blackberry-jalapeno-spare-ribs.jpg",
+    "finish": "Rest 15-20 minutes, then slice between the bones and serve.",
+    "pitTemp": "250°F",
+    "school": null
   }
 ]
