@@ -34,6 +34,12 @@ export default function PlayerBar() {
   const [picksAutoplay, setPicksAutoplay] = useState(false);
   const [showChristmas, setShowChristmas] = useState(false);
   const [currentStream, setCurrentStream] = useState(CHRISTMAS_STREAM);
+  // Bump to force the YouTube player to remount (reload paused) when stopping.
+  const [playerKey, setPlayerKey] = useState(0);
+  // The 432Hz track is the active player while it was started with autoplay,
+  // even when the picks panel is closed (the panel never unmounts, so the
+  // music keeps playing). Tapping its button again stops it.
+  const is432Playing = currentPick.id === CHRISTMAS_432.id && picksAutoplay;
 
   useEffect(() => {
     // Christmas Classics is a November/December feature: it arrives with
@@ -67,6 +73,7 @@ export default function PlayerBar() {
       <div className={`mx-auto max-w-6xl px-4 ${picksOpen ? "" : "h-0 overflow-hidden"}`}>
         <div className="rounded-t-2xl border border-white/10 border-b-0 bg-bark">
           <iframe
+            key={playerKey}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen
             frameBorder="0"
@@ -125,15 +132,23 @@ export default function PlayerBar() {
             <button
               type="button"
               onClick={() => {
+                if (is432Playing) {
+                  // Stop the 432Hz music: close the panel and reload the
+                  // player paused, so nothing keeps playing in the background.
+                  setPicksAutoplay(false);
+                  setPicksOpen(false);
+                  setPlayerKey((k) => k + 1);
+                  return;
+                }
                 track("play_pick", { song: CHRISTMAS_432.title, artist: CHRISTMAS_432.artist });
                 setPicksAutoplay(true);
                 setCurrentPick(CHRISTMAS_432);
                 setPicksOpen(true);
               }}
-              aria-label={`Play ${CHRISTMAS_432.title} by ${CHRISTMAS_432.artist}`}
+              aria-label={is432Playing ? "Stop 432Hz Christmas music" : `Play ${CHRISTMAS_432.title} by ${CHRISTMAS_432.artist}`}
               className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm text-parchment hover:text-cream"
             >
-              🎄 432Hz Christmas
+              {is432Playing ? "❚❚ 432Hz Christmas" : "🎄 432Hz Christmas"}
             </button>
           )}
           <span className="text-xs text-subtle">Streams from the stations — costs the site nothing.</span>
