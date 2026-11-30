@@ -98,6 +98,10 @@ export default function HomePage() {
         <p className="text-xs uppercase tracking-[0.22em] text-subtle">What this is</p>
         <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Pull up a chair.</h2>
         <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">I&apos;ve been smoking meat for 20 years, and as I get older I can&apos;t remember things like I used to — times, and how to do certain things. Even I need a gentle reminder from time to time. That&apos;s what this app is for. It&apos;s my notes, written down so I don&apos;t have to hold it all in my head. 456 free barbecue recipes, a cook calculator, cooking tips, and a little bluegrass while you cook — all in one place, for anybody who needs a reminder like I do.</p>
+        <blockquote className="mt-6 max-w-3xl border-l-4 border-ember pl-5">
+          <p className="font-display text-2xl italic leading-snug text-cream">“Ask 100 people how to barbecue and you&apos;ll get 100 different answers. And you know what? They&apos;re all right.”</p>
+          <p className="mt-3 text-lg leading-8 text-parchment">Every cook&apos;s got their own way, their own rub, their own wood, their own temp. That&apos;s what makes barbecue what it is. It ain&apos;t set in stone, it&apos;s a beginning. Take what works for you, leave what don&apos;t, and cook it your way. That&apos;s how it&apos;s supposed to be.</p>
+        </blockquote>
       </section>
       <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="What&apos;s in here">
         <p className="text-xs uppercase tracking-[0.22em] text-subtle">What&apos;s in here</p>
