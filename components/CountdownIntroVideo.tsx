@@ -31,10 +31,15 @@ export default function CountdownIntroVideo() {
           <button
             type="button"
             onClick={() => setStarted(true)}
-            className="absolute inset-0 flex h-full w-full items-center justify-center bg-bark"
+            className="absolute inset-0 flex h-full w-full items-center justify-center"
             aria-label="Play the Christmas Countdown intro video"
           >
-            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-ember text-3xl text-cream">
+            <img
+              src="/images/christmas-countdown-intro-poster.jpg"
+              alt="Santa, Charlie, and Peanut in the kitchen — Christmas Countdown, starts December 1st"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-ember text-3xl text-cream">
               ▶
             </span>
           </button>
