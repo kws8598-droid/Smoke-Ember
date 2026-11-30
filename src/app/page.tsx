@@ -7,6 +7,7 @@ import RecipeCard from "@/components/RecipeCard";
 import ChristmasCountdown from "@/components/ChristmasCountdown";
 import ChristmasTree from "@/components/ChristmasTree";
 import CountdownIntroVideo from "@/components/CountdownIntroVideo";
+import SantaTestimonialVideo from "@/components/SantaTestimonialVideo";
 import { desserts, getRecipe, pantry, regionCopy, recipes, sides, wisdom } from "@/lib/data";
 
 const featured = ["memphis-dry-ribs", "santa-maria-tri-tip", "alabama-white-chicken", "central-texas-brisket"];
@@ -74,6 +75,7 @@ export default function HomePage() {
         <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/35 to-ink/80" />
         <ChristmasTree />
         <CountdownIntroVideo />
+        <SantaTestimonialVideo />
       <section className="relative mx-auto max-w-6xl px-4 pt-6">
         <form action="/recipes" method="get" role="search" className="flex gap-2">
           <label htmlFor="home-search" className="sr-only">Search recipes</label>
