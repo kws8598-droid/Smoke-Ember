@@ -16960,5 +16960,102 @@
     "finish": "Serve warm.",
     "pitTemp": "225-265°F",
     "school": null
+  },
+  {
+    "title": "Ember Big Red Pulled Pork",
+    "slug": "ember-big-red-pulled-pork",
+    "region": "texas",
+    "protein": "pork",
+    "difficulty": "medium",
+    "hours": {
+      "min": 8,
+      "max": 10
+    },
+    "servings": "10-12",
+    "wood": "hickory",
+    "summary": "Pulled pork with Big Red soda everywhere — spritz, braise, sauce, and shine. Sweet, red, and mild for Christmas.",
+    "story": "Big Red is a Texas red cream soda, and it does four jobs in this pork butt — spritz, braise, sauce, and shine. The soda's sugar and vanilla-citrus flavor soak right into the meat.",
+    "ingredients": [
+      {
+        "group": "For the rub",
+        "items": [
+          "1/2 cup brown sugar",
+          "1 Tbsp kosher salt",
+          "1 Tbsp black pepper",
+          "1 Tbsp smoked paprika",
+          "1 Tbsp garlic powder",
+          "1 Tbsp onion powder"
+        ]
+      },
+      {
+        "group": "For the sauce",
+        "items": [
+          "2 cups Big Red soda",
+          "1/2 cup brown sugar",
+          "2 Tbsp apple cider vinegar",
+          "1 Tbsp cornstarch mixed with 2 Tbsp cold water",
+          "2 Tbsp corn syrup"
+        ]
+      },
+      {
+        "group": "For the pork",
+        "items": [
+          "1 pork butt, 8 to 10 pounds",
+          "Big Red soda for spritzing and braising (about 1 cup for the wrap, plus more for the spritz bottle)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Rub the butt",
+        "body": "Mix the rub together and coat the butt all over. Rest overnight in the fridge, or at least 1 hour."
+      },
+      {
+        "title": "Smoke low",
+        "body": "Smoke at 225°F."
+      },
+      {
+        "title": "Spritz with Big Red",
+        "body": "Once the bark sets, spritz with Big Red through the cook."
+      },
+      {
+        "title": "Bump the heat",
+        "body": "At about 120°F internal, once the bark has color and it quits taking smoke, bump to 265°F."
+      },
+      {
+        "title": "Wrap with Big Red",
+        "body": "At 165°F internal, wrap in foil or butcher paper and pour 1 cup of Big Red in the wrap so it braises."
+      },
+      {
+        "title": "Finish",
+        "body": "Cook to 205°F internal."
+      },
+      {
+        "title": "Rest and pull",
+        "body": "Rest 30 to 45 minutes, then pull."
+      },
+      {
+        "title": "Make the sauce",
+        "body": "Simmer 2 cups Big Red, brown sugar, and vinegar. Stir in the cornstarch slurry and cook 1 to 2 minutes until thick. Stir in the corn syrup at the end for shine."
+      },
+      {
+        "title": "Mix it in",
+        "body": "Mix the sauce all through the pulled pork."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Big Red does four jobs here — spritz, braise, sauce, and shine.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "Cornstarch thickens the sauce without cooking it down and dulling the Big Red.",
+        "voice": "Kelly"
+      }
+    ],
+    "image": "/images/ember-big-red-pulled-pork.jpg",
+    "finish": "Serve warm — pile it on a bun.",
+    "pitTemp": "225-265°F",
+    "school": null
   }
 ]
