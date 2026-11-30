@@ -17057,5 +17057,88 @@
     "finish": "Serve warm — pile it on a bun.",
     "pitTemp": "225-265°F",
     "school": null
+  },
+  {
+    "title": "Ember Spicy Bourbon Brown Sugar Bacon-Wrapped Smokies",
+    "slug": "ember-spicy-bourbon-brown-sugar-smokies",
+    "region": "southern",
+    "protein": "sausage",
+    "difficulty": "easy",
+    "hours": {
+      "min": 1,
+      "max": 2
+    },
+    "servings": "8-10",
+    "wood": "apple",
+    "summary": "Lil Smokies wrapped in pepper jack and bacon, smoked and glazed with a maple bourbon brown sugar sauce, served with warm bacon jam for dipping. Sweet, smoky, a little heat — the party bite that disappears first.",
+    "story": "Kelly’s take on the maple bacon sausage wraps going around Facebook — his version tucks pepper jack between the sausage and the bacon, finishes them with a maple bourbon brown sugar glaze, and serves them with warm bacon jam to dip in. Sweet, smoky, just enough heat.",
+    "ingredients": [
+      {
+        "group": null,
+        "items": [
+          "2 packages Lil Smokies (14 oz each, about 28 oz total)",
+          "1 lb bacon, cut in half crosswise",
+          "8 oz pepper jack cheese, cut into thin strips",
+          "1/2 cup brown sugar",
+          "1/4 cup bourbon",
+          "2 Tbsp maple syrup",
+          "1 tsp crushed red pepper",
+          "Toothpicks",
+          "1/2 cup bacon jam, warmed, for dipping (store-bought works fine if you do not make your own)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Wrap the cheese",
+        "body": "Lay a thin strip of pepper jack around each Smokie, covering most of the sausage."
+      },
+      {
+        "title": "Wrap the bacon",
+        "body": "Wrap a half-slice of bacon around the cheese and sausage, overlapping a little, and secure it with a toothpick right through the middle."
+      },
+      {
+        "title": "Smoke",
+        "body": "Place the wraps on the smoker at 250°F, toothpick-side up. Cook about 1 hour, until the bacon is crisp and the cheese is melted inside."
+      },
+      {
+        "title": "Glaze",
+        "body": "Whisk the brown sugar, bourbon, maple syrup, and crushed red pepper together. Brush the glaze generously over each wrap."
+      },
+      {
+        "title": "Set the glaze",
+        "body": "Smoke 15 to 20 minutes more, until the glaze is sticky and set and the bacon is lacquered. Rest 5 minutes before serving — they are hot inside."
+      },
+      {
+        "title": "Serve with warm bacon jam",
+        "body": "Warm the bacon jam and spoon it over the finished wraps, or serve it on the side for dipping."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Use thin-sliced bacon so it crisps up in the smoke — thick bacon stays chewy.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "Do not skip the toothpicks. They hold the cheese and bacon together while the cheese melts.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "The glaze goes on at the end so the sugar does not burn in the smoke.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "If you do not make your own bacon jam, store-bought works fine.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "Cut the pepper jack into thick strips, not thin shreds — thick strips melt gooey but stay put inside the bacon. A little cheese oozing out is normal and good.",
+        "voice": "Kelly"
+      }
+    ],
+    "image": "/images/ember-spicy-bourbon-brown-sugar-smokies.jpg",
+    "finish": "Serve warm, straight off the smoker — they will not last long.",
+    "pitTemp": "250°F",
+    "school": null
   }
 ]
