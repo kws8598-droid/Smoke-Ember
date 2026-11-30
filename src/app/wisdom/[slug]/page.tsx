@@ -20,6 +20,14 @@ export default function WisdomArticle({ params }: { params: { slug: string } }) 
         </div>
       </section>
       <article className="mx-auto max-w-3xl px-4 py-12">
+        {w.video && (
+          <div className="mb-8">
+            <p className="text-xs uppercase tracking-[0.18em] text-ember">Watch the tip</p>
+            <video controls playsInline preload="metadata" className="mt-3 w-full max-w-md mx-auto rounded-2xl border border-white/10">
+              <source src={w.video} type="video/mp4" />
+            </video>
+          </div>
+        )}
         {w.body.map((b, i) => (
           <section key={i} className="mb-8">
             {b.heading && <h2 className="font-display text-2xl italic text-cream">{b.heading}</h2>}
