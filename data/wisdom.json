@@ -868,5 +868,33 @@
       "Rest it 20–30 minutes, or it runs out on the board."
     ],
     "title": "Wild game forgives nothing"
+  },
+  {
+    "slug": "when-meat-stops-taking-on-smoke",
+    "title": "When meat stops taking on smoke",
+    "kicker": "Fire school",
+    "summary": "That pink smoke ring stops forming around 140 degrees. Wrap it at 140, or when you get the color you want. And watch out with poultry, it takes on smoke a whole lot faster.",
+    "image": "/images/central-texas-brisket.jpg",
+    "readMinutes": 2,
+    "body": [
+      {
+        "text": "Your meat stops taking on smoke at 140 degrees. That pink smoke ring under the surface, it stops forming around 140 internal. That is the smoke reacting with the meat, and once that reaction is done, the ring can not grow any deeper."
+      },
+      {
+        "heading": "Wrap at 140 or when you get the color you want",
+        "text": "The flavor keeps building as long as it is in the smoke, but you can overdo it. That is why I wrap it around 140, or when I get the color I want. I do not just leave it sitting in the smoke all day, there is such a thing as too much smoke. Wrap it up, let it finish, and you are good."
+      },
+      {
+        "heading": "Watch out with poultry",
+        "text": "Poultry takes on smoke a whole lot faster than beef or pork, so you gotta be careful or it will turn bitter on you. One chunk smaller than your fist at the start is plenty."
+      }
+    ],
+    "takeaways": [
+      "The smoke ring stops forming around 140 degrees internal.",
+      "Wrap at 140 or when you get the color you want.",
+      "Do not leave it in the smoke all day, over-smoking is real.",
+      "Poultry takes on smoke a whole lot faster, be careful or it will turn bitter."
+    ],
+    "video": "/images/smoke-ring-explainer.mp4"
   }
 ]
