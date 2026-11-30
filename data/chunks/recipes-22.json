@@ -17410,5 +17410,69 @@
     "finish": "Serve hot, patties smothered in mushroom onion gravy, with mashed potatoes, egg noodles, or rice.",
     "pitTemp": "250-275°F",
     "school": null
+  },
+  {
+    "title": "Ember Fireball Whiskey Glaze",
+    "slug": "ember-fireball-whiskey-glaze",
+    "region": "southern",
+    "protein": "sauces",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0,
+      "max": 1
+    },
+    "servings": "about 1 cup",
+    "wood": "Pantry",
+    "summary": "A sticky cinnamon-sweet glaze made with Fireball whiskey and Red Hots — deep red, glossy, with a warm cinnamon kick. Brush it on pork loins, pork butts, ribs, or chicken in the last stretch of the cook. The alcohol cooks off, leaving just the flavor.",
+    "story": "Kelly's Fireball glaze from the spare ribs, broken out on its own so folks can put it on whatever they're cooking. The Red Hots melt right in and turn it a deep red.",
+    "ingredients": [
+      {
+        "group": "Glaze",
+        "items": [
+          "1/2 cup Fireball Cinnamon Whisky",
+          "1/2 cup brown sugar",
+          "1/4 cup Red Hots cinnamon candies",
+          "2 Tbsp butter",
+          "2 Tbsp honey",
+          "1 tsp apple cider vinegar"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Combine",
+        "body": "Put the Fireball, brown sugar, Red Hots, butter, honey, and vinegar in a small pan over low heat."
+      },
+      {
+        "title": "Simmer",
+        "body": "Stir until the sugar dissolves and the Red Hots melt all the way in. Simmer 2-3 minutes until it thickens slightly and turns a deep red. The alcohol cooks off, leaving just the cinnamon-sweet flavor."
+      },
+      {
+        "title": "Brush it on",
+        "body": "Brush a heavy coat over whatever you're cooking in the last 30-45 minutes — pork loin, pork butt, ribs, chicken — and let it set and get tacky. Don't put it on too early or it burns."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "The glaze sets like a candy shell — wait until the last stretch of the cook to brush it on.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "If it tastes too sweet, add a little more vinegar — a teaspoon at a time until it balances.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "The Red Hots are what make it red and double the cinnamon. Without them it's still good, just not as red and not as much cinnamon punch.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "The alcohol cooks off in the simmer — what's left is just the cinnamon-sweet flavor, so it's fine for a family cook.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-fireball-whiskey-glaze.jpg",
+    "finish": "Brush on in the last 30-45 minutes of the cook. Let it set and get tacky before serving.",
+    "pitTemp": "Stovetop",
+    "school": null
   }
 ]
