@@ -17240,5 +17240,88 @@
     "finish": "Rest 15-20 minutes loose-tented, slice between bones, serve hot with Ember Fireball Butterscotch Sauce on the side.",
     "pitTemp": "225-250°F",
     "school": null
+  },
+  {
+    "title": "Ember Smoked Swiss Steak",
+    "slug": "ember-smoked-swiss-steak",
+    "region": "southern",
+    "protein": "beef",
+    "difficulty": "medium",
+    "hours": {
+      "min": 2,
+      "max": 3
+    },
+    "servings": "4-6",
+    "wood": "hickory",
+    "summary": "Round steak pounded tender, dredged in seasoned flour, kissed with smoke, then braised low and slow in a rich tomato, onion, and pepper sauce until it falls apart.",
+    "story": "Old-school Swiss steak, Kelly's way — the steak gets smoke before it goes into the braise, so the tomato sauce picks up a little of the fire too.",
+    "ingredients": [
+      {
+        "group": "Steak",
+        "items": [
+          "2 lb beef round steak, about 3/4 inch thick, pounded to 1/2 inch",
+          "1/2 cup all-purpose flour",
+          "1 tsp kosher salt",
+          "1 tsp black pepper",
+          "1 tsp garlic powder",
+          "1 tsp smoked paprika"
+        ]
+      },
+      {
+        "group": "Braise",
+        "items": [
+          "2 Tbsp oil or bacon drippings",
+          "1 large onion, sliced",
+          "1 green bell pepper, sliced",
+          "2 stalks celery, sliced",
+          "2 cloves garlic, minced",
+          "1 can (28 oz) crushed tomatoes",
+          "1 cup beef broth",
+          "1 Tbsp Worcestershire sauce",
+          "1 tsp sugar",
+          "1 tsp dried oregano"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prep the steak",
+        "body": "Pound the round steak to about 1/2 inch thick. Mix the flour, salt, pepper, garlic powder, and paprika. Dredge the steak on both sides, pressing the flour in."
+      },
+      {
+        "title": "Smoke",
+        "body": "Steak on the smoker at 250-275°F, hickory, for about 45 minutes — just enough to pick up smoke and set the crust. You're not cooking it through here."
+      },
+      {
+        "title": "Sear and build the braise",
+        "body": "Heat the oil in a Dutch oven or heavy pan over medium-high. Sear the steak 2-3 minutes a side until browned. Pull it out. In the same pan, cook the onion, pepper, and celery until softened, about 5 minutes. Stir in the garlic for 30 seconds."
+      },
+      {
+        "title": "Braise",
+        "body": "Pour in the crushed tomatoes, beef broth, Worcestershire, sugar, and oregano. Nestle the steak back in, spooning sauce over the top. Cover and braise — either back on the smoker at 250°F or in a 325°F oven — for 1.5 to 2 hours, until the steak is fork-tender."
+      },
+      {
+        "title": "Serve",
+        "body": "Slice or pull the steak apart, spoon the sauce and vegetables over the top. Good over mashed potatoes or rice."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Pounding the steak thin and dredging it in flour is what makes it tender — don't skip the pounding.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "If the sauce gets too thick during the braise, add a splash of beef broth.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "The smoke step is short on purpose — you want a kiss of smoke, not a full smoke ring on a braised steak.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-smoked-swiss-steak.jpg",
+    "finish": "Serve hot, sauce and vegetables spooned over, with mashed potatoes or rice.",
+    "pitTemp": "250-275°F",
+    "school": null
   }
 ]
