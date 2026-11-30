@@ -16861,5 +16861,104 @@
     "summary": "A blueberry coffee cake from Carla's family German cookbook — tender crumb, berries all through it, cinnamon streusel on top.",
     "title": "Blueberry Coffee Cake",
     "wood": "Pantry"
+  },
+  {
+    "title": "Ember Orange Cranberry Pulled Pork",
+    "slug": "ember-orange-cranberry-pulled-pork",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "medium",
+    "hours": {
+      "min": 8,
+      "max": 10
+    },
+    "servings": "10-12",
+    "wood": "apple",
+    "summary": "Christmas pulled pork with a bright orange-cranberry glaze mixed all through it — sweet, tart, and mild.",
+    "story": "A Christmas pork butt built around orange and cranberry. The rub carries the orange and spice, the glaze brings the cranberry, and it all gets mixed through the pulled pork.",
+    "ingredients": [
+      {
+        "group": "For the rub",
+        "items": [
+          "1/2 cup brown sugar",
+          "1 Tbsp kosher salt",
+          "1 Tbsp black pepper",
+          "1 Tbsp smoked paprika",
+          "1 Tbsp garlic powder",
+          "1 Tbsp onion powder",
+          "2 Tbsp dried orange peel",
+          "1 tsp cinnamon",
+          "1/2 tsp nutmeg"
+        ]
+      },
+      {
+        "group": "For the glaze",
+        "items": [
+          "12 oz fresh cranberries (one bag)",
+          "1 cup orange juice",
+          "zest of 2 oranges",
+          "1/2 cup brown sugar",
+          "1/2 tsp cinnamon",
+          "1/4 tsp nutmeg",
+          "1 Tbsp cornstarch mixed with 2 Tbsp cold water",
+          "2 Tbsp corn syrup",
+          "optional 1/4 tsp crushed red pepper for heat"
+        ]
+      },
+      {
+        "group": "For the pork",
+        "items": [
+          "1 pork butt, 8 to 10 pounds"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Rub the butt",
+        "body": "Mix the rub together and coat the butt all over. Rest overnight in the fridge, or at least 1 hour."
+      },
+      {
+        "title": "Smoke low",
+        "body": "Smoke at 225°F."
+      },
+      {
+        "title": "Bump the heat",
+        "body": "At about 120°F internal, once the bark has color and it quits taking smoke, bump to 265°F."
+      },
+      {
+        "title": "Wrap",
+        "body": "At 165°F internal, wrap in foil or butcher paper."
+      },
+      {
+        "title": "Finish",
+        "body": "Cook to 205°F internal."
+      },
+      {
+        "title": "Rest and pull",
+        "body": "Rest 30 to 45 minutes, then pull."
+      },
+      {
+        "title": "Make the glaze",
+        "body": "Simmer the cranberries, orange juice, zest, brown sugar, cinnamon, and nutmeg until the cranberries pop. Stir in the cornstarch slurry and cook 1 to 2 minutes until thick. Stir in the corn syrup at the end for shine. Add red pepper only if you want heat."
+      },
+      {
+        "title": "Mix it in",
+        "body": "Mix the glaze all through the pulled pork."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Meat stops taking on smoke around 120°F — once the bark has color, bump the heat to push through.",
+        "voice": "Kelly"
+      },
+      {
+        "text": "Cornstarch thickens the glaze without cooking it down and dulling the orange and cranberry.",
+        "voice": "Kelly"
+      }
+    ],
+    "image": "/images/ember-orange-cranberry-pulled-pork.jpg",
+    "finish": "Serve warm.",
+    "pitTemp": "225-265°F",
+    "school": null
   }
 ]
