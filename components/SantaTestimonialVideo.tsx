@@ -32,10 +32,15 @@ export default function SantaTestimonialVideo() {
           <button
             type="button"
             onClick={() => setStarted(true)}
-            className="absolute inset-0 flex h-full w-full items-center justify-center bg-bark"
+            className="absolute inset-0 flex h-full w-full items-center justify-center"
             aria-label="Play Santa's Smoke and Ember testimonial video"
           >
-            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-ember text-3xl text-cream">
+            <img
+              src="/images/santa-testimonial-poster.jpg"
+              alt="Santa holding a phone with the Smoke and Ember app — one recipe a day till Christmas"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-ember text-3xl text-cream">
               ▶
             </span>
           </button>
