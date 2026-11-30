@@ -17730,5 +17730,101 @@
     "finish": "Pile it high on a plate or a bun with your favorite sauce.",
     "pitTemp": "225-265°F",
     "school": null
+  },
+  {
+    "title": "Tini's Mac and Cheese",
+    "slug": "tinis-mac-and-cheese",
+    "region": "southern",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 1,
+      "max": 2
+    },
+    "servings": "8-10",
+    "wood": "apple",
+    "summary": "Tini Younger's viral mac and cheese — cavatappi, three cheeses, and a rich roux sauce — finished in the smoker for a little kiss of smoke and a golden crust.",
+    "story": "This is Tini Younger's mac and cheese, the one that broke the internet. Tini's a trained chef — she was on Gordon Ramsay's Next Level Chef — and her mac and cheese video took off in November 2023 with over a hundred million views. She says she spent four years working on it, and it's in her cookbook, Today We Are Cooking. Cavatappi instead of elbows, three cheeses, a roux sauce with evaporated milk and heavy cream, and a spoonful of Dijon. Kelly's twist is finishing it in the smoker instead of just the oven — a little smoke on top of all that cheese.",
+    "ingredients": [
+      {
+        "group": "The pasta",
+        "items": [
+          "1 lb cavatappi pasta",
+          "Kosher salt, for the pasta water"
+        ]
+      },
+      {
+        "group": "The cheese",
+        "items": [
+          "16 oz low-moisture mozzarella cheese, grated",
+          "16 oz Colby Jack cheese, grated",
+          "8 oz sharp cheddar cheese, grated"
+        ]
+      },
+      {
+        "group": "The sauce",
+        "items": [
+          "3 Tbsp unsalted butter, plus more for greasing the dish",
+          "3 Tbsp all-purpose flour",
+          "1 (12 oz) can evaporated milk",
+          "2 cups heavy cream",
+          "1 Tbsp Dijon mustard",
+          "1 tsp smoked paprika",
+          "3/4 tsp kosher salt",
+          "1/2 tsp garlic powder",
+          "1/2 tsp black pepper"
+        ]
+      },
+      {
+        "group": "To finish",
+        "items": [
+          "1 Tbsp chopped chives (optional)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prep the dish",
+        "body": "Heat the oven to 350°F. Butter a 9 by 13 dish real good."
+      },
+      {
+        "title": "Cook the pasta",
+        "body": "Boil the cavatappi in salted water till it's just shy of done, then drain it."
+      },
+      {
+        "title": "Mix the cheese",
+        "body": "Mix all three cheeses together in a bowl and split them into two even piles."
+      },
+      {
+        "title": "Make the sauce",
+        "body": "Melt the butter in a skillet, stir in the flour, and cook it about a minute to make your roux. Stir in the paprika, salt, garlic powder, and pepper. Pour in the evaporated milk and the heavy cream, whisk it till it thickens up. Stir in the Dijon, then add one pile of the cheese and stir till it melts in."
+      },
+      {
+        "title": "Build it",
+        "body": "Toss the pasta in the sauce, pour it all in the dish, and spread the other pile of cheese over the top."
+      },
+      {
+        "title": "Bake, then smoke",
+        "body": "Bake it 20 minutes in the oven till it's getting bubbly. Then move it to the smoker at 250-275°F with apple wood for 10-15 minutes to finish — picks up a little smoke and sets the golden crust. No smoker, just hit it under the broiler a minute or two."
+      },
+      {
+        "title": "Rest",
+        "body": "Let it sit about 5 minutes before you cut into it."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Grate the cheese yourself — the bagged shredded stuff has powder on it that makes the sauce grainy.",
+        "voice": "kelly"
+      },
+      {
+        "text": "Go light on the smoke. Cheese takes it on fast, and too much will turn it bitter.",
+        "voice": "kelly"
+      }
+    ],
+    "image": "/images/tinis-mac-and-cheese.jpg",
+    "finish": "Spoon it up hot with a little chives on top.",
+    "pitTemp": "250-275°F",
+    "school": null
   }
 ]
