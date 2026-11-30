@@ -17239,7 +17239,8 @@
     "image": "/images/ember-fireball-whiskey-spare-ribs.jpg",
     "finish": "Rest 15-20 minutes loose-tented, slice between bones, serve hot with Ember Fireball Butterscotch Sauce on the side.",
     "pitTemp": "225-250°F",
-    "school": null
+    "school": null,
+    "video": "/images/ember-fireball-whiskey-spare-ribs.mp4"
   },
   {
     "title": "Ember Smoked Swiss Steak",
@@ -17323,7 +17324,8 @@
     "image": "/images/ember-smoked-swiss-steak.jpg",
     "finish": "Serve hot, sauce and vegetables spooned over, with mashed potatoes or rice.",
     "pitTemp": "250-275°F",
-    "school": null
+    "school": null,
+    "video": "/images/ember-smoked-swiss-steak.mp4"
   },
   {
     "title": "Ember Smoked Salisbury Steak",
@@ -17409,7 +17411,8 @@
     "image": "/images/ember-smoked-salisbury-steak.jpg",
     "finish": "Serve hot, patties smothered in mushroom onion gravy, with mashed potatoes, egg noodles, or rice.",
     "pitTemp": "250-275°F",
-    "school": null
+    "school": null,
+    "video": "/images/ember-smoked-salisbury-steak.mp4"
   },
   {
     "title": "Ember Fireball Whiskey Glaze",
