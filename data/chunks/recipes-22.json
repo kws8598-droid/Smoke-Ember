@@ -17324,5 +17324,91 @@
     "finish": "Serve hot, sauce and vegetables spooned over, with mashed potatoes or rice.",
     "pitTemp": "250-275°F",
     "school": null
+  },
+  {
+    "title": "Ember Smoked Salisbury Steak",
+    "slug": "ember-smoked-salisbury-steak",
+    "region": "southern",
+    "protein": "beef",
+    "difficulty": "easy",
+    "hours": {
+      "min": 1,
+      "max": 2
+    },
+    "servings": "4-6",
+    "wood": "hickory",
+    "summary": "Seasoned ground beef patties kissed with smoke, then simmered in a rich mushroom and onion gravy until tender — old-school comfort food, Kelly's way.",
+    "story": "Salisbury steak is a diner classic, but Kelly's version gets smoke on the patties first, then finishes in a mushroom onion gravy that soaks up a little of the fire.",
+    "ingredients": [
+      {
+        "group": "Patties",
+        "items": [
+          "2 lb ground beef (80/20)",
+          "1/2 cup breadcrumbs",
+          "1 large egg",
+          "1 small onion, finely diced",
+          "2 cloves garlic, minced",
+          "1 Tbsp Worcestershire sauce",
+          "1 tsp kosher salt",
+          "1 tsp black pepper",
+          "1 tsp garlic powder",
+          "1 tsp onion powder"
+        ]
+      },
+      {
+        "group": "Mushroom onion gravy",
+        "items": [
+          "2 Tbsp butter",
+          "8 oz mushrooms, sliced",
+          "1 large onion, sliced",
+          "2 cloves garlic, minced",
+          "2 Tbsp all-purpose flour",
+          "2 cups beef broth",
+          "1 Tbsp Worcestershire sauce",
+          "1 tsp soy sauce",
+          "Salt and pepper to taste"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Make the patties",
+        "body": "Mix the ground beef, breadcrumbs, egg, diced onion, garlic, Worcestershire, salt, pepper, garlic powder, and onion powder — just until combined, don't overwork it. Shape into 6 oval patties, about 3/4 inch thick."
+      },
+      {
+        "title": "Smoke",
+        "body": "Patties on the smoker at 250-275°F, hickory, for 30-40 minutes — just enough to pick up smoke and set the outside. They'll finish in the gravy."
+      },
+      {
+        "title": "Build the gravy",
+        "body": "Melt the butter in a large skillet or Dutch oven over medium heat. Cook the mushrooms and sliced onion until softened and starting to brown, about 8 minutes. Stir in the garlic for 30 seconds. Sprinkle in the flour, stir and cook 1 minute. Slowly pour in the beef broth, stirring, then add the Worcestershire and soy sauce. Bring to a simmer until it thickens slightly."
+      },
+      {
+        "title": "Simmer the patties",
+        "body": "Nestle the smoked patties into the gravy, spooning some over the top. Cover and simmer on low — on the smoker at 250°F or on the stovetop — for 30-40 minutes, until the patties are cooked through and tender."
+      },
+      {
+        "title": "Serve",
+        "body": "Spoon the patties with plenty of mushroom onion gravy over the top. Good over mashed potatoes, egg noodles, or rice."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Don't overwork the beef when mixing — light hands keep the patties tender.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "The smoke step is short — you want a kiss of smoke, not a full cook, since they finish in the gravy.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "If the gravy gets too thick, add a splash of beef broth. If it's too thin, simmer it uncovered for a few minutes.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-smoked-salisbury-steak.jpg",
+    "finish": "Serve hot, patties smothered in mushroom onion gravy, with mashed potatoes, egg noodles, or rice.",
+    "pitTemp": "250-275°F",
+    "school": null
   }
 ]
