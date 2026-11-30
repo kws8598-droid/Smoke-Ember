@@ -17569,5 +17569,70 @@
     "finish": "Rest 15-20 minutes, then slice between the bones and serve.",
     "pitTemp": "250°F",
     "school": null
+  },
+  {
+    "title": "Ember Franklin's Chicken Mop",
+    "slug": "ember-franklins-chicken-mop",
+    "region": "texas",
+    "protein": "sauces",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0,
+      "max": 1
+    },
+    "servings": "about 1 cup",
+    "wood": "Pantry",
+    "summary": "A thin, tangy mop for smoked chicken — vinegar, butter, Dijon mustard, honey, black pepper, and a touch of cayenne. Brush it on a few times during the cook to keep the bird moist and build flavor. Aaron Franklin's mop from \"Franklin Smoke,\" with the sherry vinegar swapped out for apple cider vinegar.",
+    "story": "Aaron Franklin mops his smoked chicken with this — a thin vinegar-butter mop, brushed on three times during the cook. Kelly swapped the sherry vinegar out for apple cider vinegar and added a touch of cayenne for warmth.",
+    "ingredients": [
+      {
+        "group": "The mop",
+        "items": [
+          "1/2 cup apple cider vinegar",
+          "1/4 cup unsalted butter",
+          "2 Tbsp Dijon mustard",
+          "1 Tbsp honey",
+          "1 Tbsp freshly ground black pepper",
+          "1/4 tsp cayenne pepper",
+          "1/2 tsp kosher salt"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Combine",
+        "body": "Put the vinegar, butter, Dijon mustard, honey, black pepper, cayenne, and salt in a small pan over low heat."
+      },
+      {
+        "title": "Warm through",
+        "body": "Stir until the butter melts and it forms a thin sauce. Don't boil it."
+      },
+      {
+        "title": "Mop it on",
+        "body": "Brush it on the chicken a few times during the cook — Franklin does it after 25 minutes, then every 15 minutes after that. Works on pork too."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "The butter is what makes it cling — without it, the vinegar just runs off.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Mop it on a few times during the cook, not just at the end. Franklin does 3 rounds.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "If it gets too thick, thin it with a splash of apple juice or water.",
+        "voice": "Bruno"
+      },
+      {
+        "text": "Works on chicken, pork chops, ribs — anything that needs moisture during a long smoke.",
+        "voice": "Bruno"
+      }
+    ],
+    "image": "/images/ember-franklins-chicken-mop.jpg",
+    "finish": "Brush on a few times during the cook. Let the last coat set before serving.",
+    "pitTemp": "Stovetop",
+    "school": null
   }
 ]
