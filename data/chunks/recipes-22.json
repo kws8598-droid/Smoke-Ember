@@ -17637,5 +17637,97 @@
     "finish": "Brush on a few times during the cook. Let the last coat set before serving.",
     "pitTemp": "Stovetop",
     "school": null
+  },
+  {
+    "title": "Ember Pulled Pork",
+    "slug": "ember-pulled-pork",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "medium",
+    "hours": {
+      "min": 8,
+      "max": 10
+    },
+    "servings": "10-12",
+    "wood": "hickory",
+    "summary": "The classic, done Kelly's way. A pork butt smoked low and slow till it falls apart, wrapped when the bark sets, pulled at 205 and piled high.",
+    "story": "This is the one folks come back for. No fancy glaze, no tricks — just a pork butt, a sweet rub, hickory smoke, and time. Cook it to feel, not the clock.",
+    "ingredients": [
+      {
+        "group": "The butt",
+        "items": [
+          "1 bone-in pork butt, 8-10 lb",
+          "Yellow mustard, for the binder"
+        ]
+      },
+      {
+        "group": "The rub",
+        "items": [
+          "1/2 cup brown sugar",
+          "1/4 cup kosher salt",
+          "2 Tbsp black pepper",
+          "2 Tbsp smoked paprika",
+          "1 Tbsp garlic powder",
+          "1 Tbsp onion powder",
+          "1 tsp cayenne"
+        ]
+      },
+      {
+        "group": "The spritz",
+        "items": [
+          "1 cup apple juice",
+          "1/2 cup apple cider vinegar"
+        ]
+      },
+      {
+        "group": "The wrap",
+        "items": [
+          "1/2 cup apple juice",
+          "2 Tbsp brown sugar",
+          "2 Tbsp butter"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Trim and rub",
+        "body": "Trim the fat cap down to about 1/4 inch. Slather the butt all over with mustard, then coat it heavy with the rub. Let it sit while the smoker comes up to temp."
+      },
+      {
+        "title": "Smoke low",
+        "body": "On the smoker at 225°F, fat cap up. Smoke 3-4 hours till the bark sets and the color looks right."
+      },
+      {
+        "title": "Spritz",
+        "body": "Once the bark sets, spritz with the apple juice and vinegar every 20 minutes or so."
+      },
+      {
+        "title": "Bump and wrap",
+        "body": "When the butt hits about 165°F inside, bump the smoker to 265°F. Lay out two sheets of foil, pour in the apple juice, brown sugar, and butter, set the butt in it, and wrap it tight."
+      },
+      {
+        "title": "Cook to pull",
+        "body": "Keep cooking till it hits 205°F inside and the bone wiggles loose. Every butt is different — cook to feel, not the clock."
+      },
+      {
+        "title": "Rest and pull",
+        "body": "Rest it loose-tented 30 minutes. Pull it apart by hand, mix in some of the juices from the foil, and pile it high."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "The bone tells you when it's done — when it wiggles loose, it's ready.",
+        "voice": "kelly"
+      },
+      {
+        "text": "Don't rush the rest. Thirty minutes lets the juices settle back in.",
+        "voice": "kelly"
+      }
+    ],
+    "image": "/images/ember-pulled-pork.jpg",
+    "video": "/images/ember-pulled-pork.mp4",
+    "finish": "Pile it high on a plate or a bun with your favorite sauce.",
+    "pitTemp": "225-265°F",
+    "school": null
   }
 ]
