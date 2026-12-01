@@ -18125,5 +18125,84 @@
       "Make-ahead: crust disks keep 3 days in the fridge or 3 months frozen. Bake the pie the day you serve it, or a day ahead. Don't assemble it and hold it unbaked — the apple juices soak into the bottom crust."
     ],
     "image": "/images/ember-apple-pie.jpg"
+  },
+  {
+    "title": "Mama Price's Jam Cake",
+    "slug": "mama-prices-jam-cake",
+    "region": "appalachia",
+    "protein": "desserts",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 1,
+      "max": 2
+    },
+    "servings": "12 slices",
+    "wood": "None — oven 350°F",
+    "pitTemp": "350°F",
+    "finish": "Sides pull away from the pan, icing thickened",
+    "summary": "An old handwritten three-layer jam cake from Mama Price — spice cake with blackberry jam, pineapple, raisins, and coconut baked right in, frosted with icing cooked from the batter itself.",
+    "story": "Twana Chelle shared this one with me — Mama Price, her dad's mom. These are the kind of recipes I love, a taste of our childhood. It's an old recipe-notes page with every ingredient checked off, a three-layer cake — that's why it bakes in three separate pans. The icing is made right from the batter itself: hold back a cup and a half, cook it low with brown sugar, white sugar, and butter until it thickens, and pour it over the whole cake till it's covered.",
+    "ingredients": [
+      {
+        "group": "Cake",
+        "items": [
+          "3 cups self-rising flour",
+          "2 cups white sugar",
+          "1 cup butter",
+          "1 cup blackberry jam (any jam works — blackberry most of the time)",
+          "1 cup milk",
+          "1 can (20 oz) crushed pineapple",
+          "1 cup raisins",
+          "1 cup chopped English walnuts (optional)",
+          "1 1/2 cups coconut flake",
+          "1 tsp allspice",
+          "1 tsp cloves",
+          "1 tsp cinnamon",
+          "2 tsp vanilla",
+          "3 eggs"
+        ]
+      },
+      {
+        "group": "Icing",
+        "items": [
+          "1 1/2 cups reserved batter",
+          "1 cup brown sugar",
+          "1/2 cup white sugar",
+          "1/2 cup butter"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mix it all together.",
+        "body": "Mix all the cake ingredients together in a big bowl until combined."
+      },
+      {
+        "title": "Hold back the batter for icing.",
+        "body": "Take out 1 1/2 cups of the batter and set it aside for the icing."
+      },
+      {
+        "title": "Bake.",
+        "body": "Pour into three greased cake pans. Bake at 350°F for 35 minutes, or until the sides pull away from the pan. Cool a bit."
+      },
+      {
+        "title": "Make the icing.",
+        "body": "Put the reserved batter, brown sugar, white sugar, and butter in a saucepan. Cook over low heat, stirring, until it thickens."
+      },
+      {
+        "title": "Frost.",
+        "body": "Stack the three layers and pour the warm icing over the top and down the sides until the whole cake is covered."
+      },
+      {
+        "title": "Let it sit.",
+        "body": "Cover the cake and let it sit for at least three days before you cut it — that's what lets the frosting build up and set. While it sits, set a little cup with a shot of bourbon or brandy beside the cake under the cover."
+      }
+    ],
+    "proTips": [
+      "The jam is the flavor — blackberry most of the time, but about any jam works in this one.",
+      "The icing is cooked batter, not a powdered sugar frosting — cook it low and slow until it thickens.",
+      "Don't cut it early — cover it and let it sit at least three days, with a little cup of bourbon or brandy beside it while it sets. That's what lets the frosting build up."
+    ],
+    "image": "/images/mama-prices-jam-cake.jpg"
   }
 ]
