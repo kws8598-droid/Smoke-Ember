@@ -18596,5 +18596,66 @@
     "image": "/images/ember-starbucks-gingerbread-loaf.jpg",
     "finish": "Cool completely, then frost.",
     "pitTemp": "Oven 350°F"
+  },
+  {
+    "title": "Ember Burnt Sugar Fudge (1943)",
+    "slug": "ember-burnt-sugar-fudge",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "medium",
+    "hours": {
+      "min": 0.5,
+      "max": 1
+    },
+    "servings": "25 large pieces",
+    "wood": "None",
+    "summary": "A wartime caramelised-sugar fudge — no chocolate, no eggs, margarine instead of butter — cooked to soft-ball stage and beaten till the gloss leaves.",
+    "story": "Out of Woman's Day Kitchen, October 1943 — a wartime fudge, when butter and chocolate were scarce. The sugar itself does the work: a third of it burned dark golden first, then the rest cooked with milk to soft ball. It cost 54 cents to make a pan of 25 large pieces. Same neighborhood as the jam cake icing — 238°F, soft-ball stage, is where it sets.",
+    "ingredients": [
+      {
+        "group": "Fudge",
+        "items": [
+          "3 1/2 cups granulated sugar",
+          "1/2 cup hot water",
+          "2 cups milk",
+          "2 Tbsp dark or light corn syrup",
+          "1 Tbsp margarine",
+          "1/8 tsp salt",
+          "1 tsp vanilla",
+          "1/2 cup chopped walnuts"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Burn the sugar",
+        "body": "Sprinkle 1/3 cup of the sugar into a medium heavy saucepan over medium heat. Let it melt and burn until dark golden."
+      },
+      {
+        "title": "Build the batch",
+        "body": "Take it off the heat; slowly add the hot water, the remaining sugar, the milk, and the corn syrup. Stir until the sugar is moistened, then return to the heat."
+      },
+      {
+        "title": "Cook to soft ball",
+        "body": "Cook until a soft ball forms in cold water, 238°F on a candy thermometer."
+      },
+      {
+        "title": "Beat it",
+        "body": "Take it off the heat; add the margarine and salt. Cool slightly, add the vanilla, and beat until thick and the gloss begins to disappear."
+      },
+      {
+        "title": "Pan it",
+        "body": "Stir in the walnuts and pour at once into a margarine-greased 8-inch pan. Cut while still warm into large pieces; when cold, wrap each piece in wax paper."
+      }
+    ],
+    "proTips": [
+      "238°F is soft-ball stage — same neighborhood as the jam cake icing setting at 235°F. A thermometer takes the guess out of it.",
+      "Burn the sugar dark golden, not black — black is bitter and there's no coming back from it.",
+      "Beat until the gloss just starts to leave; that's the fudge setting up. Pour it at once or it sets in the pan.",
+      "Wrap each piece in wax paper when cold — that's how they kept it in 1943."
+    ],
+    "image": "/images/ember-burnt-sugar-fudge.jpg",
+    "finish": "Cut while still warm; wrap each piece in wax paper when cold.",
+    "pitTemp": "Stovetop"
   }
 ]
