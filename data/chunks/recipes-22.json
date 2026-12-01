@@ -18262,5 +18262,63 @@
       "Fully cooked ham pulls at 140°F — cook to temperature, not time."
     ],
     "image": "/images/ember-star-studded-ham.jpg"
+  },
+  {
+    "title": "White Christmas Punch",
+    "slug": "white-christmas-punch",
+    "region": "backyard",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.1,
+      "max": 0.25
+    },
+    "servings": "About 10 glasses",
+    "wood": "None",
+    "pitTemp": "Chilled",
+    "finish": "Cold, fizzy, and white, with cranberries and mint on top.",
+    "summary": "A white Christmas punch — pineapple juice and coconut milk under lemon-lime fizz, served over ice with fresh cranberries and mint.",
+    "story": "Kelly sent over a Charlie Cooks graphic for this one — pineapple juice, coconut milk, and lemon-lime soda, white as snow in a mason jar with cranberries and mint on top. Family-friendly as poured; the grown-ups can spike their own glass.",
+    "ingredients": [
+      {
+        "group": "The punch",
+        "items": [
+          "2 1/4 cups pineapple juice, chilled",
+          "2 1/4 cups coconut milk, chilled",
+          "1 liter lemon-lime soda, chilled"
+        ]
+      },
+      {
+        "group": "To serve",
+        "items": [
+          "Ice",
+          "Fresh cranberries, for garnish",
+          "Fresh mint leaves, for garnish"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Chill everything first.",
+        "body": "Juice, coconut milk, and soda all cold before they meet, so the punch stays crisp and the ice doesn't melt down fast."
+      },
+      {
+        "title": "Stir the base.",
+        "body": "Pour the pineapple juice and coconut milk into a pitcher or punch bowl and stir well. Coconut milk likes to separate, so give it a good stir."
+      },
+      {
+        "title": "Add the fizz last.",
+        "body": "Pour in the chilled lemon-lime soda right before serving, gentle stir, so it keeps its sparkle."
+      },
+      {
+        "title": "Serve over ice.",
+        "body": "Fill glasses with ice, pour the punch over, and drop in a few fresh cranberries with a mint leaf on top."
+      }
+    ],
+    "proTips": [
+      "Keep the base family-friendly — the punch bowl stays as-is; adults can spike their own glass if they want to, never the bowl.",
+      "Shake the can or carton of coconut milk well before measuring; if it looks separated in the bowl, another stir fixes it."
+    ],
+    "image": "/images/white-christmas-punch.jpg"
   }
 ]
