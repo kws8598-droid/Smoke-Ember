@@ -19657,5 +19657,161 @@
     "summary": "Three tender lemon layers studded with fresh blueberries, stacked up with rich cream cheese frosting — with a bottled blueberry puree drizzled into poked holes so the blueberry stands up to the lemon.",
     "title": "Ember Lemon Blueberry Layer Cake",
     "wood": null
+  },
+  {
+    "difficulty": "medium",
+    "finish": "Rest 20-30 minutes before slicing.",
+    "hours": {
+      "max": 4,
+      "min": 3
+    },
+    "image": "/images/ember-standing-rib-roast.jpg",
+    "ingredients": [
+      {
+        "group": "The roast",
+        "items": [
+          "1 bone-in standing rib roast, 3 bones (about 6-7 lbs), bones frenched and tied",
+          "Kosher salt, for the dry brine (about 1 tsp per pound)"
+        ]
+      },
+      {
+        "group": "Garlic-herb butter",
+        "items": [
+          "1/2 cup unsalted butter, softened",
+          "6 cloves garlic, minced",
+          "2 Tbsp fresh rosemary, chopped",
+          "2 Tbsp fresh thyme leaves",
+          "1 Tbsp coarse black pepper"
+        ]
+      },
+      {
+        "group": "Horseradish cream",
+        "items": [
+          "1/2 cup sour cream",
+          "2 Tbsp prepared horseradish",
+          "1 tsp lemon juice",
+          "Pinch of salt"
+        ]
+      },
+      {
+        "group": "Au jus",
+        "items": [
+          "The pan drippings",
+          "1 cup beef broth"
+        ]
+      }
+    ],
+    "pitTemp": "Oven 250°F, sear 500°F",
+    "proTips": [
+      "Dry-brine it overnight uncovered in the fridge — the salt seasons it deep and dries the outside so the crust browns hard.",
+      "Pull it at 120°F for medium-rare — it climbs to about 130°F while it rests.",
+      "Let it rest twice: once after the slow roast so the juices settle, and again after the sear.",
+      "Cut the strings and slice between the bones — the bones come off clean and make a second serving."
+    ],
+    "protein": "beef",
+    "region": "backyard",
+    "servings": "6-8",
+    "slug": "ember-standing-rib-roast",
+    "steps": [
+      {
+        "body": "The day before, salt the roast all over with about 1 tsp of kosher salt per pound. Set it on a rack over a pan, uncovered, in the fridge overnight.",
+        "title": "Dry brine overnight"
+      },
+      {
+        "body": "Take the roast out an hour before cooking so it warms up a little. Heat the oven to 250°F. Mash the softened butter with the garlic, rosemary, thyme, and black pepper, and rub it all over the roast, top and sides.",
+        "title": "Rub it"
+      },
+      {
+        "body": "Set the roast bone-side down in a roasting pan. Roast low at 250°F until a thermometer in the center reads 120°F for medium-rare, about 3 to 3 1/2 hours for a 3-bone roast.",
+        "title": "Roast low and slow"
+      },
+      {
+        "body": "Take it out and let it rest 20 minutes while you crank the oven to 500°F. The temperature will climb a little while it sits.",
+        "title": "Rest, then heat the oven"
+      },
+      {
+        "body": "Put the roast back in the 500°F oven for 10-15 minutes, until the outside is deep brown and crackling.",
+        "title": "Sear it hot"
+      },
+      {
+        "body": "Rest 15-20 minutes more, then cut the strings, slice between the bones, and serve with the horseradish cream and au jus made from the pan drippings and beef broth.",
+        "title": "Rest and slice"
+      }
+    ],
+    "story": "This is the standard Christmas rib roast — the one that sits in the middle of the table and everybody stares at. No smoker, no grill, just the oven: low and slow first so it's rosy red edge to edge, then a hard hot sear at the end for the crust. Kelly picked the reverse sear for this one.",
+    "summary": "A bone-in standing rib roast, dry-brined overnight, rubbed with garlic-herb butter, roasted low at 250°F to 120°F, then seared hard at 500°F for a deep brown crust — rosy red edge to edge.",
+    "title": "Ember Standing Rib Roast",
+    "wood": null
+  },
+  {
+    "difficulty": "medium",
+    "finish": "Rest 20-30 minutes before slicing.",
+    "hours": {
+      "max": 3,
+      "min": 2
+    },
+    "image": "/images/ember-crown-roast-of-pork.jpg",
+    "ingredients": [
+      {
+        "group": "The roast",
+        "items": [
+          "1 crown roast of pork, 10 ribs (about 8-10 lbs), bones frenched and tied into a crown",
+          "2 Tbsp kosher salt",
+          "1 Tbsp coarse black pepper",
+          "4 cloves garlic, minced",
+          "2 Tbsp fresh rosemary, chopped",
+          "2 Tbsp fresh thyme leaves",
+          "2 Tbsp olive oil"
+        ]
+      },
+      {
+        "group": "Apple-sausage stuffing",
+        "items": [
+          "1 lb pork sausage",
+          "2 apples, diced",
+          "1 onion, diced",
+          "2 cups breadcrumbs",
+          "1 tsp rubbed sage",
+          "1/2 cup chicken broth"
+        ]
+      }
+    ],
+    "pitTemp": "Oven 350°F",
+    "proTips": [
+      "Ask the butcher to french the bones and tie it into the crown — that's the hard part, and they do it free.",
+      "Cover the bone tips with foil for the first hour so they don't burn, then take it off.",
+      "Paper frills on the bone tips are the classic Christmas look — twist a little foil around each one if you don't have frills.",
+      "Pull it at 145°F — pork dries out fast past that."
+    ],
+    "protein": "pork",
+    "region": "backyard",
+    "servings": "10-12",
+    "slug": "ember-crown-roast-of-pork",
+    "steps": [
+      {
+        "body": "The day before, rub the roast all over with the salt, pepper, garlic, rosemary, thyme, and olive oil. Set it on a rack over a pan, uncovered, in the fridge overnight.",
+        "title": "Season it overnight"
+      },
+      {
+        "body": "Heat the oven to 350°F. Set the crown bone-side down in a roasting pan, cover the bone tips loosely with foil, and roast until a thermometer in the thickest part reads 135°F, about 2 hours.",
+        "title": "Roast it"
+      },
+      {
+        "body": "While it roasts, brown the sausage in a skillet, then stir in the apples, onion, breadcrumbs, sage, and broth until it holds together.",
+        "title": "Make the stuffing"
+      },
+      {
+        "body": "Take the roast out, pull the foil off the bones, and spoon the stuffing into the center of the crown. Put it back in until the center of the meat reads 145°F, about 20-30 minutes more.",
+        "title": "Fill the crown and finish"
+      },
+      {
+        "body": "Rest 20-30 minutes, then slice between the ribs and serve with the stuffing spooned out of the middle.",
+        "title": "Rest and slice"
+      }
+    ],
+    "story": "The crown roast is the showpiece Christmas pork — a whole rack of ribs tied into a circle, bones standing up like a crown, with stuffing piled in the middle. It looks like it took all day and it feeds a whole table. The butcher does the hard part, tying it and frenching the bones; the oven does the rest.",
+    "summary": "A 10-rib crown roast of pork, seasoned overnight, roasted at 350°F and filled with apple-sausage stuffing — the Christmas centerpiece that feeds a whole table.",
+    "title": "Ember Crown Roast of Pork",
+    "wood": null
   }
 ]
