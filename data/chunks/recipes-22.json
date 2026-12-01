@@ -18944,5 +18944,165 @@
     "image": "/images/starlight-double-delight-cake.jpg",
     "finish": "Frost top and sides; refrigerate.",
     "pitTemp": "Oven 350°F"
+  },
+  {
+    "title": "Ember Smoked Pepper Jack Stuffed Burgers",
+    "slug": "ember-smoked-pepper-jack-stuffed-burgers",
+    "region": "backyard",
+    "protein": "beef",
+    "difficulty": "weeknight",
+    "hours": {
+      "min": 0.75,
+      "max": 1
+    },
+    "servings": "6",
+    "wood": "Hickory or pecan",
+    "summary": "Third-pound patties with a pepper jack, cream cheese, jalapeño, and caramelized onion filling sealed inside, smoked low and slow, finished with melted American cheese and garlic aioli on a toasted onion bun.",
+    "story": "Built from the highest-rated smoked stuffed burger out there — LiLi Cooks' smoked cheddar jalapeño burgers at 4.7 stars — with the sealed-pocket method from the 4.9-star cheese-stuffed burgers that everybody rates but nobody smokes. Kelly made it his own: pepper jack and cream cheese with jalapeños and caramelized onions sealed in the middle, his Ember House Rub on the outside, garlic aioli on a toasted onion bun. Kelly hasn't cooked it yet.",
+    "ingredients": [
+      {
+        "group": "The patties",
+        "items": [
+          "2 lbs 90/10 ground beef, cold from the fridge",
+          "Ember House Rub, generously"
+        ]
+      },
+      {
+        "group": "The filling",
+        "items": [
+          "6 oz pepper jack cheese, cut into 6 cubes",
+          "2 oz cream cheese, softened",
+          "2 jalapeños, seeded and diced",
+          "1 small sweet onion, diced and caramelized",
+          "1 Tbsp butter, for the onions"
+        ]
+      },
+      {
+        "group": "The toppings",
+        "items": [
+          "6 slices American cheese",
+          "6 onion buns"
+        ]
+      },
+      {
+        "group": "Garlic aioli",
+        "items": [
+          "1/2 cup mayonnaise",
+          "2 garlic cloves, minced",
+          "1 tsp lemon juice",
+          "Pinch of salt"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Caramelize the onions",
+        "body": "Melt the butter in a skillet over medium-low heat and cook the diced onion slow, stirring now and then, until deep golden and sweet, about 15 minutes. Let it cool a bit before it goes in the filling."
+      },
+      {
+        "title": "Mix the filling",
+        "body": "Stir the cream cheese until smooth, then fold in the diced jalapeños and the caramelized onions. Divide into 6 equal portions and set aside with the pepper jack cubes."
+      },
+      {
+        "title": "Form the discs",
+        "body": "Divide the cold beef into 12 equal portions and flatten each into a thin round disc about 4 inches wide. Work gently and keep the meat cold so the patties stay juicy."
+      },
+      {
+        "title": "Seal the pockets",
+        "body": "Put a pepper jack cube and a spoonful of the cream cheese mixture in the center of 6 discs. Lay a plain disc on top of each one and press the edges firmly together all the way around so the cheese is sealed completely inside. Shape each into a rounded patty about 3/4 inch thick and press a shallow dimple in the center with your thumb."
+      },
+      {
+        "title": "Season and smoke",
+        "body": "Season both sides generously with Ember House Rub. Place the patties directly on a smoker running at 250°F and cook until the center reads 165°F on an instant-read thermometer, about 45 minutes to an hour."
+      },
+      {
+        "title": "Cheese, buns, and aioli",
+        "body": "In the last few minutes, lay a slice of American cheese on each patty and close the lid so it melts. Toast the onion buns cut-side down until golden. Stir the mayo, garlic, lemon juice, and salt together for the aioli."
+      },
+      {
+        "title": "Build and serve",
+        "body": "Rest the patties a few minutes — the center is molten hot. Spread aioli on both bun halves, set the patty on the bottom, and cap it. Serve while the cheese inside is still gooey."
+      }
+    ],
+    "proTips": [
+      "Seal the edges really well, all the way around, or the cheese leaks out onto the grate.",
+      "Keep the beef cold right up until you form the patties — cold fat holds together better and makes a juicier burger.",
+      "Don't press the patties down while they cook. Pressing squeezes out the juice and the cheese.",
+      "Cut your own cubes from a block of pepper jack. Pre-shredded cheese has a coating that keeps it from melting smooth."
+    ],
+    "image": "/images/ember-smoked-pepper-jack-stuffed-burgers.jpg",
+    "finish": "Cook to 165°F in the center, rest a few minutes before serving",
+    "pitTemp": "250°F"
+  },
+  {
+    "title": "Smoked Brussels Sprouts with Maple Vinegar Glaze",
+    "slug": "smoked-maple-brussels-sprouts",
+    "region": "southern",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.75,
+      "max": 1
+    },
+    "servings": "6",
+    "wood": "Apple or cherry",
+    "summary": "Smoky, nutty, sweet-tart — the smoker turns sprouts into the side people actually reach for. Halved, smoked cut-side down till the edges brown, then tossed in a maple-vinegar glaze with bacon scattered over the top.",
+    "story": "Brussels sprouts get a bad name from boiled-to-death childhoods. None of that here. Halved, smoked cut-side down till the edges brown up, then tossed hot in a glaze that's sweet from the maple and tart from the vinegar, with bacon scattered over the top. Smoke, sweet, and tart all at once. Kelly picked the maple-vinegar direction, and bacon and butter both go in.",
+    "ingredients": [
+      {
+        "group": "The sprouts",
+        "items": [
+          "1 1/2 lb Brussels sprouts, trimmed and halved lengthwise",
+          "2 Tbsp olive oil",
+          "1 tsp salt",
+          "1/2 tsp black pepper",
+          "4 slices bacon, cooked crisp and crumbled"
+        ]
+      },
+      {
+        "group": "The glaze",
+        "items": [
+          "3 Tbsp pure maple syrup",
+          "1 1/2 Tbsp apple cider vinegar",
+          "1 tsp Dijon mustard",
+          "1 clove garlic, minced",
+          "1 Tbsp butter"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Trim and halve",
+        "body": "Trim the ends, pull off any yellow leaves, and halve each sprout lengthwise so they cook even."
+      },
+      {
+        "title": "Oil and season",
+        "body": "Toss the halved sprouts with the olive oil, salt, and pepper till they're coated all over."
+      },
+      {
+        "title": "Smoke cut-side down",
+        "body": "Single layer in a perforated grill pan or basket, cut-side down. On the smoker at 250°F over apple or cherry, 35–45 minutes, till they're tender with browned edges. Light wood here — heavy smoke runs right over the glaze."
+      },
+      {
+        "title": "Cook the bacon",
+        "body": "While the sprouts smoke, cook the bacon crisp in a skillet and crumble it."
+      },
+      {
+        "title": "Glaze",
+        "body": "While they smoke, simmer the maple syrup, vinegar, mustard, garlic, and butter, 2–3 minutes, just till it thickens a little."
+      },
+      {
+        "title": "Toss and serve",
+        "body": "Toss the hot sprouts in the glaze and scatter the bacon over the top. Taste them — a pinch more salt or a splash more vinegar if they need it."
+      }
+    ],
+    "proTips": [
+      "Don't overcook them — mushy sprouts are the whole bad reputation in one bite. Tender with browned edges is the target.",
+      "Glaze goes on hot at the end, never at the start — it would just burn off and turn bitter.",
+      "Cut-side down is what browns the edges. Piled up, they just steam."
+    ],
+    "image": "/images/smoked-maple-brussels-sprouts.jpg",
+    "finish": "Toss hot in the glaze, scatter the bacon over the top, and serve.",
+    "pitTemp": "250°F"
   }
 ]
