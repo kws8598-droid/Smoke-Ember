@@ -14,6 +14,13 @@ const BLUEGRASS_PICKS = [
   { title: "You'll Never Leave Harlan Alive", artist: "Patty Loveless", id: "MjFcllICjUc" },
 ];
 
+// Bluegrass Christmas (YouTube embed, tap-to-play — costs the site nothing).
+const CHRISTMAS_BANJO = {
+  title: "Christmas Is Near",
+  artist: "The Stanley Brothers",
+  id: "PA5SbRvk55E",
+};
+
 // A single persistent player that lives in the site layout, so it keeps
 // playing while you click between pages (the layout does not remount on
 // in-app navigation). The picks panel is collapsed with height 0, never
@@ -29,6 +36,11 @@ export default function PlayerBar() {
   const [currentStream, setCurrentStream] = useState(CHRISTMAS_STREAM);
   // Bump to force the YouTube player to remount (reload paused) when stopping.
   const [playerKey, setPlayerKey] = useState(0);
+  // The bluegrass Christmas track is the active player while it was
+  // started with autoplay, even when the picks panel is closed (the panel
+  // never unmounts, so the music keeps playing). Tapping its button again
+  // stops it.
+  const isBanjoPlaying = currentPick.id === CHRISTMAS_BANJO.id && picksAutoplay;
   useEffect(() => {
     // Christmas Classics is a November/December feature: it arrives with
     // the Christmas music on November 1. Checked on the visitor's own clock.
@@ -116,6 +128,30 @@ export default function PlayerBar() {
           >
             Bluegrass Picks {picksOpen ? "▲" : "▼"}
           </button>
+          {showChristmas && (
+            <button
+              type="button"
+              onClick={() => {
+                if (isBanjoPlaying) {
+                  // Stop the bluegrass Christmas music: close the panel and
+                  // reload the player paused, so nothing keeps playing in the
+                  // background.
+                  setPicksAutoplay(false);
+                  setPicksOpen(false);
+                  setPlayerKey((k) => k + 1);
+                  return;
+                }
+                track("play_pick", { song: CHRISTMAS_BANJO.title, artist: CHRISTMAS_BANJO.artist });
+                setPicksAutoplay(true);
+                setCurrentPick(CHRISTMAS_BANJO);
+                setPicksOpen(true);
+              }}
+              aria-label={isBanjoPlaying ? "Stop bluegrass Christmas music" : `Play ${CHRISTMAS_BANJO.title} by ${CHRISTMAS_BANJO.artist}`}
+              className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm text-parchment hover:text-cream"
+            >
+              {isBanjoPlaying ? "❚❚ Bluegrass Christmas" : "🎄 Bluegrass Christmas"}
+            </button>
+          )}
           <span className="text-xs text-subtle">Streams from the stations — costs the site nothing.</span>
         </div>
       </div>
