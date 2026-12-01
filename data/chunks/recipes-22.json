@@ -18878,5 +18878,71 @@
     "image": "/images/ember-cranberry-punch.jpg",
     "finish": "Stir in the chilled ginger ale just before serving.",
     "pitTemp": "Chilled"
+  },
+  {
+    "title": "Starlight Double-Delight Cake",
+    "slug": "starlight-double-delight-cake",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 1,
+      "max": 2
+    },
+    "servings": "12",
+    "wood": "None",
+    "summary": "A 1951 Pillsbury grand-prize chocolate layer cake with peppermint cream cheese frosting — and the trick is the frosting does double duty: two cups of it go right into the batter.",
+    "story": "The $25,000 grand prize winner at the 3rd Pillsbury Bake-Off, 1951, at the Waldorf-Astoria — Helen Weston of La Jolla, California. The trick is one batch of frosting doing double duty: two cups of it go into the batter, and the rest frosts the cake. The recipe says 'margarine or butter' throughout — a 1950s holdover; the testers say use butter.",
+    "ingredients": [
+      {
+        "group": "Frosting",
+        "items": [
+          "2 (3-oz) packages cream cheese, softened",
+          "1/2 cup margarine or butter, softened",
+          "1/2 tsp vanilla",
+          "1/2 tsp peppermint extract",
+          "6 cups powdered sugar",
+          "1/4 cup hot water",
+          "4 oz semisweet chocolate, melted"
+        ]
+      },
+      {
+        "group": "Cake",
+        "items": [
+          "1/4 cup margarine or butter, softened",
+          "3 eggs",
+          "2 cups all-purpose flour",
+          "1 1/2 tsp baking soda",
+          "1 tsp salt",
+          "3/4 cup milk"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Make the frosting first",
+        "body": "Combine the cream cheese, 1/2 cup margarine, vanilla, and peppermint extract; blend until smooth. Add the powdered sugar alternately with the hot water, beating until smooth; add the chocolate and blend well."
+      },
+      {
+        "title": "Build the batter",
+        "body": "In another bowl, combine 2 cups of the frosting mixture and 1/4 cup margarine; blend well. Beat in the eggs one at a time. Add the flour, baking soda, salt, and milk; beat until smooth."
+      },
+      {
+        "title": "Bake",
+        "body": "Heat oven to 350°F; grease and flour two 9-inch round cake pans. Pour in the batter; bake 30–40 minutes, until a toothpick comes out clean."
+      },
+      {
+        "title": "Assemble",
+        "body": "Cool, then stack: one layer top side down, spread with about 1/4 of the frosting, top with the second layer, frost top and sides. Store in the refrigerator. Serves 12."
+      }
+    ],
+    "proTips": [
+      "The frosting goes into the batter — that's the whole trick. Don't skip it.",
+      "Use butter, not margarine — the testers recommend it.",
+      "High altitude (above 3,500 ft): increase the flour to 2 1/2 cups and use 1 1/2 cups of frosting mixture in the cake."
+    ],
+    "image": "/images/starlight-double-delight-cake.jpg",
+    "finish": "Frost top and sides; refrigerate.",
+    "pitTemp": "Oven 350°F"
   }
 ]
