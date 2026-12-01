@@ -17826,5 +17826,114 @@
     "finish": "Spoon it up hot with a little chives on top.",
     "pitTemp": "250-275°F",
     "school": null
+  },
+  {
+    "slug": "ember-peanut-butter-fingers",
+    "title": "Ember Peanut Butter Fingers",
+    "region": "southern",
+    "protein": "desserts",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.5,
+      "max": 0.75
+    },
+    "servings": "24 bars",
+    "wood": "Oven",
+    "pitTemp": "350°F",
+    "finish": "Cool before cutting",
+    "summary": "Peanut butter oat bars with chocolate chips melted on top — an old recipe-box favorite.",
+    "story": "From Patricia Beier's vintage recipe card, rescued from an auction-house recipe box and posted in the Old Fashioned Recipes group on November 30, 2026. Her husband worked for an auction house that threw old recipe boxes away, and she kept them instead. Kelly had this one written up the same night.",
+    "school": null,
+    "image": "/images/ember-peanut-butter-fingers.jpg",
+    "ingredients": [
+      {
+        "group": "Bars",
+        "items": [
+          "1 cup butter, softened",
+          "1 cup sugar",
+          "1 cup brown sugar",
+          "1 egg",
+          "1/3 cup peanut butter",
+          "2 tsp vanilla",
+          "1 cup flour",
+          "1 cup oatmeal",
+          "1 tsp baking soda",
+          "1/2 tsp salt",
+          "1 cup chocolate chips"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cream it",
+        "body": "Heat the oven to 350°F and grease a 9x13 pan. Cream the butter, sugar, and brown sugar together till fluffy."
+      },
+      {
+        "title": "Mix it",
+        "body": "Beat in the egg, peanut butter, and vanilla. Stir in the flour, oatmeal, baking soda, and salt."
+      },
+      {
+        "title": "Bake it",
+        "body": "Spread it in the pan and sprinkle the chocolate chips over the top. Bake 20-25 minutes till the edges are set and golden."
+      },
+      {
+        "title": "Cut it",
+        "body": "Let it cool completely, then cut into bars."
+      }
+    ],
+    "proTips": [
+      "Don't overbake — the edges should set while the center stays soft.",
+      "Let them cool all the way before cutting, or the chocolate chips smear."
+    ]
+  },
+  {
+    "slug": "ember-jane-anns-dump-cake",
+    "title": "Jane Ann's Dump Cake",
+    "region": "southern",
+    "protein": "desserts",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.75,
+      "max": 1
+    },
+    "servings": "12",
+    "wood": "Oven",
+    "pitTemp": "350°F",
+    "finish": "Rest 10 minutes before serving",
+    "summary": "Cherry dump cake — pineapple and cherry pie filling under dry yellow cake mix, butter, coconut, and walnuts.",
+    "story": "Jane Ann — Megan's grandmother, Earl Wallace's daughter — used to make this dump cake. Kelly had it written up on November 30, 2026 from Patricia Beier's vintage recipe card, and confirmed Jane Ann's was cherry. A dump cake is the old five-minute trick: fruit on the bottom, dry cake mix over it, butter on top, bake.",
+    "school": null,
+    "image": "/images/ember-jane-anns-dump-cake.jpg",
+    "ingredients": [
+      {
+        "group": "Cake",
+        "items": [
+          "1 can (20 oz) crushed pineapple, juice and all",
+          "1 can (21 oz) cherry pie filling",
+          "1 box yellow cake mix",
+          "1/2 cup butter, sliced thin",
+          "1/2 cup flaked coconut",
+          "1 cup chopped walnuts"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Fruit first",
+        "body": "Heat the oven to 350°F and grease a 9x13 pan. Dump the crushed pineapple in the bottom, juice and all, and spoon the cherry pie filling over it."
+      },
+      {
+        "title": "Dump the rest",
+        "body": "Sprinkle the dry cake mix evenly over the fruit. Do not stir. Scatter the coconut over the top, lay the butter slices over it all, and sprinkle the walnuts on top."
+      },
+      {
+        "title": "Bake it",
+        "body": "Bake 45-55 minutes till the top is golden and bubbly around the edges. Let it sit 10 minutes before serving. Good warm with ice cream."
+      }
+    ],
+    "proTips": [
+      "Don't stir the layers — that's the whole trick.",
+      "Good warm with a scoop of vanilla ice cream."
+    ]
   }
 ]
