@@ -19,7 +19,7 @@ const quotes = [
 ];
 const house = ["ember-house-rub", "ember-molasses-sauce", "ember-finishing-glaze", "honey-mustard-onion-sauce", "memphis-wet-sauce", "raspberry-chipotle-sauce"];
 const drinksSlugs = ["white-christmas-punch", "youre-a-mean-one-punch", "grinchmas-floats", "christmas-eve-crockpot-hot-chocolate", "mexican-hot-chocolate", "hot-maple-toddy", "hot-apple-toddy", "ember-spiced-apple-punch", "thanksgiving-punch", "sherbet-punch", "ember-halloween-punch", "halloween-smoked-cider", "classic-apple-cider-spritz", "sweet-tea-peach-spritz", "southern-sweet-tea", "peach-sweet-tea", "blackberry-sweet-tea", "raspberry-sweet-tea", "cranberry-orange-sweet-tea", "real-lemonade", "watermelon-lemonade"];
-const christmasSlugs = ["ember-prime-rib-roast", "ember-cherry-dr-pepper-double-smoked-ham", "ember-star-studded-ham", "cherry-dr-pepper-turkey", "southern-oyster-dressing", "jane-anns-oyster-casserole", "lebkuchen", "eggnog-pie", "christmas-snack-mix", "white-christmas-punch", "youre-a-mean-one-punch", "grinchmas-floats", "ember-christmas-jelly-nougat", "bienenstich", "vanillekipferl", "black-forest-cheesecake", "little-debbie-christmas-tree-cheesecake", "ember-christmas-tree-sugar-cookies", "ember-cranberry-brie-pull-apart-bread", "ember-honey-baked-ham", "ember-christmas-stollen", "ember-sugar-cookie-pull-apart-bread", "smoked-prime-rib", "ember-4-cheese-skillet-mac"];
+const christmasSlugs = ["ember-prime-rib-roast", "ember-cherry-dr-pepper-double-smoked-ham", "ember-star-studded-ham", "ember-pulled-pork", "cherry-dr-pepper-turkey", "southern-oyster-dressing", "central-texas-brisket", "jane-anns-oyster-casserole", "lebkuchen", "alabama-white-chicken", "eggnog-pie", "christmas-snack-mix", "white-christmas-punch", "youre-a-mean-one-punch", "grinchmas-floats", "smoked-baby-back-ribs", "ember-christmas-jelly-nougat", "bienenstich", "vanillekipferl", "cedar-plank-salmon", "black-forest-cheesecake", "little-debbie-christmas-tree-cheesecake", "ember-christmas-tree-sugar-cookies", "smoked-pork-loin", "ember-cranberry-brie-pull-apart-bread", "ember-honey-baked-ham", "ember-christmas-stollen", "ember-sugar-cookie-pull-apart-bread", "smoked-prime-rib", "ember-4-cheese-skillet-mac"];
 const gameSlugs = ["smoked-venison-backstrap", "bacon-wrapped-venison-bites", "smoked-alligator-tail", "smoked-duck", "smoked-venison-jerky", "deer-camp-sweet-heat-chili"];
 const breadSlugs = ["ember-parker-house-rolls", "ember-sweet-potato-rolls", "ember-classic-yeast-dinner-rolls", "ember-potato-rolls", "ember-honey-butter-rolls", "ember-buttermilk-biscuits", "ember-cathead-biscuits", "skillet-cornbread", "hush-puppies"];
 
@@ -28,7 +28,7 @@ export default function HomePage() {
   const extraSides = ["cast-iron-green-beans", "mustard-potato-salad", "potlikker-collards", "memphis-bbq-spaghetti", "hush-puppies", "alabama-cheese-grits"].map((s) => getRecipe(s)).filter(Boolean);
   const extraSweet = ["banana-pudding", "texas-sheet-cake", "red-velvet-cake", "southern-pound-cake", "fried-peach-pies", "pecan-pralines"].map((s) => getRecipe(s)).filter(Boolean);
   const extraBottles = house.map((s) => getRecipe(s)).filter(Boolean);
-  const christmas = christmasSlugs.map((s) => getRecipe(s)).filter(Boolean).slice(0, 20);
+  const christmas = christmasSlugs.map((s) => getRecipe(s)).filter(Boolean).slice(0, 26);
   const drinks = drinksSlugs.map((s) => getRecipe(s)).filter(Boolean);
   const gameCards = gameSlugs.map((s) => getRecipe(s)).filter(Boolean);
   const breadCards = breadSlugs.map((s) => getRecipe(s)).filter(Boolean).slice(0, 6);
