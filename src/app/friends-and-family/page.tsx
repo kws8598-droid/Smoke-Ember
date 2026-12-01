@@ -6,7 +6,7 @@ import RecipeCard from "@/components/RecipeCard";
 import { useLiveCatalog } from "@/components/LiveCatalog";
 
 // Recipes folks have sent in — added here as they come in, with their names on them.
-const friendSlugs: string[] = ["twanas-biscoff-salted-caramel-cheesecake"];
+const friendSlugs: string[] = ["twanas-biscoff-salted-caramel-cheesecake", "mama-prices-jam-cake"];
 
 export default function FriendsAndFamilyPage() {
   const { recipes } = useLiveCatalog();
