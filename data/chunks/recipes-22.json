@@ -18457,5 +18457,72 @@
     "image": "/images/le-cellier-maple-creme-brulee.jpg",
     "finish": "Cold, set with a little wiggle, under a crackly granulated-sugar top.",
     "pitTemp": "Oven 300°F"
+  },
+  {
+    "title": "Ember Eight Layer Salad",
+    "slug": "ember-eight-layer-salad",
+    "region": "southern",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0,
+      "max": 1
+    },
+    "servings": "10-12",
+    "wood": "None",
+    "summary": "The old school potluck layered salad, Kelly's way — eight layers with bell pepper in, and a sweet Miracle Whip dressing.",
+    "story": "Seven layer salad has been showing up at potlucks and family gatherings for decades — lettuce, peas, eggs, cheese, bacon, and a creamy dressing, stacked in a clear bowl so you can see every layer. Kelly's version adds bell pepper to the stack, so the onion stays in and it comes out eight layers. The dressing stays sweet and old school, made with Miracle Whip the way he always made it.",
+    "ingredients": [
+      {
+        "group": "The salad",
+        "items": [
+          "6 cups iceberg lettuce, chopped (about 1/2 large head or 1 small head)",
+          "1 cup green bell pepper, diced",
+          "1 pint cherry or grape tomatoes, halved",
+          "1/2 cup red onion, diced (about 1/4 onion)",
+          "2 cups frozen peas (no need to thaw)",
+          "6 hard boiled eggs, peeled and chopped",
+          "1 1/2 cups shredded cheddar cheese (coarsely shredded works better than finely shredded)",
+          "6 slices bacon, cooked crisp and crumbled"
+        ]
+      },
+      {
+        "group": "The dressing",
+        "items": [
+          "1 cup Miracle Whip",
+          "1/2 cup sour cream",
+          "1 Tbsp sugar",
+          "1 Tbsp apple cider vinegar",
+          "1/2 tsp kosher salt",
+          "1/4 tsp ground black pepper"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Make the dressing",
+        "body": "Whisk the Miracle Whip, sour cream, sugar, vinegar, salt, and pepper in a bowl until smooth."
+      },
+      {
+        "title": "Layer it up",
+        "body": "In a large clear glass bowl or trifle dish, layer in this exact order so it don't get soggy: lettuce, bell pepper, tomatoes, onion, peas, eggs, dressing spread over the top, then the cheese."
+      },
+      {
+        "title": "Chill",
+        "body": "Cover tight with plastic wrap or foil and refrigerate at least 2 hours."
+      },
+      {
+        "title": "Bacon last",
+        "body": "Add the crumbled bacon to the top immediately before serving."
+      }
+    ],
+    "proTips": [
+      "The order matters — dressing goes over the eggs and under the cheese, and the bacon stays off till serving time or it goes soft.",
+      "A clear glass bowl or trifle dish shows off the layers — that's half the fun of this one.",
+      "You can add diced chicken if you like — roast chicken works good, or roasted chicken from the oven, layer it in with the peas and eggs if you want it heartier."
+    ],
+    "image": "/images/ember-eight-layer-salad.jpg",
+    "finish": "Chill at least 2 hours; bacon goes on right before serving.",
+    "pitTemp": "Chilled"
   }
 ]
