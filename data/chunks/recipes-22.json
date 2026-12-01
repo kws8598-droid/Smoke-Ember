@@ -18385,5 +18385,77 @@
     "image": "/images/grinchmas-floats.jpg",
     "finish": "Serve right away, cold, fizzy, and creamy, with the sherbet melting in.",
     "pitTemp": "Chilled"
+  },
+  {
+    "title": "Le Cellier's Maple Créme Brulee",
+    "slug": "le-cellier-maple-creme-brulee",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 1,
+      "max": 2
+    },
+    "servings": "6 ramekins",
+    "wood": "None",
+    "summary": "A maple custard from the Epcot Center, sized for a home kitchen — smooth and creamy under a crackly burnt-sugar top you break with a spoon.",
+    "story": "From the Epcot Center — Le Cellier Restaurant, in the Canada Pavilion at Walt Disney World. The card as written is a restaurant batch, 12 ounces of egg yolks, about 18 to 20 of them, so this is the home version of it: same maple custard, six yolks, sized for a kitchen.",
+    "ingredients": [
+      {
+        "group": "The custard",
+        "items": [
+          "2 cups heavy cream",
+          "1/2 cup whole milk",
+          "1/2 cup granulated sugar",
+          "6 large egg yolks",
+          "2 tsp maple extract",
+          "Pinch of salt"
+        ]
+      },
+      {
+        "group": "The topping",
+        "items": [
+          "Granulated sugar, for the topping (about 1-2 tsp per ramekin)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Heat the cream",
+        "body": "Heat the cream, milk, and sugar over a double boiler till the sugar dissolves, about 110°F. Don't whip it, just stir."
+      },
+      {
+        "title": "Temper the yolks",
+        "body": "Put the yolks in a big bowl. Slowly add a third of the hot cream, stirring all the while, then add the rest."
+      },
+      {
+        "title": "Maple and strain",
+        "body": "Stir in the maple extract and the salt, then strain through a fine mesh strainer for a smooth custard."
+      },
+      {
+        "title": "Water bath",
+        "body": "Set 6 ramekins in a baking pan and pour the custard in. Add hot water to the pan till it comes halfway up the ramekins."
+      },
+      {
+        "title": "Bake",
+        "body": "Bake at 300°F, 35-45 minutes, till they are set but still got a little wiggle when you shake one gently."
+      },
+      {
+        "title": "Chill",
+        "body": "Cool, then chill at least 2 hours, or overnight."
+      },
+      {
+        "title": "Crackle the top",
+        "body": "Sprinkle each cold custard with granulated sugar. Broiler on high, 1-2 minutes, watching it every second — sugar goes from golden to burnt fast. Serve right away while the top is still crisp."
+      }
+    ],
+    "proTips": [
+      "Don't whip the cream at any point — stir only, or the custard comes out foamy.",
+      "Chill them all the way before sugaring, or the top won't crack.",
+      "A kitchen torch does the same job as the broiler if you have one."
+    ],
+    "image": "/images/le-cellier-maple-creme-brulee.jpg",
+    "finish": "Cold, set with a little wiggle, under a crackly granulated-sugar top.",
+    "pitTemp": "Oven 300°F"
   }
 ]
