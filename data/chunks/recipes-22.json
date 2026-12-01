@@ -18720,5 +18720,163 @@
     "image": "/images/ember-english-toffee.jpg",
     "finish": "Cool 1–2 hours until the chocolate sets, then break into pieces.",
     "pitTemp": "Stovetop"
+  },
+  {
+    "title": "Ember Chocolate Turtles",
+    "slug": "ember-chocolate-turtles",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.25,
+      "max": 0.5
+    },
+    "servings": "36 candies",
+    "wood": "None",
+    "summary": "Pecan clusters with a soft baked caramel and a chocolate top — the classic turtle, three ingredients, eight minutes in the oven.",
+    "story": "Out of a 1956 Christmas booklet, A Merry Christmas at Your Home — the 'Open House Snack Table' menu. Pecan halves, square caramels, melted chocolate. That's the whole recipe. The booklet was the kind a company bought and handed out as a Christmas card; this copy came from a welding company in Pawhuska, Oklahoma.",
+    "ingredients": [
+      {
+        "group": "Turtles",
+        "items": [
+          "1 bag pecan halves",
+          "36 caramels (square, individually wrapped)",
+          "4 oz melted chocolate"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cluster the pecans",
+        "body": "Preheat oven to 325°F. Place the pecan halves in clusters of 3 on a parchment-lined baking sheet, 36 clusters total."
+      },
+      {
+        "title": "Caramel on top",
+        "body": "Set one caramel on each cluster. Bake 8 minutes."
+      },
+      {
+        "title": "Flatten and frost",
+        "body": "Take the sheet out, flatten each caramel, and frost with the melted chocolate. Let harden."
+      }
+    ],
+    "proTips": [
+      "Three pecan halves per cluster — that's what makes the turtle shape.",
+      "Flatten the caramel while it's still warm from the oven, or it won't spread.",
+      "Let the chocolate harden all the way before lifting them off the sheet, or the bottoms stick."
+    ],
+    "image": "/images/ember-chocolate-turtles.jpg",
+    "finish": "Let the chocolate harden, then lift off the sheet.",
+    "pitTemp": "Oven 325°F"
+  },
+  {
+    "title": "Juanita's Glazed Ham",
+    "slug": "juanitas-glazed-ham",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "easy",
+    "hours": {
+      "min": 3,
+      "max": 4.5
+    },
+    "servings": "Varies by ham size",
+    "wood": "None",
+    "summary": "A 1950s family ham — diamond-scored, studded with cloves, glazed with brown sugar, mustard, honey, and pineapple juice, finished with pineapple rings and cherries.",
+    "story": "Juanita Terry's family ham from the 1950s — the way hams were done for Christmas when the glaze was brown sugar, mustard, honey, and pineapple juice, and the ham wore its diamonds, cloves, and pineapple rings like jewelry. Baked as written at 325°F; the glaze goes on half at the start, half at the end.",
+    "ingredients": [
+      {
+        "group": "Ham",
+        "items": [
+          "1 whole ham",
+          "Whole cloves",
+          "1 can (8 oz) pineapple rings (reserve juice)"
+        ]
+      },
+      {
+        "group": "Glaze",
+        "items": [
+          "3/4 cup firmly packed brown sugar",
+          "2 tsp prepared mustard",
+          "2 Tbsp honey",
+          "Juice of the pineapple (from the can)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Score and stud",
+        "body": "With a sharp knife, make cuts 1/4 inch deep in a diamond pattern in the ham. Stud with whole cloves at the corner of each diamond."
+      },
+      {
+        "title": "Make the glaze",
+        "body": "Blend the sugar, pineapple juice, mustard, and honey in a pan; heat until hot, stirring often. Spoon half on top of the ham."
+      },
+      {
+        "title": "Bake covered",
+        "body": "Bake the ham at 325°F, covered: 8–10 lb, 2 3/4 to 3 hours; 10–12 lb, 3 to 3 1/2 hours; 12–15 lb, 3 1/2 to 4 hours; 16–18 lb, 4 to 4 1/2 hours. If the ham is pre-cooked, use the cook time on the package."
+      },
+      {
+        "title": "Finish it",
+        "body": "When done, arrange the pineapple rings on top of the ham and spoon on the rest of the glaze. Garnish with maraschino cherries if desired."
+      }
+    ],
+    "proTips": [
+      "Half the glaze at the start, half at the end — the second half is what shines.",
+      "The alternate glaze in the same source, for pre-cooked ham when you're not going for looks: same brown sugar, mustard, and honey, but a large can of crushed pineapple with syrup instead of the rings and cloves, plus a pinch of ground cloves.",
+      "A fully cooked ham only needs heating — 325°F, no water in the pan, about 2 hours for a 10-lb ham."
+    ],
+    "image": "/images/juanitas-glazed-ham.jpg",
+    "finish": "Arrange pineapple rings on top, spoon on the rest of the glaze.",
+    "pitTemp": "Oven 325°F"
+  },
+  {
+    "title": "Ember Cranberry Punch (1956)",
+    "slug": "ember-cranberry-punch",
+    "region": "backyard",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.1,
+      "max": 0.25
+    },
+    "servings": "About 8 glasses",
+    "wood": "None",
+    "summary": "A 1956 Christmas punch — cranberry, orange, and lemon juices with ginger ale. No pineapple, no coconut milk; nothing cooked but the sugar water.",
+    "story": "Out of a 1956 Christmas booklet, A Merry Christmas at Your Home — the 'Open House Snack Table' menu. The 1950s punch-bowl formula: fruit juices, a little sugar syrup, and ginger ale, everything chilled. Different from the White Christmas Punch on the app — this one's cranberry, straight up.",
+    "ingredients": [
+      {
+        "group": "Punch",
+        "items": [
+          "1/3 cup sugar",
+          "1/2 cup boiling water",
+          "2 cups cranberry juice",
+          "1 cup orange juice",
+          "1/4 cup lemon juice",
+          "3 cups ginger ale, chilled",
+          "Ice cubes"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Make the syrup",
+        "body": "Dissolve the sugar in the boiling water."
+      },
+      {
+        "title": "Mix and chill",
+        "body": "Stir in the cranberry, orange, and lemon juices. Chill until cold."
+      },
+      {
+        "title": "Serve",
+        "body": "Before serving, pour into a punch bowl with ice cubes and stir in the chilled ginger ale."
+      }
+    ],
+    "proTips": [
+      "Chill everything first — the punch, the ginger ale, the bowl. Warm punch goes flat fast.",
+      "The ginger ale goes in last, right before serving, so it keeps its fizz.",
+      "Nothing here is cooked but the sugar water — the rest is just cold juice."
+    ],
+    "image": "/images/ember-cranberry-punch.jpg",
+    "finish": "Stir in the chilled ginger ale just before serving.",
+    "pitTemp": "Chilled"
   }
 ]
