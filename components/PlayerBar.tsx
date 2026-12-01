@@ -14,13 +14,6 @@ const BLUEGRASS_PICKS = [
   { title: "You'll Never Leave Harlan Alive", artist: "Patty Loveless", id: "MjFcllICjUc" },
 ];
 
-// 432Hz Christmas music (YouTube embed, tap-to-play — costs the site nothing).
-const CHRISTMAS_432 = {
-  title: "Christmas Carols Vol. 1 (432Hz)",
-  artist: "William Poetic Solace",
-  id: "F_SCcvQxPKo",
-};
-
 // A single persistent player that lives in the site layout, so it keeps
 // playing while you click between pages (the layout does not remount on
 // in-app navigation). The picks panel is collapsed with height 0, never
@@ -36,11 +29,6 @@ export default function PlayerBar() {
   const [currentStream, setCurrentStream] = useState(CHRISTMAS_STREAM);
   // Bump to force the YouTube player to remount (reload paused) when stopping.
   const [playerKey, setPlayerKey] = useState(0);
-  // The 432Hz track is the active player while it was started with autoplay,
-  // even when the picks panel is closed (the panel never unmounts, so the
-  // music keeps playing). Tapping its button again stops it.
-  const is432Playing = currentPick.id === CHRISTMAS_432.id && picksAutoplay;
-
   useEffect(() => {
     // Christmas Classics is a November/December feature: it arrives with
     // the Christmas music on November 1. Checked on the visitor's own clock.
@@ -128,29 +116,6 @@ export default function PlayerBar() {
           >
             Bluegrass Picks {picksOpen ? "▲" : "▼"}
           </button>
-          {showChristmas && (
-            <button
-              type="button"
-              onClick={() => {
-                if (is432Playing) {
-                  // Stop the 432Hz music: close the panel and reload the
-                  // player paused, so nothing keeps playing in the background.
-                  setPicksAutoplay(false);
-                  setPicksOpen(false);
-                  setPlayerKey((k) => k + 1);
-                  return;
-                }
-                track("play_pick", { song: CHRISTMAS_432.title, artist: CHRISTMAS_432.artist });
-                setPicksAutoplay(true);
-                setCurrentPick(CHRISTMAS_432);
-                setPicksOpen(true);
-              }}
-              aria-label={is432Playing ? "Stop 432Hz Christmas music" : `Play ${CHRISTMAS_432.title} by ${CHRISTMAS_432.artist}`}
-              className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm text-parchment hover:text-cream"
-            >
-              {is432Playing ? "❚❚ 432Hz Christmas" : "🎄 432Hz Christmas"}
-            </button>
-          )}
           <span className="text-xs text-subtle">Streams from the stations — costs the site nothing.</span>
         </div>
       </div>
