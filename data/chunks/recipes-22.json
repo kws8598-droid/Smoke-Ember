@@ -18320,5 +18320,70 @@
       "Shake the can or carton of coconut milk well before measuring; if it looks separated in the bowl, another stir fixes it."
     ],
     "image": "/images/white-christmas-punch.jpg"
+  },
+  {
+    "title": "Grinchmas Floats",
+    "slug": "grinchmas-floats",
+    "region": "backyard",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.1,
+      "max": 0.25
+    },
+    "servings": "About 16 glasses",
+    "wood": "None",
+    "summary": "Bright green punch built into a float, one glass at a time — lime sherbet melting in, whipped cream and a cherry on top.",
+    "story": "The float version of the green Christmas punch from Mia Flavors — the punch-bowl version lives on the app as You're a Mean One Punch. This one is built glass by glass, so the soda stays fizzy and the sherbet melts right in. Family-friendly base, and the grown-ups spike their own glass.",
+    "ingredients": [
+      {
+        "group": "The punch (makes about 16 glasses)",
+        "items": [
+          "1 gallon green Hawaiian Punch (Green Berry Rush), chilled",
+          "1 can (46 oz) pineapple juice, chilled",
+          "1 bottle (2 liters) lemon-lime soda, chilled"
+        ]
+      },
+      {
+        "group": "Per glass",
+        "items": [
+          "1 scoop lime sherbet",
+          "Canned whipped cream",
+          "1 maraschino cherry",
+          "Red sugar sprinkles, for the rim",
+          "1 red and white striped paper straw"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Chill everything",
+        "body": "Chill the punch, pineapple juice, and soda before you start — a float only works cold."
+      },
+      {
+        "title": "Rim the glasses",
+        "body": "Dip each glass rim in a little water, then coat it with red sugar sprinkles."
+      },
+      {
+        "title": "Scoop",
+        "body": "Drop 1 scoop of lime sherbet into each glass."
+      },
+      {
+        "title": "Build each glass",
+        "body": "Pour in 8 ounces of green punch and 2 ounces of pineapple juice, then top with soda, poured slow so it stays fizzy."
+      },
+      {
+        "title": "Top and serve",
+        "body": "Whipped cream on top, a cherry on top of that, striped straw in. Serve right away while it is cold, fizzy, and creamy, with the sherbet melting in."
+      }
+    ],
+    "proTips": [
+      "Pour the soda slow — that is what keeps the fizz.",
+      "Whipped cream goes on last, right before serving — it melts fast.",
+      "Adults spike their own glass; the base stays family-friendly."
+    ],
+    "image": "/images/grinchmas-floats.jpg",
+    "finish": "Serve right away, cold, fizzy, and creamy, with the sherbet melting in.",
+    "pitTemp": "Chilled"
   }
 ]
