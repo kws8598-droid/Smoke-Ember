@@ -1,0 +1,91 @@
+// Christmas Countdown — catch-up archive (Kelly, Dec 1, 2026).
+// Past days stack up here so folks who miss a day can go back and watch.
+// The daily slot (CountdownDailyVideo.tsx) always shows TODAY's video; this
+// list holds every day that's already passed, newest first. The cron appends
+// yesterday's video here each morning when it swaps in the new day.
+// The archive stays up through Dec 26 (day after Christmas), then comes
+// down to make room for New Year's Eve. Tap-to-play only (no autoplay),
+// no download CTA — same as the daily slot. Video + poster files live at
+// /images/christmas-countdown-decNN.mp4 and
+// /images/christmas-countdown-decNN-poster.jpg — do NOT delete them while
+// their day is in this list.
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+
+type ArchiveDay = {
+  day: number;
+  title: string;
+  recipe: string;
+  video: string;
+  poster: string;
+};
+
+// Past days, newest first. Starts empty on Dec 1 (Day 1 is today's video
+// in the daily slot) — the cron appends each finished day here.
+const ARCHIVE: ArchiveDay[] = [];
+
+function ArchiveCard({ entry }: { entry: ArchiveDay }) {
+  const [started, setStarted] = useState(false);
+  return (
+    <div>
+      <div className="relative mx-auto aspect-[640/1392] w-full max-w-[220px] overflow-hidden rounded-2xl border border-ember/40">
+        {started ? (
+          <video
+            src={entry.video}
+            controls
+            autoPlay
+            playsInline
+            preload="auto"
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+        ) : (
+          <button
+            type="button"
+            onClick={() => setStarted(true)}
+            className="absolute inset-0 flex h-full w-full items-center justify-center"
+            aria-label={`Play the Christmas Countdown Day ${entry.day} video`}
+          >
+            <img
+              src={entry.poster}
+              alt={`Christmas Countdown, Day ${entry.day}: ${entry.title}`}
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            <span className="relative flex h-12 w-12 items-center justify-center rounded-full bg-ember text-2xl text-cream">
+              ▶
+            </span>
+          </button>
+        )}
+      </div>
+      <p className="mt-2 text-center text-base font-semibold text-cream">
+        Day {entry.day}: {entry.title}
+      </p>
+      <p className="text-center text-sm">
+        <Link
+          href={entry.recipe}
+          className="font-semibold text-cream underline decoration-ember underline-offset-4 hover:text-ember"
+        >
+          Full recipe →
+        </Link>
+      </p>
+    </div>
+  );
+}
+
+export default function CountdownArchive() {
+  if (ARCHIVE.length === 0) {
+    return null;
+  }
+  return (
+    <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown catch-up archive">
+      <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Catch up</p>
+      <h2 className="mt-2 font-display text-3xl italic text-cream glow-ember">Missed a day? Catch up here.</h2>
+      <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+        {ARCHIVE.map((entry) => (
+          <ArchiveCard key={entry.day} entry={entry} />
+        ))}
+      </div>
+    </section>
+  );
+}
