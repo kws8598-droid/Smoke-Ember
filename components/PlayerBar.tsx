@@ -14,12 +14,18 @@ const BLUEGRASS_PICKS = [
   { title: "You'll Never Leave Harlan Alive", artist: "Patty Loveless", id: "MjFcllICjUc" },
 ];
 
-// Bluegrass Christmas (YouTube embed, tap-to-play — costs the site nothing).
-const CHRISTMAS_BANJO = {
-  title: "Christmas Is Near",
-  artist: "The Stanley Brothers",
-  id: "PA5SbRvk55E",
-};
+// Bluegrass Christmas playlist (YouTube embeds, tap-to-play — costs the
+// site nothing). Stanley Brothers style, all oEmbed-checked embeddable.
+const CHRISTMAS_PICKS = [
+  { title: "Christmas Is Near", artist: "The Stanley Brothers", id: "PA5SbRvk55E" },
+  { title: "Christmas Time's A-Comin'", artist: "Bill Monroe", id: "sbmpNsQOZd8" },
+  { title: "I'm Going Home, It's Christmas Time", artist: "Ralph Stanley & the Clinch Mountain Boys", id: "aJYcLMVRZ2k" },
+  { title: "Christmas Time Back Home", artist: "Country Gentlemen", id: "SxOtFQyER4M" },
+  { title: "It's Christmas Time", artist: "Larry Sparks", id: "Rvb9pTG0Xfw" },
+  { title: "Santa Train", artist: "Patty Loveless", id: "kwUxHZFDyqU" },
+  { title: "Mountain City Christmas", artist: "The Kody Norris Show", id: "mdDZF9yXVIY" },
+  { title: "Smoky Mountain Christmas [Full Album]", artist: "Smoky Mountain Christmas", id: "lOlE0dzzMao" },
+];
 
 // A single persistent player that lives in the site layout, so it keeps
 // playing while you click between pages (the layout does not remount on
@@ -40,7 +46,7 @@ export default function PlayerBar() {
   // started with autoplay, even when the picks panel is closed (the panel
   // never unmounts, so the music keeps playing). Tapping its button again
   // stops it.
-  const isBanjoPlaying = currentPick.id === CHRISTMAS_BANJO.id && picksAutoplay;
+  const isBanjoPlaying = CHRISTMAS_PICKS.some((p) => p.id === currentPick.id) && picksAutoplay;
   useEffect(() => {
     // Christmas Classics is a November/December feature: it arrives with
     // the Christmas music on November 1. Checked on the visitor's own clock.
@@ -102,6 +108,26 @@ export default function PlayerBar() {
                 {pick.title} — {pick.artist}
               </button>
             ))}
+            <div className="w-full pt-2 text-xs font-semibold uppercase tracking-wide text-subtle">🎄 Bluegrass Christmas</div>
+            {CHRISTMAS_PICKS.map((pick) => (
+              <button
+                key={pick.id}
+                type="button"
+                onClick={() => {
+                  track("play_pick", { song: pick.title, artist: pick.artist });
+                  setPicksAutoplay(true);
+                  setCurrentPick(pick);
+                }}
+                aria-label={`Play ${pick.title} by ${pick.artist}`}
+                className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs ${
+                  currentPick.id === pick.id
+                    ? "border-ember bg-ember font-semibold text-cream"
+                    : "border-white/15 text-parchment hover:text-cream"
+                }`}
+              >
+                {pick.title} — {pick.artist}
+              </button>
+            ))}
           </div>
         </div>
       </div>
@@ -141,12 +167,12 @@ export default function PlayerBar() {
                   setPlayerKey((k) => k + 1);
                   return;
                 }
-                track("play_pick", { song: CHRISTMAS_BANJO.title, artist: CHRISTMAS_BANJO.artist });
+                track("play_pick", { song: CHRISTMAS_PICKS[0].title, artist: CHRISTMAS_PICKS[0].artist });
                 setPicksAutoplay(true);
-                setCurrentPick(CHRISTMAS_BANJO);
+                setCurrentPick(CHRISTMAS_PICKS[0]);
                 setPicksOpen(true);
               }}
-              aria-label={isBanjoPlaying ? "Stop bluegrass Christmas music" : `Play ${CHRISTMAS_BANJO.title} by ${CHRISTMAS_BANJO.artist}`}
+              aria-label={isBanjoPlaying ? "Stop bluegrass Christmas music" : `Play ${CHRISTMAS_PICKS[0].title} by ${CHRISTMAS_PICKS[0].artist}`}
               className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm text-parchment hover:text-cream"
             >
               {isBanjoPlaying ? "❚❚ Bluegrass Christmas" : "🎄 Bluegrass Christmas"}
