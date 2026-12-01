@@ -18040,5 +18040,90 @@
       "If you give all your starters away, you'll have to wait till someone gives you one back — or start a new one from scratch.",
       "The batter rising and bubbling in the bag is normal — that's the ferment working."
     ]
+  },
+  {
+    "title": "Ember Apple Pie",
+    "slug": "ember-apple-pie",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "medium",
+    "hours": {
+      "min": 1,
+      "max": 2
+    },
+    "servings": "8",
+    "wood": "Oven",
+    "pitTemp": "425°F then 350°F",
+    "finish": "Cool 2–3 hours so the juices set",
+    "summary": "A straight-up classic apple pie — Granny Smith apples in a buttery cinnamon sauce, under a flaky all-butter solid top. Kelly's touch: a little extra cinnamon and a little extra butter, so the filling eats like fried apples. Serve warm with vanilla ice cream and warm butterscotch sauce over the ice cream.",
+    "story": "Every smokehouse needs one pie that ain't smoked at all. This is the one everybody asks for at the holidays — tart apples, warm cinnamon, and a crust that shatters when you cut it. Nothing fancy, just the pie grandma would recognize.",
+    "ingredients": [
+      {
+        "group": "All-butter crust (double crust, 2 disks)",
+        "items": [
+          "2 1/2 cups all-purpose flour, plus more for dusting",
+          "1/2 Tbsp granulated sugar",
+          "1/2 tsp sea salt",
+          "1/2 lb (2 sticks) COLD unsalted butter, diced into 1/4-inch pieces",
+          "7 Tbsp ice water, or more as needed"
+        ]
+      },
+      {
+        "group": "Filling",
+        "items": [
+          "2 1/4 lbs Granny Smith apples (about 6–7 apples; 7 cups peeled, cored, thinly sliced about 1/4-inch thick)",
+          "2 tsp cinnamon",
+          "10 Tbsp unsalted butter",
+          "3 Tbsp all-purpose flour",
+          "1/4 cup water",
+          "1 cup granulated sugar",
+          "1 egg + 1 Tbsp water, for egg wash"
+        ]
+      },
+      {
+        "group": "To serve",
+        "items": [
+          "Vanilla ice cream",
+          "Warm butterscotch sauce"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Make the crust",
+        "body": "Pulse the flour, sugar, and salt in a food processor. Add the cold diced butter and pulse until coarse crumbs with some pea-sized pieces form — the mix should stay dry and powdery. Add 7 Tbsp ice water and pulse just until moist clumps form (pinch test: a piece squeezed between your fingers holds together; add more water 1 tsp at a time if it's too crumbly). Gather into a ball — don't knead it smooth, you want to still see butter pockets — divide in half, flatten into 2 disks, wrap, and chill 1 hour. No food processor: cut the butter in with a pastry cutter or two forks."
+      },
+      {
+        "title": "Prep the apples",
+        "body": "Peel, core, and slice the apples about 1/4-inch thick into a large bowl. Sprinkle with the cinnamon and toss. Have them ready before you start the sauce."
+      },
+      {
+        "title": "Make the sauce",
+        "body": "Melt the butter in a medium saucepan over medium heat. Whisk in the flour and cook 1 minute, whisking constantly. Gradually whisk in the water, then whisk in the sugar. Bring to a gentle simmer — small bubbles, not a hard boil — and cook 3 minutes, stirring often. Take it off the heat; it should pour in a slow, steady stream. If it gets too thick to pour, warm it gently over low heat until it flows again. Pour over the apples right away and stir to coat every slice."
+      },
+      {
+        "title": "Roll the bottom crust",
+        "body": "Roll one disk into a 12-inch circle and lay it in a 9-inch deep pie pan. Add the apples, mounding them a little in the center — keep filling off the edges or it won't seal."
+      },
+      {
+        "title": "Solid top",
+        "body": "Roll the second disk into an 11-inch circle and lay it over the pie. Trim and crimp the edges to seal. Cut 4-5 slits in the top so the steam can get out, and brush the top with the beaten egg and water."
+      },
+      {
+        "title": "Bake",
+        "body": "Preheat the oven to 425°F with a rack in the center. Bake 15 minutes, then turn it down to 350°F and bake 45 minutes more, until the filling is bubbling through the vents for at least 5 minutes and the apples are tender when pierced with a knife. Put a sheet of foil on the rack below to catch drips. If the edges brown too fast, cover them loosely with foil or a pie shield."
+      },
+      {
+        "title": "Cool before slicing",
+        "body": "Rest at room temperature 2–3 hours so the juices thicken and set — cut it hot and it'll slide apart. Serve warm with vanilla ice cream and warm butterscotch sauce over the ice cream."
+      }
+    ],
+    "proTips": [
+      "Keep the sauce at a gentle simmer. Boiling it hard can make the butter separate or the sauce too thick — if it separates, take it off the heat and whisk well, adding 1 tsp warm water at a time.",
+      "Chill the crust. If the butter melts out before baking, the crust goes flat.",
+      "Slice the apples close to 1/4-inch so they soften evenly and release juice as they bake.",
+      "Make-ahead: crust disks keep 3 days in the fridge or 3 months frozen. Bake the pie the day you serve it, or a day ahead. Don't assemble it and hold it unbaked — the apple juices soak into the bottom crust."
+    ],
+    "image": "/images/ember-apple-pie.jpg"
   }
 ]
