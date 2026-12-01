@@ -18657,5 +18657,68 @@
     "image": "/images/ember-burnt-sugar-fudge.jpg",
     "finish": "Cut while still warm; wrap each piece in wax paper when cold.",
     "pitTemp": "Stovetop"
+  },
+  {
+    "title": "Ember English Toffee",
+    "slug": "ember-english-toffee",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "medium",
+    "hours": {
+      "min": 0.25,
+      "max": 0.5
+    },
+    "servings": "about 2 dozen pieces",
+    "wood": "None",
+    "summary": "Buttery English toffee with a clean snap, covered in melted chocolate and sliced almonds — no candy thermometer needed, just the peanut-butter color test.",
+    "story": "The Food Charlatan's Aunt Shirley recipe — no temperature levels in the original, just 'get out your jar of peanut butter, set it next to the stove, and when the candy in the pot turns the same color as the peanut butter, it's done.' Tested four times, works every time, with or without a thermometer. About 15 minutes start to finish, and it makes a full pan for Christmas tins.",
+    "ingredients": [
+      {
+        "group": "Toffee",
+        "items": [
+          "1 1/2 cups salted butter (3 sticks)",
+          "1/4 cup + 2 Tbsp water",
+          "1 1/2 cups granulated sugar",
+          "3/4 tsp salt",
+          "2 1/2 cups semisweet chocolate chips",
+          "1 1/2–2 cups sliced almonds"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prep the pan",
+        "body": "Coat an 11x17-inch baking pan with nonstick spray, or butter it by hand. Parchment works too, but it isn't necessary."
+      },
+      {
+        "title": "Melt and mix",
+        "body": "Add the butter to a HEAVY 3-quart saucepan. Melt over medium heat until almost melted, then add the water, sugar, and salt. Pour the sugar into the CENTER of the melted butter — don't let granules touch the edges of the pot, or it can crystallize and never reach hard crack."
+      },
+      {
+        "title": "Stir till peanut butter",
+        "body": "Turn the heat to medium-high and stir with a long sturdy wooden spoon for about 10 minutes. When the candy turns the color of peanut butter, it's done — that's about 285–290°F; hard crack is 300°F if you want to go that high. Trust the color more than the number."
+      },
+      {
+        "title": "Pour it out",
+        "body": "Remove from the stove and QUICKLY pour into the prepared pan, scraping the edges. Spread it out right away with a spatula — you don't have to reach the edges."
+      },
+      {
+        "title": "Chocolate and almonds",
+        "body": "Immediately sprinkle 2 cups of the chocolate chips over the hot toffee (add another 1/2 cup if you like). Wait 4–5 minutes for them to melt — if they aren't melting, slide the pan in a 350°F oven for 2–3 minutes — then spread the chocolate to the edges with an offset spatula. Sprinkle the sliced almonds right away and press them in gently with your hands."
+      },
+      {
+        "title": "Cool and break",
+        "body": "Let the pan cool 1–2 hours until the chocolate sets. You can speed it in the fridge, but let it come back to room temperature before breaking it up, or it shatters into crumbs. Break into pieces by hand — lift an edge and snap off pieces."
+      }
+    ],
+    "proTips": [
+      "The peanut-butter color test works — set a jar of peanut butter next to the stove and cook till the candy matches it. No peanut butter goes IN the recipe.",
+      "Sugar on the edge of the pot is the enemy — it crystallizes the whole batch. Pour the sugar into the center of the melted butter. A damp pastry brush on the edges, or covering the pot for a minute at the boil to steam the edges clean, fixes it.",
+      "A heavy pot and constant stirring are what keep the butter from separating. Thin pots have hot spots.",
+      "Do NOT double the batch — make single batches."
+    ],
+    "image": "/images/ember-english-toffee.jpg",
+    "finish": "Cool 1–2 hours until the chocolate sets, then break into pieces.",
+    "pitTemp": "Stovetop"
   }
 ]
