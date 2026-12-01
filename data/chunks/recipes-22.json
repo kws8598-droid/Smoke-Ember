@@ -18204,5 +18204,63 @@
       "Don't cut it early — cover it and let it sit at least three days, with a little cup of bourbon or brandy beside it while it sets. That's what lets the frosting build up."
     ],
     "image": "/images/mama-prices-jam-cake.jpg"
+  },
+  {
+    "title": "Ember Star-Studded Ham",
+    "slug": "ember-star-studded-ham",
+    "region": "southern",
+    "protein": "pork",
+    "difficulty": "medium",
+    "hours": {
+      "min": 3,
+      "max": 4
+    },
+    "servings": "16–20",
+    "wood": "cherry",
+    "pitTemp": "250°F",
+    "finish": "Rest 15 minutes before slicing; serve with the hot holiday sauce.",
+    "summary": "A throwback to the 1940s — a star-studded Christmas ham, smoked with cherry wood and glazed with honey and orange marmalade.",
+    "story": "A throwback to the 1940s — a Christmas ham from The Sun newspaper in Newberry, South Carolina, December 19, 1941, twelve days after Pearl Harbor. The star-studded ham was the centerpiece of their Christmas dinner menu, pineapple stars and cherries on top and a hot currant jelly sauce over it. Smoked here instead of baked the way they did it then.",
+    "ingredients": [
+      {
+        "group": "Ham and glaze",
+        "items": [
+          "1 whole bone-in ham, fully cooked, 8–10 lb",
+          "1 cup honey",
+          "1/2 cup orange marmalade",
+          "Pineapple slices, cut into stars",
+          "Maraschino cherries"
+        ]
+      },
+      {
+        "group": "Holiday sauce",
+        "items": [
+          "1 small glass currant jelly",
+          "3 Tbsp chili sauce"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "On the smoker.",
+        "body": "Ham fat side up on the smoker rack. Smoke at 250°F with cherry wood until the internal temp nears 140°F, 3–4 hours."
+      },
+      {
+        "title": "Glaze and decorate.",
+        "body": "Take it off, remove the rind, cover with the honey-marmalade glaze. Cut pineapple slices into stars, put a maraschino cherry in the centre of each, arrange on the ham."
+      },
+      {
+        "title": "Set the glaze.",
+        "body": "Back on the smoker till the glaze sets and browns, about 15 minutes hot."
+      },
+      {
+        "title": "Holiday sauce.",
+        "body": "Melt the currant jelly in a double boiler, stir in the chili sauce, serve hot over the ham."
+      }
+    ],
+    "proTips": [
+      "Fully cooked ham pulls at 140°F — cook to temperature, not time."
+    ],
+    "image": "/images/ember-star-studded-ham.jpg"
   }
 ]
