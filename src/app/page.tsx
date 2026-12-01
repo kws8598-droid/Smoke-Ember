@@ -18,7 +18,8 @@ const quotes = [
   { text: "Bark is a crust you earn.", slug: "building-bark" },
 ];
 const house = ["ember-house-rub", "ember-molasses-sauce", "ember-finishing-glaze", "honey-mustard-onion-sauce", "memphis-wet-sauce", "raspberry-chipotle-sauce"];
-const christmasSlugs = ["ember-prime-rib-roast", "ember-cherry-dr-pepper-double-smoked-ham", "cherry-dr-pepper-turkey", "southern-oyster-dressing", "jane-anns-oyster-casserole", "lebkuchen", "eggnog-pie", "christmas-snack-mix", "white-christmas-punch", "ember-christmas-jelly-nougat", "bienenstich", "vanillekipferl", "black-forest-cheesecake", "little-debbie-christmas-tree-cheesecake", "ember-christmas-tree-sugar-cookies", "ember-cranberry-brie-pull-apart-bread", "ember-honey-baked-ham", "ember-christmas-stollen", "ember-sugar-cookie-pull-apart-bread", "smoked-prime-rib", "ember-4-cheese-skillet-mac"];
+const drinksSlugs = ["white-christmas-punch", "youre-a-mean-one-punch", "grinchmas-floats", "christmas-eve-crockpot-hot-chocolate", "mexican-hot-chocolate", "hot-maple-toddy", "hot-apple-toddy", "ember-spiced-apple-punch", "thanksgiving-punch", "sherbet-punch", "ember-halloween-punch", "halloween-smoked-cider", "classic-apple-cider-spritz", "sweet-tea-peach-spritz", "southern-sweet-tea", "peach-sweet-tea", "blackberry-sweet-tea", "raspberry-sweet-tea", "cranberry-orange-sweet-tea", "real-lemonade", "watermelon-lemonade"];
+const christmasSlugs = ["ember-prime-rib-roast", "ember-cherry-dr-pepper-double-smoked-ham", "ember-star-studded-ham", "cherry-dr-pepper-turkey", "southern-oyster-dressing", "jane-anns-oyster-casserole", "lebkuchen", "eggnog-pie", "christmas-snack-mix", "white-christmas-punch", "youre-a-mean-one-punch", "grinchmas-floats", "ember-christmas-jelly-nougat", "bienenstich", "vanillekipferl", "black-forest-cheesecake", "little-debbie-christmas-tree-cheesecake", "ember-christmas-tree-sugar-cookies", "ember-cranberry-brie-pull-apart-bread", "ember-honey-baked-ham", "ember-christmas-stollen", "ember-sugar-cookie-pull-apart-bread", "smoked-prime-rib", "ember-4-cheese-skillet-mac"];
 const gameSlugs = ["smoked-venison-backstrap", "bacon-wrapped-venison-bites", "smoked-alligator-tail", "smoked-duck", "smoked-venison-jerky", "deer-camp-sweet-heat-chili"];
 const breadSlugs = ["ember-parker-house-rolls", "ember-sweet-potato-rolls", "ember-classic-yeast-dinner-rolls", "ember-potato-rolls", "ember-honey-butter-rolls", "ember-buttermilk-biscuits", "ember-cathead-biscuits", "skillet-cornbread", "hush-puppies"];
 
@@ -27,7 +28,8 @@ export default function HomePage() {
   const extraSides = ["cast-iron-green-beans", "mustard-potato-salad", "potlikker-collards", "memphis-bbq-spaghetti", "hush-puppies", "alabama-cheese-grits"].map((s) => getRecipe(s)).filter(Boolean);
   const extraSweet = ["banana-pudding", "texas-sheet-cake", "red-velvet-cake", "southern-pound-cake", "fried-peach-pies", "pecan-pralines"].map((s) => getRecipe(s)).filter(Boolean);
   const extraBottles = house.map((s) => getRecipe(s)).filter(Boolean);
-  const christmas = christmasSlugs.map((s) => getRecipe(s)).filter(Boolean).slice(0, 17);
+  const christmas = christmasSlugs.map((s) => getRecipe(s)).filter(Boolean).slice(0, 20);
+  const drinks = drinksSlugs.map((s) => getRecipe(s)).filter(Boolean);
   const gameCards = gameSlugs.map((s) => getRecipe(s)).filter(Boolean);
   const breadCards = breadSlugs.map((s) => getRecipe(s)).filter(Boolean).slice(0, 6);
   return (
@@ -92,6 +94,7 @@ export default function HomePage() {
           <a href="#sides" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Sides</a>
           <a href="#breads" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Breads</a>
           <a href="#desserts" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Desserts</a>
+          <a href="#drinks" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Drinks</a>
           <a href="#rubs" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Rubs &amp; Sauces</a>
           <a href="#calculator" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Calculator</a>
         </nav>
@@ -115,6 +118,7 @@ export default function HomePage() {
           <a href="#sides" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Sides</a>
           <a href="#breads" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Breads</a>
           <a href="#desserts" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Desserts</a>
+          <a href="#drinks" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Drinks</a>
           <a href="#rubs" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Rubs &amp; Sauces</a>
           <a href="#calculator" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Cook calculator</a>
           <a href="#top" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Tonight picker</a>
@@ -181,6 +185,10 @@ export default function HomePage() {
       <section id="desserts" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
         <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Southern desserts</p><h2 className="mt-2 font-display text-4xl italic glow-ember">Close the plate</h2></div><Link href="/desserts" className="text-sm text-ember hover:text-ember-hot">All desserts</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSweet.length ? extraSweet : desserts().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+      </section>
+      <section id="drinks" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Something to drink</p><h2 className="mt-2 font-display text-4xl italic glow-ember">Drinks</h2></div><Link href="/recipes" className="text-sm text-ember hover:text-ember-hot">See all recipes →</Link></div>
+        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{drinks.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
       </section>
       <section id="rubs" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
         <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">House bottles</p><h2 className="mt-2 font-display text-4xl italic glow-ember">Rubs and sauces</h2></div><Link href="/recipes?protein=sauces" className="text-sm text-ember hover:text-ember-hot">All pantry</Link></div>
