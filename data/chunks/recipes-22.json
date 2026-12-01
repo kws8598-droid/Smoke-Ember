@@ -18524,5 +18524,77 @@
     "image": "/images/ember-eight-layer-salad.jpg",
     "finish": "Chill at least 2 hours; bacon goes on right before serving.",
     "pitTemp": "Chilled"
+  },
+  {
+    "title": "Ember Starbucks Gingerbread Loaf",
+    "slug": "ember-starbucks-gingerbread-loaf",
+    "region": "backyard",
+    "protein": "desserts",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.75,
+      "max": 1
+    },
+    "servings": "8 slices",
+    "wood": "None",
+    "summary": "A soft, moist gingerbread quick bread with warm spices and orange, under a sweet cream cheese frosting — the Starbucks holiday loaf, made at home.",
+    "story": "The Starbucks holiday loaf, made at home for a fraction of the cost — a copycat from The Cookin' Chicks. A quick bread Kelly's crew can gift by the loaf or tuck into a goodie tray. No molasses, no eggs; the applesauce does the work keeping it moist.",
+    "ingredients": [
+      {
+        "group": "Gingerbread Loaf",
+        "items": [
+          "1 1/2 cups all-purpose flour",
+          "2 teaspoons cinnamon",
+          "1/2 teaspoon cloves",
+          "1/2 teaspoon ginger",
+          "1/2 cup butter, softened",
+          "1 cup sugar",
+          "1 teaspoon orange extract or squeezed orange juice",
+          "1 teaspoon orange zest",
+          "1 cup applesauce (unsweetened works best)",
+          "1 teaspoon baking soda"
+        ]
+      },
+      {
+        "group": "Cream Cheese Frosting",
+        "items": [
+          "4 oz cream cheese, softened",
+          "1 teaspoon vanilla extract",
+          "2 cups powdered sugar",
+          "1 teaspoon orange zest"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mix the dry",
+        "body": "Preheat oven to 350°F and grease a 9x5 loaf pan. In a medium bowl, combine the flour, cinnamon, cloves, ginger, and baking soda."
+      },
+      {
+        "title": "Cream the butter and sugar",
+        "body": "In a separate bowl, cream the butter and sugar until fluffy. Stir in the orange extract, orange zest, and applesauce until just combined."
+      },
+      {
+        "title": "Bring it together",
+        "body": "Add the dry ingredients to the butter mixture and stir until just combined. Do not overmix or it goes dry and dense."
+      },
+      {
+        "title": "Into the pan",
+        "body": "Pour the batter into the prepared loaf pan. Bake 40-45 minutes, or until a toothpick in the center comes out clean. Mini loaves about 25 minutes, muffins about 20."
+      },
+      {
+        "title": "Frost it cold",
+        "body": "While the loaf bakes, beat the cream cheese and vanilla until smooth, then add the powdered sugar and orange zest and mix until creamy. Let the bread cool completely before spreading or piping the frosting on top, or it melts. Slice and enjoy."
+      }
+    ],
+    "proTips": [
+      "Cool completely before frosting or the frosting melts right off.",
+      "Unsweetened applesauce works best and keeps the loaf moist.",
+      "Up to 1/2 cup chopped nuts, raisins, or dried fruit can go in; a pinch of nutmeg is a good addition too.",
+      "Fridge up to 5 days in an airtight container; freezes up to 3 months, preferably without the frosting — thaw, then frost."
+    ],
+    "image": "/images/ember-starbucks-gingerbread-loaf.jpg",
+    "finish": "Cool completely, then frost.",
+    "pitTemp": "Oven 350°F"
   }
 ]
