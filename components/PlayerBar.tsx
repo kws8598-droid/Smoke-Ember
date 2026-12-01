@@ -20,7 +20,6 @@ const CHRISTMAS_PICKS = [
   { title: "Christmas Is Near", artist: "The Stanley Brothers", id: "PA5SbRvk55E" },
   { title: "Christmas Time's A-Comin'", artist: "Bill Monroe", id: "sbmpNsQOZd8" },
   { title: "I'm Going Home, It's Christmas Time", artist: "Ralph Stanley & the Clinch Mountain Boys", id: "aJYcLMVRZ2k" },
-  { title: "Christmas Time Back Home", artist: "Country Gentlemen", id: "SxOtFQyER4M" },
   { title: "It's Christmas Time", artist: "Larry Sparks", id: "Rvb9pTG0Xfw" },
   { title: "Santa Train", artist: "Patty Loveless", id: "kwUxHZFDyqU" },
   { title: "Mountain City Christmas", artist: "The Kody Norris Show", id: "mdDZF9yXVIY" },
