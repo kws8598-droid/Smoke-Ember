@@ -454,7 +454,7 @@
     "pitTemp": "225–250°F",
     "finish": "125–130°F in the thickest part; pellicle set",
     "summary": "The fish cook barbecue people skip. Alder, a cedar plank, and the nerve to pull it when it's still silk.",
-    "story": "Smoke is a seasoning on salmon, not a 12-hour identity. Dry the fillet until a pellicle forms, set it on a soaked cedar plank, and run a mild wood. Pull it when the thickest part is 125–130°F — it will flake and still look wet. Overcooked salmon is cat food with bark.",
+    "story": "Smoke is a seasoning on salmon, not a 12-hour identity. Dry the fillet until a pellicle forms, set it on a soaked cedar plank, and run a mild wood. Pull it when the thickest part is 125–130°F — it will flake and still look wet. Overcooked salmon is cat food with bark. A sweet teriyaki glaze brushed on at the end gives it a shine.",
     "school": "West Coast live fire",
     "image": "/images/salmon.jpg",
     "ingredients": [
@@ -466,6 +466,17 @@
           "1 Tbsp brown sugar",
           "1 tsp black pepper",
           "Zest of 1 lemon"
+        ]
+      },
+      {
+        "group": "Sweet Teriyaki Glaze",
+        "items": [
+          "1/2 cup soy sauce",
+          "1/2 cup brown sugar",
+          "2 Tbsp honey",
+          "1 Tbsp rice vinegar",
+          "2 cloves garlic, minced",
+          "1 tsp fresh ginger, grated"
         ]
       },
       {
@@ -485,8 +496,12 @@
         "body": "Fish on the soaked plank, 225–250°F, alder or apple. One chunk of wood is enough. 35–50 minutes depending on thickness."
       },
       {
+        "title": "Glaze it at the end",
+        "body": "Simmer the glaze ingredients 5-8 minutes until it coats a spoon. Brush it on thin in the last 10-15 minutes of the cook so it sets glossy. One thin coat - do not sauce it like ribs."
+      },
+      {
         "title": "Pull early",
-        "body": "125–130°F in the thickest part. The protein should just flake. Rest 5 minutes on the plank. Lemon, maybe a little white sauce or dill. Do not sauce it like ribs."
+        "body": "125-130°F in the thickest part. The protein should just flake. Rest 5 minutes on the plank. Lemon over the top - the glaze is already on there, that is all the sauce it needs."
       }
     ],
     "proTips": [
@@ -497,6 +512,10 @@
       {
         "voice": "Pit note",
         "text": "If the plank catches fire you ran it too hot or didn't soak it. Keep a spray bottle. Char on the plank edges is fine; flames under the fish are not."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Brush the glaze on thin and late - sugar burns if it goes on too early or the pit runs hot."
       }
     ],
     "milestones": [
