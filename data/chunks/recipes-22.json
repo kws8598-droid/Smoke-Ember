@@ -19445,5 +19445,217 @@
     "image": "/images/ember-christmas-sugar-cookie-rolls.jpg",
     "finish": "Bake uncovered about 25 minutes, until golden.",
     "pitTemp": "Oven 350°F"
+  },
+  {
+    "difficulty": "weeknight",
+    "finish": null,
+    "hours": {
+      "max": 0.5,
+      "min": 0.25
+    },
+    "image": "/images/strawberry-lemonade.jpg",
+    "ingredients": [
+      {
+        "group": "Strawberry puree",
+        "items": [
+          "8 oz fresh strawberries, hulled, plus more for garnish",
+          "1 cup cold water"
+        ]
+      },
+      {
+        "group": "Simple syrup",
+        "items": [
+          "1 cup granulated sugar",
+          "1 cup water"
+        ]
+      },
+      {
+        "group": "Lemonade",
+        "items": [
+          "1 cup fresh lemon juice, plus lemon slices for garnish",
+          "5 cups cold water",
+          "Ice, for serving"
+        ]
+      }
+    ],
+    "pitTemp": null,
+    "proTips": [
+      "Fresh lemon juice, not the bottled stuff — it makes all the difference.",
+      "Frozen strawberries work fine if fresh aren't in season — thaw them completely first.",
+      "Taste it before you serve it and add a little more syrup or lemon to suit your own crowd."
+    ],
+    "protein": "sides",
+    "region": "southern",
+    "servings": "10",
+    "slug": "strawberry-lemonade",
+    "steps": [
+      {
+        "body": "Set a fine-mesh strainer over a bowl. Blend the strawberries and 1 cup of the water until smooth, then pour through the strainer to catch the foam and seeds.",
+        "title": "Make the strawberry puree"
+      },
+      {
+        "body": "Combine the sugar and 1 cup water in a small saucepan over medium heat. Stir until the sugar dissolves, then take it off the heat and let it cool while you squeeze the lemons.",
+        "title": "Make the simple syrup"
+      },
+      {
+        "body": "In a large pitcher, stir together the strawberry puree, simple syrup, lemon juice, and remaining 5 cups of water.",
+        "title": "Mix the lemonade"
+      },
+      {
+        "body": "Pour over ice and garnish with lemon slices and strawberries. Keeps in the fridge up to 4 days.",
+        "title": "Serve"
+      }
+    ],
+    "story": "This one's from Love and Lemons — four ingredients, no dyes or anything from a bottle. The strawberries give it that bright pink color all on their own. Blend them up, strain the seeds out, stir it into lemon juice and simple syrup, and you've got a pitcher that disappears fast.",
+    "summary": "Bright pink strawberry lemonade — fresh strawberries blended smooth, real lemon juice, and a simple syrup. Tastes like summer in a glass.",
+    "title": "Strawberry Lemonade",
+    "wood": null
+  },
+  {
+    "difficulty": "weeknight",
+    "finish": null,
+    "hours": {
+      "max": 0.5,
+      "min": 0.25
+    },
+    "image": "/images/blueberry-lemonade.jpg",
+    "ingredients": [
+      {
+        "group": "Lemonade",
+        "items": [
+          "2 cups fresh blueberries, plus more for serving",
+          "1 cup fresh-squeezed lemon juice (about 6 lemons)",
+          "1/2 cup granulated sugar",
+          "1/4 tsp salt",
+          "4 cups water",
+          "Ice, for serving"
+        ]
+      }
+    ],
+    "pitTemp": null,
+    "proTips": [
+      "Don't skip the strainer — the blueberry skins make it gritty if you leave them in.",
+      "The pinch of salt just rounds out the sweet and tart, it doesn't taste salty."
+    ],
+    "protein": "sides",
+    "region": "southern",
+    "servings": "8",
+    "slug": "blueberry-lemonade",
+    "steps": [
+      {
+        "body": "Put the blueberries, lemon juice, sugar, and salt in a blender and run it until everything's combined, about 45 seconds.",
+        "title": "Blend it"
+      },
+      {
+        "body": "Pour the mixture through a fine-mesh strainer into a large pitcher and toss the solids. Stir in the 4 cups of water.",
+        "title": "Strain and stir"
+      },
+      {
+        "body": "Divide among ice-filled glasses and drop a few extra blueberries in each one.",
+        "title": "Serve"
+      }
+    ],
+    "story": "This one's from EatingWell — about as simple as a pitcher drink gets. Blueberries, lemon juice, sugar, and a pinch of salt go in the blender, then you strain it and stir in the water. The salt doesn't make it salty, it just rounds the sweet and tart out. Pours a deep purple that looks like you worked a lot harder than you did.",
+    "summary": "Deep purple blueberry lemonade — fresh blueberries blended with lemon juice and just enough sugar, strained smooth and poured over ice.",
+    "title": "Blueberry Lemonade",
+    "wood": null
+  },
+  {
+    "difficulty": "weekend",
+    "finish": "Frost top and sides; refrigerate at least 45 minutes before cutting.",
+    "hours": {
+      "max": 2,
+      "min": 1
+    },
+    "image": "/images/lemon-blueberry-layer-cake.jpg",
+    "ingredients": [
+      {
+        "group": "Cake",
+        "items": [
+          "1/2 cup unsalted butter, softened to room temperature",
+          "1 1/4 cups granulated sugar",
+          "1/2 cup packed light brown sugar",
+          "6 Tbsp vegetable, canola, or avocado oil",
+          "4 large eggs, at room temperature",
+          "1 Tbsp pure vanilla extract",
+          "3 cups all-purpose flour, spooned and leveled",
+          "2 tsp baking powder",
+          "1/2 tsp baking soda",
+          "1/2 tsp salt",
+          "3/4 cup buttermilk, at room temperature",
+          "2 Tbsp lemon zest",
+          "1/2 cup lemon juice (3-4 lemons), at room temperature",
+          "1 1/2 cups fresh blueberries",
+          "1 Tbsp all-purpose flour, for tossing the berries"
+        ]
+      },
+      {
+        "group": "Cream cheese frosting",
+        "items": [
+          "8 oz full-fat brick cream cheese, softened to room temperature",
+          "1/2 cup unsalted butter, softened to room temperature",
+          "3 1/2 cups confectioners' sugar",
+          "1 Tbsp heavy cream",
+          "1 tsp pure vanilla extract",
+          "Pinch of salt"
+        ]
+      },
+      {
+        "group": "Blueberry puree drizzle",
+        "items": [
+          "Reàl Blueberry Puree Infused Syrup (16.9 fl oz squeeze bottle), to taste"
+        ]
+      }
+    ],
+    "pitTemp": "Oven 350°F",
+    "proTips": [
+      "Fresh blueberries only here — frozen ones bleed into the batter and sink.",
+      "Toss the berries in that spoonful of flour so they don't all sink to the bottom.",
+      "Room-temperature eggs and butter mix in easier and keep you from over-mixing.",
+      "Chill the frosted cake at least 45 minutes before cutting or it'll fall apart on the knife.",
+      "Don't drown it — a little puree goes a long way, and the lemon's already strong. Add more to taste."
+    ],
+    "protein": "desserts",
+    "region": "backyard",
+    "servings": "12",
+    "slug": "lemon-blueberry-layer-cake",
+    "steps": [
+      {
+        "body": "Heat the oven to 350°F. Grease three 8-inch round cake pans, line the bottoms with parchment rounds, and grease the parchment.",
+        "title": "Prep the pans"
+      },
+      {
+        "body": "Beat the butter on high until smooth and creamy, about 1 minute. Add the granulated and brown sugars and beat on medium-high until combined, about 2 minutes. Beat in the oil until light and creamy, about 3 more minutes, then add the eggs and vanilla and beat until everything's combined, about 1 minute.",
+        "title": "Cream the butter and sugars"
+      },
+      {
+        "body": "Whisk the flour, baking powder, baking soda, and salt together. Add the dry ingredients to the wet and beat on low just a few seconds, then beat in the buttermilk, lemon zest, and lemon juice just until combined. Don't over-mix.",
+        "title": "Mix the batter"
+      },
+      {
+        "body": "Toss the blueberries with the 1 Tbsp flour and gently fold them into the batter. Spoon evenly into the pans and bake 22-26 minutes, until a toothpick in the center comes out clean. Let the layers cool completely in the pans.",
+        "title": "Fold in the berries and bake"
+      },
+      {
+        "title": "Poke and drizzle",
+        "body": "While the layers are still a little warm, poke holes all over each one with a skewer or fork, just enough to drizzle through. Drizzle a little Reàl Blueberry Puree Infused Syrup over each layer — just little spots here and there, not a whole lot. The puree soaks down in and the blueberry finally stands up to the lemon."
+      },
+      {
+        "body": "Beat the cream cheese and butter together on medium speed until no lumps remain, about 3 minutes. Add the confectioners' sugar, heavy cream, vanilla, and salt with the mixer on low, then turn it up to high and beat 3 minutes.",
+        "title": "Make the frosting"
+      },
+      {
+        "body": "Slice a thin layer off the tops of the cakes so they're flat. Stack the layers on a cake stand with frosting between each one, then frost the top and sides. There's just enough frosting for a light frost. For the finish, drizzle a little more puree across the top and down the edges of the finished cake. Top with blueberries or lemon garnish if you like.",
+        "title": "Assemble and frost"
+      },
+      {
+        "body": "Refrigerate at least 45 minutes before cutting or the cake may fall apart on the knife. Leftovers keep covered in the fridge up to 5 days.",
+        "title": "Chill and cut"
+      }
+    ],
+    "story": "This one's from Sally's Baking Addiction — 4.8 stars from 459 reviews, three 8-inch layers with cream cheese frosting. Kelly made a cake just like this one himself, and the lemon overpowered the blueberries — so his fix is to poke holes in the layers and drizzle a little Reàl Blueberry Puree Infused Syrup (the 16.9 fl oz squeeze bottle) down in, just little spots here and there, enough to taste the blueberry without it taking over.",
+    "summary": "Three tender lemon layers studded with fresh blueberries, stacked up with rich cream cheese frosting — with a bottled blueberry puree drizzled into poked holes so the blueberry stands up to the lemon.",
+    "title": "Ember Lemon Blueberry Layer Cake",
+    "wood": null
   }
 ]
