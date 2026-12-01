@@ -24,6 +24,7 @@ const CHRISTMAS_PICKS = [
   { title: "Santa Train", artist: "Patty Loveless", id: "kwUxHZFDyqU" },
   { title: "Mountain City Christmas", artist: "The Kody Norris Show", id: "mdDZF9yXVIY" },
   { title: "Smoky Mountain Christmas [Full Album]", artist: "Smoky Mountain Christmas", id: "lOlE0dzzMao" },
+  { title: "Old Fashioned Christmas", artist: "Jimmy Martin", id: "8EMgqtkRgJk" },
 ];
 
 // A single persistent player that lives in the site layout, so it keeps
