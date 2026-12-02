@@ -19887,5 +19887,141 @@
     "summary": "Strong brewed coffee, ice cream, and whipped cream in one big frothy punch bowl — finished with a chocolate drizzle across the top — a creamy Southern party drink that's part dessert, part beverage, and made for a crowd.",
     "title": "Ember Southern Coffee Punch",
     "wood": "None"
+  },
+  {
+    "difficulty": "weekend",
+    "finish": "Serve warm, with a scoop of vanilla ice cream if you like",
+    "hours": {
+      "max": 2.5,
+      "min": 2
+    },
+    "image": "/images/ember-raspberry-crumble-cinnamon-rolls.jpg",
+    "ingredients": [
+      {
+        "group": "Brioche Dough",
+        "items": [
+          "1 cup whole milk, warmed to 110°F",
+          "2 tsp active dry yeast",
+          "1/3 cup granulated sugar",
+          "2 large eggs",
+          "3 3/4 cups bread flour",
+          "6 Tbsp unsalted butter, room temperature",
+          "2 tsp sea salt"
+        ]
+      },
+      {
+        "group": "Cinnamon Brown Sugar Filling",
+        "items": [
+          "1 1/4 cups dark brown sugar",
+          "6 oz unsalted butter, room temperature",
+          "1 Tbsp cinnamon",
+          "1/4 tsp salt"
+        ]
+      },
+      {
+        "group": "Raspberry Filling",
+        "items": [
+          "2 cups raspberries, fresh or frozen",
+          "1/4 cup granulated sugar",
+          "1 Tbsp lemon juice",
+          "1 Tbsp lemon zest",
+          "1/2 tsp sea salt",
+          "1 Tbsp cornstarch",
+          "2 Tbsp water"
+        ]
+      },
+      {
+        "group": "Oat Crumb Topping",
+        "items": [
+          "1/2 cup dark brown sugar",
+          "1/2 cup all-purpose flour",
+          "3 Tbsp quick oats",
+          "1 tsp cinnamon",
+          "1/4 tsp salt",
+          "4 Tbsp unsalted butter, melted and cooled"
+        ]
+      },
+      {
+        "group": "Vanilla Glaze",
+        "items": [
+          "1 cup powdered sugar",
+          "3 Tbsp unsalted butter, room temperature",
+          "4 Tbsp heavy cream",
+          "1 tsp vanilla extract"
+        ]
+      },
+      {
+        "group": "Pour Over",
+        "items": [
+          "1/2 cup heavy cream"
+        ]
+      }
+    ],
+    "pitTemp": "Oven 350°F",
+    "proTips": [
+      {
+        "text": "Cook the raspberries down into a jammy sauce first — don't put fresh or frozen berries straight into the dough, or they'll leak everywhere while baking.",
+        "voice": "Cook the berries down first"
+      },
+      {
+        "text": "Let the rolls rise until doubled in size. That's what makes them soft and fluffy instead of dense.",
+        "voice": "Rise till doubled"
+      },
+      {
+        "text": "Bake just until lightly golden and the centers hit 200°F. Overbaking dries them out.",
+        "voice": "Pull at 200°F"
+      },
+      {
+        "text": "Pour the heavy cream around the rolls right before they go in the oven — it soaks in as they bake and keeps them incredibly tender.",
+        "voice": "The cream pour-over"
+      },
+      {
+        "text": "Make them ahead: after shaping, put the pan in the fridge overnight, then let the rolls sit at room temperature 45 to 60 minutes before baking.",
+        "voice": "Make them the night before"
+      }
+    ],
+    "protein": "desserts",
+    "region": "backyard",
+    "school": null,
+    "servings": "6 large rolls",
+    "slug": "ember-raspberry-crumble-cinnamon-rolls",
+    "steps": [
+      {
+        "body": "In the bowl of a stand mixer fitted with the dough hook, combine the warm milk (110°F or below) and active dry yeast. Let sit for 5 minutes until foamy. Add the sugar and eggs and mix until combined. Add the flour and salt, mixing until a shaggy dough forms. With the mixer on low speed, add the softened butter a few tablespoons at a time until fully incorporated. Continue kneading for 10–15 minutes, or until the dough is smooth, elastic, and passes the windowpane test.",
+        "title": "Make the brioche dough"
+      },
+      {
+        "body": "Transfer the dough to a lightly greased bowl, cover, and refrigerate overnight. If you're short on time, chill for at least 2 hours before shaping.",
+        "title": "Chill the dough"
+      },
+      {
+        "body": "Add the raspberries to a small saucepan and cook for 2–3 minutes. Stir in the sugar, lemon juice, lemon zest, and salt. Simmer for 10–15 minutes, until the berries have cooked down and most of the liquid has evaporated. Whisk together the cornstarch and water, stir it into the berries, and cook for 1–2 minutes until thickened. Cool completely.",
+        "title": "Make the raspberry filling"
+      },
+      {
+        "body": "Beat the butter, dark brown sugar, cinnamon, and salt together until light and fluffy. Set aside.",
+        "title": "Make the cinnamon filling"
+      },
+      {
+        "body": "Mix together the flour, dark brown sugar, cinnamon, salt, and oats. Stir in the melted butter until coarse crumbs form.",
+        "title": "Make the oat crumble"
+      },
+      {
+        "body": "Lightly flour your surface. Roll the chilled dough into a 12 x 20-inch rectangle about 1/4-inch thick. Spread the cinnamon filling evenly over the dough, then spoon the cooled raspberry filling over it. Cut the dough into 2-inch strips and roll each strip into a cinnamon roll. Arrange the rolls in a parchment-lined 9 x 13-inch pan. Spoon about a tablespoon of the remaining raspberry filling into the center of each roll and sprinkle the crumble generously over the top. Cover and let rise for 45–60 minutes, or until doubled in size.",
+        "title": "Assemble the rolls"
+      },
+      {
+        "body": "Preheat the oven to 350°F. Pour the heavy cream around and between the rolls just before baking. Bake for 35–40 minutes, or until golden brown and the centers reach 200°F. Cool for 10 minutes.",
+        "title": "Bake"
+      },
+      {
+        "body": "Whisk together the powdered sugar, melted butter, vanilla extract, and heavy cream until smooth. Drizzle over the warm rolls and serve.",
+        "title": "Glaze and serve"
+      }
+    ],
+    "story": "Adapted from Of Jen Sweets' Blueberry Crumble Cinnamon Rolls, with raspberries in place of the blueberries — Kelly's call. Soft brioche dough, cinnamon brown sugar, and a homemade raspberry jam, topped with a buttery oat crumble and vanilla glaze. Every bite is like a raspberry pie wrapped inside a fluffy cinnamon roll.",
+    "summary": "Soft brioche cinnamon rolls filled with cinnamon brown sugar and homemade raspberry jam, topped with a buttery oat crumble and vanilla glaze — like a raspberry pie wrapped in a fluffy cinnamon roll.",
+    "title": "Ember Raspberry Crumble Cinnamon Rolls",
+    "wood": "None"
   }
 ]
