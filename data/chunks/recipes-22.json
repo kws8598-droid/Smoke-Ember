@@ -19813,5 +19813,79 @@
     "summary": "A 10-rib crown roast of pork, seasoned overnight, roasted at 350°F and filled with apple-sausage stuffing — the Christmas centerpiece that feeds a whole table.",
     "title": "Ember Crown Roast of Pork",
     "wood": null
+  },
+  {
+    "difficulty": "easy",
+    "finish": "Serve right away, ladled into punch cups or small mugs",
+    "hours": {
+      "max": 0.25,
+      "min": 0.1
+    },
+    "image": "/images/ember-southern-coffee-punch.jpg",
+    "ingredients": [
+      {
+        "group": "Punch",
+        "items": [
+          "6 cups strong brewed coffee, chilled",
+          "1/4 cup granulated sugar",
+          "2 cups heavy whipping cream",
+          "1 tsp vanilla extract",
+          "Pinch of salt",
+          "1 pint chocolate ice cream",
+          "1 pint vanilla ice cream"
+        ]
+      },
+      {
+        "group": "Whipped Cream Topping",
+        "items": [
+          "2 cups heavy whipping cream",
+          "1 Tbsp sugar",
+          "Chocolate shavings",
+          "Chocolate sauce, for drizzling"
+        ]
+      }
+    ],
+    "pitTemp": "Chilled",
+    "proTips": [
+      {
+        "text": "Mix the coffee base a few hours ahead and keep it chilled — but hold the ice cream and whipped cream until right before serving, or the punch goes flat and warm.",
+        "voice": "Hold the ice cream till serving"
+      },
+      {
+        "text": "Use strong coffee — French roast or espresso-strength drip, or cold brew. Weak coffee disappears under all that cream and ice cream.",
+        "voice": "Strong coffee only"
+      },
+      {
+        "text": "No alcohol in it as written, and it doesn't need any. If you want it spiked, a splash of Kahlúa, bourbon, or Irish cream blends right in.",
+        "voice": "Spike it if you want"
+      }
+    ],
+    "protein": "sides",
+    "region": "southern",
+    "school": null,
+    "servings": "About 12 cups",
+    "slug": "ember-southern-coffee-punch",
+    "steps": [
+      {
+        "body": "In a medium bowl, beat the 2 cups of heavy whipping cream with the tablespoon of sugar until stiff peaks form. Chill until ready to serve.",
+        "title": "Whip the cream"
+      },
+      {
+        "body": "In a large punch bowl, whisk together the chilled coffee, sugar, cream, vanilla, and salt until the sugar dissolves completely.",
+        "title": "Mix the punch base"
+      },
+      {
+        "body": "Slice the ice cream into rounds and set them in the bowl — or scoop it in pretty mounds.",
+        "title": "Add the ice cream"
+      },
+      {
+        "body": "Gently dollop or swirl the whipped cream on top, sprinkle with chocolate shavings, and drizzle chocolate sauce across the top. Serve right away.",
+        "title": "Top and serve"
+      }
+    ],
+    "story": "A Southern Soul's Classic Southern Coffee Punch — a creamy, nostalgic party punch that's part dessert, part beverage: strong coffee, ice cream, and whipped cream all in one big frothy bowl. It's the kind of thing that shows up at showers, brunches, and holiday gatherings, and folks always beg for the recipe.",
+    "summary": "Strong brewed coffee, ice cream, and whipped cream in one big frothy punch bowl — finished with a chocolate drizzle across the top — a creamy Southern party drink that's part dessert, part beverage, and made for a crowd.",
+    "title": "Ember Southern Coffee Punch",
+    "wood": "None"
   }
 ]
