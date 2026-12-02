@@ -22,9 +22,17 @@ type ArchiveDay = {
   poster: string;
 };
 
-// Past days, newest first. Starts empty on Dec 1 (Day 1 is today's video
-// in the daily slot) — the cron appends each finished day here.
-const ARCHIVE: ArchiveDay[] = [];
+// Past days, newest first. The cron appends each finished day here when it
+// swaps in the next day's video.
+const ARCHIVE: ArchiveDay[] = [
+  {
+    day: 1,
+    title: "Ember Butter Rum Setting Glaze",
+    recipe: "/recipes/ember-butter-rum-setting-glaze",
+    video: "/images/christmas-countdown-dec01.mp4",
+    poster: "/images/christmas-countdown-dec01-poster.jpg",
+  },
+];
 
 function ArchiveCard({ entry }: { entry: ArchiveDay }) {
   const [started, setStarted] = useState(false);
