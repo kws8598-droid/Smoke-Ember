@@ -1,9 +1,9 @@
-// Christmas Countdown — today's video (Day 1, Dec 1). Santa kicks off the
-// countdown with the Ember Butter Rum Setting Glaze. Tap-to-play only (no
-// autoplay) so it costs nothing in bandwidth until a visitor taps it. The
-// video file is the compressed ~1 MB cut at
-// /images/christmas-countdown-dec01.mp4, vendored in at build time from
-// scripts/photos/christmas-countdown-dec01.mp4.b64. No download
+// Christmas Countdown — today's video (Day 2, Dec 2). Mrs. Claus bakes the
+// Blueberry Coffee Cake from Carla's family German cookbook, Peanut watching
+// from his stool. Tap-to-play only (no autoplay) so it costs nothing in
+// bandwidth until a visitor taps it. The video file is the compressed ~1 MB
+// cut at /images/christmas-countdown-dec02.mp4, vendored in at build time
+// from scripts/photos/christmas-countdown-dec02.mp4.b64. No download
 // call-to-action here — a visitor on the app already has it.
 // This slot is replaced each day: the next day's run swaps this component
 // to point at the new day's video, so only the current day shows.
@@ -15,21 +15,21 @@ import Link from "next/link";
 export default function CountdownDailyVideo() {
   const [started, setStarted] = useState(false);
   return (
-    <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown, Day 1 video">
-      <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Day 1</p>
-      <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Day 1: Ember Butter Rum Setting Glaze.</h2>
+    <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown, Day 2 video">
+      <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Day 2</p>
+      <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Day 2: Blueberry Coffee Cake.</h2>
       <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">
-        Santa kicks off the countdown with the glaze that sets up sweet and shiny on ham and turkey. Tap to watch.
+        Mrs. Claus bakes the blueberry coffee cake from Carla&apos;s family German cookbook — streusel top, berries folded in gentle, Peanut watching from his stool. Tap to watch.
       </p>
       <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">
-        <Link href="/recipes/ember-butter-rum-setting-glaze" className="font-semibold text-cream underline decoration-ember underline-offset-4 hover:text-ember">
-          Full recipe: Ember Butter Rum Setting Glaze →
+        <Link href="/desserts/blueberry-coffee-cake" className="font-semibold text-cream underline decoration-ember underline-offset-4 hover:text-ember">
+          Full recipe: Blueberry Coffee Cake →
         </Link>
       </p>
       <div className="relative mx-auto mt-4 aspect-[640/1392] w-full max-w-md overflow-hidden rounded-2xl border border-ember/40">
         {started ? (
           <video
-            src="/images/christmas-countdown-dec01.mp4"
+            src="/images/christmas-countdown-dec02.mp4"
             controls
             autoPlay
             playsInline
@@ -41,11 +41,11 @@ export default function CountdownDailyVideo() {
             type="button"
             onClick={() => setStarted(true)}
             className="absolute inset-0 flex h-full w-full items-center justify-center"
-            aria-label="Play the Christmas Countdown Day 1 video"
+            aria-label="Play the Christmas Countdown Day 2 video"
           >
             <img
-              src="/images/christmas-countdown-dec01-poster.jpg"
-              alt="Santa making the Ember Butter Rum Setting Glaze — Christmas Countdown, Day 1"
+              src="/images/christmas-countdown-dec02-poster.jpg"
+              alt="Mrs. Claus making the Blueberry Coffee Cake — Christmas Countdown, Day 2"
               className="absolute inset-0 h-full w-full object-cover"
             />
             <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-ember text-3xl text-cream">
