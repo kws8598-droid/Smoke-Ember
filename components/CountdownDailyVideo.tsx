@@ -1,6 +1,5 @@
 // Christmas Countdown — today's video (Day 4, Dec 4). Mrs. Claus and Santa brush a spiral ham
-// with honey butter glaze, Peanut watching from his stool.
-// Peanut watching from his stool. Tap-to-play only (no autoplay) so it costs
+// with honey butter glaze. Tap-to-play only (no autoplay) so it costs
 // nothing in bandwidth until a visitor taps it. The video file is the
 // compressed ~1 MB cut at /images/christmas-countdown-dec04.mp4, vendored in
 // at build time from scripts/photos/christmas-countdown-dec04.mp4.b64. No
