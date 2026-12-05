@@ -20023,5 +20023,85 @@
     "summary": "Soft brioche cinnamon rolls filled with cinnamon brown sugar and homemade raspberry jam, topped with a buttery oat crumble and vanilla glaze — like a raspberry pie wrapped in a fluffy cinnamon roll.",
     "title": "Ember Raspberry Crumble Cinnamon Rolls",
     "wood": "None"
+  },
+  {
+    "difficulty": "easy",
+    "finish": "Golden brown edges, crisp outside, chewy middle",
+    "hours": {
+      "max": 1,
+      "min": 0.5
+    },
+    "image": "/images/ember-ranger-cookies.jpg",
+    "ingredients": [
+      {
+        "group": "Cookies",
+        "items": [
+          "1 cup (2 sticks) butter",
+          "1 cup packed brown sugar",
+          "1 cup granulated sugar",
+          "2 large eggs",
+          "1 tsp vanilla extract",
+          "2 cups all-purpose flour",
+          "1 tsp baking soda",
+          "1 tsp baking powder",
+          "1/2 tsp salt",
+          "2 cups uncooked rolled oats",
+          "2 cups crushed Golden Grahams cereal",
+          "2 cups shredded coconut",
+          "1 cup semisweet chocolate chips",
+          "1/2 cup chopped pecans"
+        ]
+      }
+    ],
+    "pitTemp": "350°F",
+    "proTips": [
+      {
+        "text": "Stir the crushed Golden Grahams in last and fold them gently. Crush them coarse, not to dust — if you beat them in, they turn to crumbs and you lose the crunch that makes a ranger cookie a ranger cookie.",
+        "voice": "Keep the crunch"
+      },
+      {
+        "text": "Quick oats give you the classic texture. Old-fashioned oats work too, but the cookies come out chewier and heartier.",
+        "voice": "Quick oats vs old-fashioned"
+      },
+      {
+        "text": "Take them out when the edges are golden and the centers still look a little soft. They firm up on the hot pan, and that's what keeps the middle chewy.",
+        "voice": "Pull them early"
+      },
+      {
+        "text": "Rice Krispies or cornflakes can stand in for the Golden Grahams if that is what is in the cabinet, and walnuts work in place of the pecans.",
+        "voice": "Make it yours"
+      }
+    ],
+    "protein": "desserts",
+    "region": "backyard",
+    "school": "Pit basics",
+    "servings": "About 48 cookies",
+    "slug": "ember-ranger-cookies",
+    "steps": [
+      {
+        "body": "In a large bowl, cream together the butter, brown sugar, and granulated sugar until light and fluffy. Beat in the eggs and vanilla and mix well.",
+        "title": "Cream the butter and sugars"
+      },
+      {
+        "body": "In a separate bowl, stir together the flour, baking soda, baking powder, and salt. Add it to the creamed mixture and mix until just combined.",
+        "title": "Mix in the dry stuff"
+      },
+      {
+        "body": "Stir in the oats, crushed Golden Grahams, coconut, chocolate chips, and pecans until just mixed. Don't beat it hard — you want the cereal to stay crunchy, not turn to dust.",
+        "title": "Stir in the good stuff"
+      },
+      {
+        "body": "Preheat the oven to 350°F. Drop the dough by rounded spoonfuls onto ungreased cookie sheets, about 2 inches apart. Bake 8 to 10 minutes, until golden brown at the edges and set in the middle.",
+        "title": "Scoop and bake"
+      },
+      {
+        "body": "Let the cookies sit on the sheet a few minutes so they firm up, then move them to a wire rack to cool completely.",
+        "title": "Cool"
+      }
+    ],
+    "story": "Ranger cookies have been showing up in community cookbooks and bake sales for decades, and the formula barely ever changes: a plain butter cookie dough loaded with oats, crushed Golden Grahams, coconut, chocolate chips, and pecans. The oats give it chew, the Golden Grahams give it crunch, and the coconut keeps it moist and sweet. They are easy to make, they please a crowd, and they travel well — which is why they became the cookie people bake a double batch of.",
+    "summary": "Oats, crushed Golden Grahams, and coconut in a buttery cookie dough, with chocolate chips and pecans folded in — crisp at the edges, chewy in the middle, with a crunch in every bite. The classic community-cookbook cookie, built for cookie swaps and bake sales.",
+    "title": "Ember Ranger Cookies",
+    "wood": "None — oven 350°F"
   }
 ]
