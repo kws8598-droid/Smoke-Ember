@@ -1,10 +1,19 @@
 "use client";
 
 import { useEffect } from "react";
+import { track } from "@vercel/analytics";
 
 export default function PwaRegister() {
   useEffect(() => {
-    if (!("serviceWorker" in navigator)) return;
+    // Count installs: the browser fires "appinstalled" when the app is
+    // added to the home screen. Shows up in Vercel Analytics as a custom
+    // event ("app_installed") from the day this goes live — there is no
+    // historical install data.
+    const onAppInstalled = () => track("app_installed");
+    window.addEventListener("appinstalled", onAppInstalled);
+
+    if (!("serviceWorker" in navigator))
+      return () => window.removeEventListener("appinstalled", onAppInstalled);
 
     // When a new version of the site takes over, reload once so an open
     // tab stops showing yesterday's pages. Only when a worker was already
@@ -48,6 +57,7 @@ export default function PwaRegister() {
     if (document.readyState === "complete") register();
     else window.addEventListener("load", register, { once: true });
     return () => {
+      window.removeEventListener("appinstalled", onAppInstalled);
       navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
       document.removeEventListener("visibilitychange", onVisibilityChange);
       if (timer !== undefined) window.clearInterval(timer);
