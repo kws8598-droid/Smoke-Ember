@@ -20103,5 +20103,83 @@
     "summary": "Oats, crushed Golden Grahams, and coconut in a buttery cookie dough, with chocolate chips and pecans folded in — crisp at the edges, chewy in the middle, with a crunch in every bite. The classic community-cookbook cookie, built for cookie swaps and bake sales.",
     "title": "Ember Ranger Cookies",
     "wood": "None — oven 350°F"
+  },
+  {
+    "difficulty": "weeknight",
+    "finish": "Pull at 151°F, rest loose-tented 20–30 minutes, then slice.",
+    "hours": {
+      "min": 2,
+      "max": 2.5
+    },
+    "image": "/images/ember-cherry-dr-pepper-pork-loin.jpg",
+    "ingredients": [
+      {
+        "group": "The loin",
+        "items": [
+          "1 pork loin, about 3 lb",
+          "Sweet Rib Rub, enough to coat"
+        ]
+      },
+      {
+        "group": "The glaze",
+        "items": [
+          "12 oz Cherry Dr Pepper",
+          "1/4 cup brown sugar",
+          "1 Tbsp butter",
+          "2–3 Tbsp maraschino cherry juice, from the jar",
+          "Maraschino cherries, for the top"
+        ]
+      }
+    ],
+    "pitTemp": "225°F, then up to 275°F",
+    "proTips": [
+      {
+        "text": "Sugar helps the glaze set, but it doesn't fix thin — the reduction does. Low and slow, keep it moving, stay with it.",
+        "voice": "Reduction"
+      },
+      {
+        "text": "151 is right in the window, 150 to 155. Don't let it climb past that or the loin dries out.",
+        "voice": "Pull"
+      },
+      {
+        "text": "A little char on the glaze is the good stuff — that's what makes it look like real barbecue.",
+        "voice": "Char"
+      }
+    ],
+    "protein": "pork",
+    "region": "kentucky",
+    "school": null,
+    "servings": "6",
+    "slug": "ember-cherry-dr-pepper-pork-loin",
+    "steps": [
+      {
+        "body": "Coat the loin all over with Sweet Rib Rub.",
+        "title": "Rub"
+      },
+      {
+        "body": "Start at 225°F, then bump up to 275°F, straight on the grates. Spritz once with Cherry Dr Pepper after the first hour, around 119°F.",
+        "title": "Smoke"
+      },
+      {
+        "body": "While the loin smokes, simmer the Cherry Dr Pepper, brown sugar, butter, and maraschino cherry juice low and slow, stirring, till it coats the back of a spoon and you smell the caramel. Don't pull it early — that's how it ends up thin.",
+        "title": "Reduce the glaze"
+      },
+      {
+        "body": "At about 140–145°F, brush the glaze on and scatter maraschino cherries over the top.",
+        "title": "Brush on"
+      },
+      {
+        "body": "Turn the heat up to 450°F briefly at the end to get the glaze crackling.",
+        "title": "Crackle it"
+      },
+      {
+        "body": "Pull at 151°F, rest loose-tented 20–30 minutes, then slice.",
+        "title": "Pull and rest"
+      }
+    ],
+    "story": "I smoked this one at 275 and the slices came out with a deep smoke ring all the way around, juicy, with a glossy deep-red glaze and a little char — that's the way I like it. The glaze looked beautiful, but eating it, the cherry fell flat. It was just sweet, with a hint of vanilla coming through. So the fix isn't more sugar — it's a longer reduction, low and slow, till it coats a spoon, and a little maraschino cherry juice stirred in to cherry it up.",
+    "summary": "A 3-pound pork loin started at 225 and bumped up to 275, rubbed sweet, and finished with a Cherry Dr Pepper glaze reduced down till it coats a spoon — deep smoke ring, juicy, glossy deep-red glaze with maraschino cherries on top, and a little char.",
+    "title": "Ember Cherry Dr Pepper Pork Loin",
+    "wood": "cherry"
   }
 ]
