@@ -5,11 +5,27 @@ import { track } from "@vercel/analytics";
 
 export default function PwaRegister() {
   useEffect(() => {
-    // Count installs: the browser fires "appinstalled" when the app is
-    // added to the home screen. Shows up in Vercel Analytics as a custom
-    // event ("app_installed") from the day this goes live — there is no
-    // historical install data.
-    const onAppInstalled = () => track("app_installed");
+    // Count installs two ways:
+    // 1. Vercel Analytics custom event ("app_installed") — NOTE: custom
+    //    events are Pro-gated; on the free Hobby plan the dashboard shows
+    //    "No custom events", so this alone gives no visible count.
+    // 2. Our own Supabase counter via /api/installs (free, no upgrade).
+    //    The browser fires "appinstalled" once per install; the session
+    //    flag below guards against a double POST if the listener ever runs
+    //    twice. Best-effort — if the counter table isn't set up yet the
+    //    POST fails silently and nothing breaks.
+    const onAppInstalled = () => {
+      track("app_installed");
+      try {
+        if (sessionStorage.getItem("se-install-counted") === "1") return;
+        sessionStorage.setItem("se-install-counted", "1");
+      } catch {
+        /* storage unavailable — still count this install */
+      }
+      fetch("/api/installs", { method: "POST", cache: "no-store" }).catch(
+        () => undefined
+      );
+    };
     window.addEventListener("appinstalled", onAppInstalled);
 
     if (!("serviceWorker" in navigator))
