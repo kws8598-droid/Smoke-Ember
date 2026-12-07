@@ -20181,5 +20181,88 @@
     "summary": "A 3-pound pork loin started at 225 and bumped up to 275, rubbed sweet, and finished with a Cherry Dr Pepper glaze reduced down till it coats a spoon — deep smoke ring, juicy, glossy deep-red glaze with maraschino cherries on top, and a little char.",
     "title": "Ember Cherry Dr Pepper Pork Loin",
     "wood": "cherry"
+  },
+  {
+    "difficulty": "easy",
+    "finish": "BBQ sauce brushed on at the end",
+    "hours": {
+      "max": 2,
+      "min": 1
+    },
+    "image": "/images/ember-bacon-wrapped-stuffed-onions.jpg",
+    "ingredients": [
+      {
+        "group": "The onions and filling",
+        "items": [
+          "4 large yellow or white onions",
+          "2 pounds ground beef",
+          "2 cups shredded sharp cheddar cheese",
+          "1 to 2 splashes Worcestershire sauce"
+        ]
+      },
+      {
+        "group": "To wrap and finish",
+        "items": [
+          "12 slices bacon, regular cut",
+          "12 toothpicks",
+          "2 tablespoons Sweet Rib Rub, for dusting the outside",
+          "1/2 cup Ember Cherry BBQ Sauce"
+        ]
+      }
+    ],
+    "pitTemp": "Smoker at 250°F",
+    "proTips": [
+      {
+        "text": "Cut the rings thick, about a half inch, and leave two or three layers when you hollow them out. Thin rings fall apart on the smoker.",
+        "voice": "Thick rings"
+      },
+      {
+        "text": "Pack the beef in tight and level with the top of the ring. Loose filling shrinks and pulls away from the onion while it cooks.",
+        "voice": "Pack it tight"
+      },
+      {
+        "text": "Wrap the bacon so the ends overlap on the bottom and pin it with a toothpick through the overlap. That's what holds it all together.",
+        "voice": "Pin the overlap"
+      },
+      {
+        "text": "Sauce goes on at the very end. Barbecue sauce has sugar in it and it will burn if it sits in the smoke too long.",
+        "voice": "Sauce last"
+      },
+      {
+        "text": "Let them rest a few minutes before you pull the toothpicks, or the bacon will want to unwind.",
+        "voice": "Rest before the picks come out"
+      }
+    ],
+    "protein": "beef",
+    "region": "backyard",
+    "school": null,
+    "servings": "about 12 rings",
+    "slug": "ember-bacon-wrapped-stuffed-onions",
+    "steps": [
+      {
+        "body": "Peel the onions and slice them into thick rings, about 1/2 inch. Pop out the centers and hollow each ring, leaving two or three layers so it holds its shape.",
+        "title": "Cut and hollow the onions"
+      },
+      {
+        "body": "Mix the ground beef with the shredded cheddar and a splash or two of Worcestershire sauce till it's even all the way through.",
+        "title": "Mix the filling"
+      },
+      {
+        "body": "Pack the beef mixture into each onion ring, level with the top. Wrap one slice of bacon around each stuffed ring, overlap the ends on the bottom, and pin it with a toothpick. Dust the outside of each wrapped ring with the Sweet Rib Rub.",
+        "title": "Stuff and wrap"
+      },
+      {
+        "body": "Set the rings on the smoker at 250°F and cook till the beef hits 160°F inside and the bacon is crisp, about 1 1/2 to 2 hours.",
+        "title": "Smoke them"
+      },
+      {
+        "body": "Brush the Ember Cherry BBQ Sauce over the tops and let them go another 15 minutes so the sauce sets. Rest a few minutes, pull the toothpicks, and serve.",
+        "title": "Sauce and serve"
+      }
+    ],
+    "story": "John Shepard over at Sir Pork A Lot calls these Meat Donuts, and some folks call them Wagon Wheels — thick onion rings hollowed out, stuffed with cheddar-seasoned ground beef, wrapped in bacon and smoked. They are a holiday crowd pleaser, and there is not much to them: pack them tight, smoke them low, sauce them at the end.",
+    "summary": "Ember Bacon Wrapped Stuffed Onions — thick onion rings stuffed with cheddar-seasoned ground beef, wrapped in bacon, smoked at 250°F and brushed with BBQ sauce at the end. John Shepard's Meat Donuts, Ember-style.",
+    "title": "Ember Bacon Wrapped Stuffed Onions",
+    "wood": "Oak or hickory"
   }
 ]
