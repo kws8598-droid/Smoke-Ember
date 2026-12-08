@@ -1,9 +1,9 @@
-// Christmas Countdown — today's video (Day 7, Dec 7). Mrs. Claus pours the
-// eggnog filling, Peanut watching from his stool. Tap-to-play only (no autoplay) so
+// Christmas Countdown — today's video (Day 8, Dec 8). Mrs. Claus shows off
+// the green Mean One Punch, Peanut watching from his stool. Tap-to-play only (no autoplay) so
 // it costs nothing in bandwidth until a visitor taps it. The video file is
-// the compressed ~1 MB cut at /images/christmas-countdown-dec07.mp4,
+// the compressed ~1 MB cut at /images/christmas-countdown-dec08.mp4,
 // vendored in at build time from
-// scripts/photos/christmas-countdown-dec07.mp4.b64. No download
+// scripts/photos/christmas-countdown-dec08.mp4.b64. No download
 // call-to-action here — a visitor on the app already has it.
 // This slot is replaced each day: the next day's run swaps this component
 // to point at the new day's video, so only the current day shows.
@@ -15,21 +15,21 @@ import Link from "next/link";
 export default function CountdownDailyVideo() {
   const [started, setStarted] = useState(false);
   return (
-    <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown, Day 7 video">
-      <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Day 7</p>
-      <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Day 7: Eggnog Pie.</h2>
+    <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown, Day 8 video">
+      <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Day 8</p>
+      <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Day 8: You&apos;re a Mean One Punch.</h2>
       <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">
-        Mrs. Claus pours the eggnog filling, Peanut watching from his stool. Tap to watch.
+        Mrs. Claus shows off the green Grinch punch, Peanut watching from his stool. Tap to watch.
       </p>
       <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">
-        <Link href="/desserts/eggnog-pie" className="font-semibold text-cream underline decoration-ember underline-offset-4 hover:text-ember">
-          Full recipe: Eggnog Pie →
+        <Link href="/recipes/youre-a-mean-one-punch" className="font-semibold text-cream underline decoration-ember underline-offset-4 hover:text-ember">
+          Full recipe: You&apos;re a Mean One Punch →
         </Link>
       </p>
       <div className="relative mx-auto mt-4 aspect-[640/1392] w-full max-w-md overflow-hidden rounded-2xl border border-ember/40">
         {started ? (
           <video
-            src="/images/christmas-countdown-dec07.mp4"
+            src="/images/christmas-countdown-dec08.mp4"
             controls
             autoPlay
             playsInline
@@ -41,11 +41,11 @@ export default function CountdownDailyVideo() {
             type="button"
             onClick={() => setStarted(true)}
             className="absolute inset-0 flex h-full w-full items-center justify-center"
-            aria-label="Play the Christmas Countdown Day 7 video"
+            aria-label="Play the Christmas Countdown Day 8 video"
           >
             <img
-              src="/images/christmas-countdown-dec07-poster.jpg"
-              alt="Mrs. Claus pouring the eggnog filling — Christmas Countdown, Day 7"
+              src="/images/christmas-countdown-dec08-poster.jpg"
+              alt="Mrs. Claus with the green Mean One Punch — Christmas Countdown, Day 8"
               className="absolute inset-0 h-full w-full object-cover"
             />
             <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-ember text-3xl text-cream">
