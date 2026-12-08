@@ -9,7 +9,6 @@ import ChristmasTree from "@/components/ChristmasTree";
 import CountdownIntroVideo from "@/components/CountdownIntroVideo";
 import SantaTestimonialVideo from "@/components/SantaTestimonialVideo";
 import CountdownDailyVideo from "@/components/CountdownDailyVideo";
-import CountdownArchive from "@/components/CountdownArchive";
 import { desserts, getRecipe, pantry, regionCopy, recipes, sides, wisdom } from "@/lib/data";
 
 const featured = ["memphis-dry-ribs", "santa-maria-tri-tip", "alabama-white-chicken", "central-texas-brisket"];
@@ -81,7 +80,13 @@ export default function HomePage() {
         <CountdownIntroVideo />
         <SantaTestimonialVideo />
         <CountdownDailyVideo />
-        <CountdownArchive />
+        <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown catch-up">
+          <Link href="/christmas-countdown" className="group block rounded-2xl border border-ember/40 bg-ink/40 px-5 py-4 hover:border-ember">
+            <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Catch up</p>
+            <p className="mt-1 font-display text-2xl italic text-cream group-hover:text-ember">Missed a day? Watch all the countdown videos →</p>
+            <p className="mt-1 text-sm text-parchment/80">Every day so far, newest first — tap to watch, full recipe under each one.</p>
+          </Link>
+        </section>
       <section className="relative mx-auto max-w-6xl px-4 pt-6">
         <form action="/recipes" method="get" role="search" className="flex gap-2">
           <label htmlFor="home-search" className="sr-only">Search recipes</label>
