@@ -81,10 +81,15 @@ export default function HomePage() {
         <SantaTestimonialVideo />
         <CountdownDailyVideo />
         <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown catch-up">
-          <Link href="/christmas-countdown" className="group block rounded-2xl border border-ember/40 bg-ink/40 px-5 py-4 hover:border-ember">
-            <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Catch up</p>
-            <p className="mt-1 font-display text-2xl italic text-cream group-hover:text-ember">Missed a day? Watch all the countdown videos →</p>
-            <p className="mt-1 text-sm text-parchment/80">Every day so far, newest first — tap to watch, full recipe under each one.</p>
+          <Link href="/christmas-countdown" className="group block overflow-hidden rounded-2xl border border-red-400/60 bg-gradient-to-r from-red-900 via-red-700 to-red-900 px-5 pb-4 pt-3 shadow-[0_0_30px_rgba(239,68,68,0.35)] hover:border-red-300">
+            <div aria-hidden className="flex justify-between">
+              {["#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80"].map((c, i) => (
+                <span key={i} className="h-2.5 w-2.5 animate-pulse rounded-full" style={{ backgroundColor: c, boxShadow: `0 0 8px 2px ${c}cc`, animationDelay: `${(i % 4) * 0.25}s` }} />
+              ))}
+            </div>
+            <p className="mt-3 text-xs uppercase tracking-[0.22em] text-red-200">Christmas Countdown — Catch up</p>
+            <p className="mt-1 font-display text-2xl italic text-white group-hover:text-yellow-200">Missed a day? Watch all the countdown videos →</p>
+            <p className="mt-1 text-sm text-red-100/90">Every day so far, newest first — tap to watch, full recipe under each one.</p>
           </Link>
         </section>
       <section className="relative mx-auto max-w-6xl px-4 pt-6">
