@@ -20856,5 +20856,103 @@
     "summary": "Seedless raspberry jam, brown sugar, minced chipotle in adobo, cider vinegar, and a pinch of salt simmered into a thick, glossy ham glaze. Sweet raspberry first, chipotle heat on the finish.",
     "title": "Ember Raspberry Chipotle Ham Glaze",
     "wood": "Pantry"
+  },
+  {
+    "difficulty": "easy",
+    "finish": "Soft, chewy, coconut-coated cookies with golden edges and a cherry on top.",
+    "hours": {
+      "max": 2,
+      "min": 1
+    },
+    "image": "/images/ember-ambrosia-macaroon-cookies.jpg",
+    "ingredients": [
+      {
+        "group": "Cookie Dough",
+        "items": [
+          "5 1/2 Tbsp unsalted butter, at room temperature",
+          "4 oz cream cheese, at room temperature",
+          "3/4 cup sugar",
+          "1 large egg yolk",
+          "1/2 tsp lemon zest",
+          "2 tsp lemon juice",
+          "1 1/4 cups all-purpose flour",
+          "2 tsp baking powder",
+          "1/2 tsp salt",
+          "1 (8 oz) can crushed pineapple, drained and patted dry with paper towels",
+          "3 cups sweetened flaked coconut"
+        ]
+      },
+      {
+        "group": "Rolling and Topping",
+        "items": [
+          "2 cups sweetened flaked coconut",
+          "20 maraschino cherries, drained, patted dry, and halved"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "hint": "Butter, cream cheese, and sugar creamed; dough mixed and chilling.",
+        "id": "dough",
+        "label": "Dough chilling"
+      },
+      {
+        "hint": "Dough rolled into balls and coated in coconut.",
+        "id": "rolled",
+        "label": "Rolled in coconut"
+      },
+      {
+        "hint": "Baked 13-15 minutes, edges golden.",
+        "id": "baked",
+        "label": "Baked golden"
+      },
+      {
+        "hint": "Cherry halves pressed in; cooling on the rack.",
+        "id": "topped",
+        "label": "Cherries on, cooling"
+      }
+    ],
+    "pitTemp": "350\u00b0F",
+    "proTips": [
+      {
+        "text": "Drain the pineapple hard and pat it dry with paper towels, and dry the cherry halves too. Extra juice makes the dough too wet to hold a ball.",
+        "voice": "Sweet Shop note"
+      },
+      {
+        "text": "Press the cherries in while the cookies are still warm, and be gentle moving them \u2014 they loosen up if you rush them.",
+        "voice": "Sweet Shop note"
+      },
+      {
+        "text": "Don't skip the hour in the fridge. Chilling is what keeps the balls from spreading flat in the oven.",
+        "voice": "Sweet Shop note"
+      }
+    ],
+    "protein": "desserts",
+    "region": "southern",
+    "school": null,
+    "servings": "40 cookies",
+    "slug": "ember-ambrosia-macaroon-cookies",
+    "steps": [
+      {
+        "body": "In a stand mixer or large bowl, beat the butter, cream cheese, and sugar until light and fluffy, about 3 minutes. Add the egg yolk, lemon zest, and lemon juice and beat to incorporate.",
+        "title": "Cream the butter and cream cheese"
+      },
+      {
+        "body": "In a small bowl, whisk together the flour, baking powder, and salt. With the mixer on low, gradually add it to the butter mixture and beat for 1 minute. Stir in the drained pineapple and 3 cups of the coconut. Cover the bowl with plastic wrap and chill for 1 hour.",
+        "title": "Mix the dough and chill"
+      },
+      {
+        "body": "Heat the oven to 350\u00b0F and line 2 baking sheets with parchment. Scoop out the dough and shape into 1 to 1 1/4 inch balls. Put the remaining 2 cups of coconut in a shallow bowl and roll each ball in it. Place on the prepared baking sheets and bake in batches for 13-15 minutes, until the edges are golden brown.",
+        "title": "Roll and bake"
+      },
+      {
+        "body": "Take the cookies out of the oven and press a cherry half gently into the center of each warm cookie. Let them cool for 1 minute on the baking sheet, then move them to a wire rack to cool completely. Store in an airtight container for up to 3 days.",
+        "title": "Top with cherries and cool"
+      }
+    ],
+    "story": "Donya Mullins at A Southern Soul turned the ambrosia salad that's been on her Christmas table for years into a cookie \u2014 the pineapple, coconut, and cherry, baked soft and chewy with a cherry on top. Built from her published Ambrosia Macaroon Cookies recipe, with her amounts kept as-is.",
+    "summary": "The pineapple, coconut, and cherry of a classic Southern ambrosia salad, baked into a soft, chewy macaroon-style cookie with a cherry on top.",
+    "title": "Ember Ambrosia Macaroon Cookies",
+    "wood": "None \u2014 oven 350\u00b0F"
   }
 ]
