@@ -126,3 +126,56 @@ export function img(path: string) {
   if (path.startsWith("http")) return path;
   return path.startsWith("/") ? path : `/${path}`;
 }
+
+// Rank search results so an exact title match comes first: title starts
+// with the query, then title contains it, then everything else that
+// matched (summary, story, wood...), alphabetical inside each group.
+export function rankByTitleMatch(list: Recipe[], q: string) {
+  const query = q.trim().toLowerCase();
+  if (!query) return list.slice().sort((a, b) => a.title.localeCompare(b.title));
+  const score = (r: Recipe) => {
+    const t = (r.title ?? "").toLowerCase();
+    if (t === query) return 4;
+    if (t.startsWith(query)) return 3;
+    if (t.includes(query)) return 2;
+    return 1;
+  };
+  return list.slice().sort((a, b) => score(b) - score(a) || a.title.localeCompare(b.title));
+}
+
+// Next recipe in the book after this one (wraps back to the start).
+export function nextRecipe(recipe: Recipe) {
+  const i = recipes.findIndex((r) => r.slug === recipe.slug);
+  if (i < 0) return recipes[0];
+  return recipes[(i + 1) % recipes.length];
+}
+
+// Drinks file under protein "sides" — tell them apart from food sides by
+// the title, so a plate can offer one of each.
+const DRINK_WORDS = /\b(punch|tea|lemonade|toddy|cider|floats?|cocoa|hot chocolate|eggnog|cooler|mojito|sangria|spritzer|milkshake|coffee|latte|mocha)\b/i;
+export function isDrink(r: Recipe) {
+  return DRINK_WORDS.test(r.title ?? "");
+}
+
+// A plate for this recipe: one side, one drink, one dessert. The picks are
+// picked from the recipe's own slug, so the same recipe always suggests the
+// same plate — and never the recipe itself.
+function hashPick(list: Recipe[], salt: string, excludeSlug: string) {
+  const pool = list.filter((r) => r.slug !== excludeSlug);
+  if (pool.length === 0) return null;
+  let h = 0;
+  const s = `${salt}:${excludeSlug}`;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return pool[h % pool.length];
+}
+
+export function serveWith(recipe: Recipe) {
+  const allSides = sides();
+  const drinkPool = allSides.filter(isDrink);
+  const sidePool = allSides.filter((r) => !isDrink(r));
+  return {
+    side: hashPick(sidePool, "side", recipe.slug),
+    drink: hashPick(drinkPool, "drink", recipe.slug),
+    dessert: hashPick(desserts(), "dessert", recipe.slug),
+  };
+}

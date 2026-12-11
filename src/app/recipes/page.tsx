@@ -2,9 +2,10 @@
 import { useEffect, useMemo, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Image from "next/image";
+import Link from "next/link";
 import BackButton from "@/components/BackButton";
 import RecipeCard from "@/components/RecipeCard";
-import { filterRecipes, proteins, regionCopy } from "@/lib/data";
+import { filterRecipes, proteins, rankByTitleMatch, regionCopy } from "@/lib/data";
 import { useLiveCatalog } from "@/components/LiveCatalog";
 import DeerForecast from "@/components/DeerForecast";
 import FishingForecast from "@/components/FishingForecast";
@@ -15,6 +16,11 @@ function RecipesInner() {
   const [region, setRegion] = useState(params.get("region") || "all");
   const [q, setQ] = useState(params.get("q") || "");
   const [time, setTime] = useState("all");
+  const [showFilters, setShowFilters] = useState(() => {
+    const p = params.get("protein");
+    const r = params.get("region");
+    return (p !== null && p !== "all") || (r !== null && r !== "all");
+  });
   useEffect(() => {
     if (params.get("protein") === "desserts") {
       router.push("/desserts");
@@ -65,10 +71,21 @@ function RecipesInner() {
     replaceFilters(protein, nextRegion);
   }
   const { recipes: liveRecipes } = useLiveCatalog();
+  const totalRecipes = liveRecipes.length;
+  const dessertCount = liveRecipes.filter((r) => r.protein === "desserts").length;
+  const cookCount = totalRecipes - dessertCount;
+  const filtersActive = protein !== "all" || region !== "all" || time !== "all" || q.trim() !== "";
+  const activeFilters = [
+    protein !== "all" ? (protein === "game" ? "Wild Game" : protein) : null,
+    region !== "all" ? regionCopy[region]?.label ?? region : null,
+    time !== "all" ? (time === "2h" ? "2 hours" : time === "afternoon" ? "Afternoon" : "All day") : null,
+  ].filter((x): x is string => x !== null);
   const list = useMemo(() => {
     let rows = filterRecipes({ protein, q, time: time === "all" ? undefined : time, includeDesserts: q.trim() && region === "all" ? true : protein === "all" ? false : protein === "desserts" }, liveRecipes);
     if (region !== "all") rows = rows.filter((r) => r.region === region);
-    rows.sort((a, b) => a.title.localeCompare(b.title));
+    // Rank exact title matches first, so "brisket" finds Central Texas
+    // Brisket before recipes that only mention brisket in passing.
+    rows = rankByTitleMatch(rows, q);
     return rows;
   }, [protein, q, time, region, liveRecipes]);
   return (
@@ -137,22 +154,45 @@ function RecipesInner() {
       )}
       {protein === "game" && <DeerForecast />}
       {protein === "venison" && <DeerForecast />}
-      <div className="mt-8 flex flex-wrap gap-2">{proteins.map((p) => (
-        <button key={p} onClick={() => selectProtein(p)} className={`h-11 rounded-full px-3 text-sm capitalize ${protein === p ? "bg-ember text-cream" : "bg-ash text-parchment"}`}>{p === "all" ? "All" : p === "game" ? "Wild Game" : p}</button>
-      ))}<button onClick={() => router.push("/breads")} className="h-11 rounded-full px-3 text-sm capitalize bg-ash text-parchment">Breads &amp; Biscuits</button></div>
-      <div className="mt-4 flex flex-wrap gap-2">
-        <button onClick={() => selectRegion("all")} className={`h-11 rounded-full px-3 text-xs ${region === "all" ? "bg-cream text-ink" : "text-subtle"}`}>Any region</button>
-        {Object.entries(regionCopy).map(([id, meta]) => (
-          <button key={id} onClick={() => selectRegion(id)} className={`h-11 rounded-full px-3 text-xs ${region === id ? "bg-cream text-ink" : "text-subtle"}`}>{meta.label}</button>
-        ))}
+      <div className="mt-8">
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search the book…" aria-label="Search recipes" className="h-12 w-full rounded-full border border-white/10 bg-bark px-5 text-base outline-none focus:border-ember" />
       </div>
-      <div className="mt-4 flex flex-wrap items-center gap-3">
-        {["all", "2h", "afternoon", "all-day"].map((t) => (
-          <button key={t} onClick={() => setTime(t)} className={`h-11 rounded-full px-3 text-xs ${time === t ? "bg-cream text-ink" : "text-subtle"}`}>{t === "all" ? "Any time" : t === "2h" ? "2 hours" : t === "afternoon" ? "Afternoon" : "All day"}</button>
-        ))}
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search the book…" className="h-11 min-w-[12rem] flex-1 rounded-full border border-white/10 bg-bark px-4 text-sm outline-none focus:border-ember" />
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        <button type="button" onClick={() => setShowFilters((s) => !s)} aria-expanded={showFilters} className="inline-flex h-11 items-center rounded-full border border-white/15 px-4 text-sm text-parchment hover:text-cream">
+          Filters {activeFilters.length > 0 ? `(${activeFilters.length})` : ""} {showFilters ? "▲" : "▼"}
+        </button>
+        {!showFilters && activeFilters.length > 0 && (
+          <span className="text-sm text-subtle">Showing: {activeFilters.join(" · ")}</span>
+        )}
+        {activeFilters.length > 0 && (
+          <button type="button" onClick={() => { selectProtein("all"); selectRegion("all"); setTime("all"); }} className="inline-flex h-11 items-center rounded-full px-3 text-sm text-ember hover:text-ember-hot">Clear filters</button>
+        )}
       </div>
-      <p className="mt-6 text-sm text-subtle">{list.length} cooks</p>
+      {showFilters && (
+        <>
+          <div className="mt-4 flex flex-wrap gap-2">{proteins.map((p) => (
+            <button key={p} onClick={() => selectProtein(p)} className={`h-11 rounded-full px-3 text-sm capitalize ${protein === p ? "bg-ember text-cream" : "bg-ash text-parchment"}`}>{p === "all" ? "All" : p === "game" ? "Wild Game" : p}</button>
+          ))}<button onClick={() => router.push("/breads")} className="h-11 rounded-full px-3 text-sm capitalize bg-ash text-parchment">Breads &amp; Biscuits</button></div>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <button onClick={() => selectRegion("all")} className={`h-11 rounded-full px-3 text-xs ${region === "all" ? "bg-cream text-ink" : "text-subtle"}`}>Any region</button>
+            {Object.entries(regionCopy).map(([id, meta]) => (
+              <button key={id} onClick={() => selectRegion(id)} className={`h-11 rounded-full px-3 text-xs ${region === id ? "bg-cream text-ink" : "text-subtle"}`}>{meta.label}</button>
+            ))}
+          </div>
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            {["all", "2h", "afternoon", "all-day"].map((t) => (
+              <button key={t} onClick={() => setTime(t)} className={`h-11 rounded-full px-3 text-xs ${time === t ? "bg-cream text-ink" : "text-subtle"}`}>{t === "all" ? "Any time" : t === "2h" ? "2 hours" : t === "afternoon" ? "Afternoon" : "All day"}</button>
+            ))}
+          </div>
+        </>
+      )}
+      <p className="mt-6 text-sm text-subtle">
+        {filtersActive ? (
+          <>{list.length} {q.trim() ? "recipes" : "cooks"}</>
+        ) : (
+          <>{cookCount} cooks here, plus {dessertCount} sweets on the <Link href="/desserts" className="font-semibold text-ember hover:text-ember-hot">Desserts</Link> page — {totalRecipes} recipes in all</>
+        )}
+      </p>
       <div className="mt-6 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{list.map((r) => <RecipeCard key={r.slug} recipe={r} />)}</div>
       <div className="mt-10">
         <BackButton fallback="/" />

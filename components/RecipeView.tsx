@@ -10,7 +10,7 @@ import PrintButton from "@/components/PrintButton";
 import WakeLockButton from "@/components/WakeLockButton";
 import GroceryButton from "@/components/GroceryButton";
 import RecipeCard from "@/components/RecipeCard";
-import { difficultyLabel, formatHours, img, regionLabel, related } from "@/lib/data";
+import { difficultyLabel, formatHours, img, nextRecipe, regionLabel, related, serveWith } from "@/lib/data";
 import { useLiveCatalog } from "@/components/LiveCatalog";
 import type { Recipe } from "@/lib/types";
 
@@ -55,6 +55,15 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
   const r = bySlug.get(recipe.slug) ?? recipe;
   const more = related(r).map((item) => bySlug.get(item.slug) ?? item);
   const dessert = r.protein === "desserts";
+  // Keep them cooking: the next recipe in the book, and a plate to serve
+  // with this one (one side, one drink, one dessert).
+  const next = nextRecipe(r);
+  const nextLive = bySlug.get(next.slug) ?? next;
+  const nextHref = nextLive.protein === "desserts" ? `/desserts/${nextLive.slug}` : `/recipes/${nextLive.slug}`;
+  const plate = serveWith(r);
+  const plateItems = [plate.side, plate.drink, plate.dessert]
+    .filter((item): item is Recipe => item !== null)
+    .map((item) => bySlug.get(item.slug) ?? item);
 
   return (
     <main>
@@ -185,6 +194,33 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
           </div>
         </section>
       )}
+      <section className="mx-auto max-w-6xl px-4 pb-16 print:hidden">
+        <h2 className="font-display text-3xl italic glow-ember">Keep cooking</h2>
+        <div className="mt-6">
+          <Link href={nextHref} className="group flex items-center justify-between gap-4 overflow-hidden rounded-2xl border border-ember/30 bg-bark p-5 hover:border-ember/60">
+            <span>
+              <span className="text-[11px] uppercase tracking-[0.18em] text-ember">Next recipe</span>
+              <span className="mt-1 block font-display text-2xl italic text-cream group-hover:text-ember-hot">{nextLive.title}</span>
+            </span>
+            <span aria-hidden className="text-2xl text-ember">→</span>
+          </Link>
+        </div>
+        {plateItems.length > 0 && (
+          <>
+            <h3 className="mt-10 text-xs uppercase tracking-[0.18em] text-ember">Serve it with…</h3>
+            <div className="mt-4 grid gap-0 md:grid-cols-3">
+              {plateItems.map((m) => (
+                <RecipeCard key={m.slug} recipe={m} />
+              ))}
+            </div>
+          </>
+        )}
+        <p className="mt-8 text-sm">
+          <Link href={dessert ? "/desserts" : "/recipes"} className="font-semibold text-ember hover:text-ember-hot">
+            Browse all {dessert ? "desserts" : "recipes"} →
+          </Link>
+        </p>
+      </section>
       <div className="mx-auto max-w-6xl px-4 pb-16 print:hidden">
         <BackButton fallback={dessert ? "/desserts" : "/recipes"} />
       </div>

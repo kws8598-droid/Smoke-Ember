@@ -27,13 +27,22 @@ const CHRISTMAS_PICKS = [
   { title: "Old Fashioned Christmas", artist: "Jimmy Martin", id: "8EMgqtkRgJk" },
 ];
 
+const DISMISSED_KEY = "smoke-ember:player-hidden";
+
 // A single persistent player that lives in the site layout, so it keeps
 // playing while you click between pages (the layout does not remount on
 // in-app navigation). The picks panel is collapsed with height 0, never
 // unmounted, so hiding it does not stop playback. A full page refresh
 // still restarts playback.
+//
+// The bar is dismissible: the ✕ hides it (and stops anything playing) and
+// a small "♪ Music" pill brings it back. It also sits above the mobile
+// bottom nav instead of covering it, and the page gets exactly enough
+// bottom padding for the bar's real height, so it never covers headings,
+// buttons, or recipe steps.
 export default function PlayerBar() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const barRef = useRef<HTMLDivElement | null>(null);
   const [radioPlaying, setRadioPlaying] = useState(false);
   const [picksOpen, setPicksOpen] = useState(false);
   const [currentPick, setCurrentPick] = useState(BLUEGRASS_PICKS[0]);
@@ -42,6 +51,11 @@ export default function PlayerBar() {
   const [currentStream, setCurrentStream] = useState(CHRISTMAS_STREAM);
   // Bump to force the YouTube player to remount (reload paused) when stopping.
   const [playerKey, setPlayerKey] = useState(0);
+  // Visitor hid the player with the ✕ — remembered across visits.
+  const [dismissed, setDismissed] = useState(false);
+  // Height of the mobile bottom nav (0 on desktop, where it is hidden).
+  // The player sits above it instead of covering it.
+  const [navHeight, setNavHeight] = useState(0);
   // The bluegrass Christmas track is the active player while it was
   // started with autoplay, even when the picks panel is closed (the panel
   // never unmounts, so the music keeps playing). Tapping its button again
@@ -51,14 +65,81 @@ export default function PlayerBar() {
     // Christmas Classics is a November/December feature: it arrives with
     // the Christmas music on November 1. Checked on the visitor's own clock.
     setShowChristmas(new Date() >= new Date(2026, 10, 1));
+    try {
+      if (window.localStorage.getItem(DISMISSED_KEY) === "1") setDismissed(true);
+    } catch {
+      // Storage unavailable — the player just stays visible.
+    }
+    const measureNav = () => {
+      const nav = document.querySelector('nav[aria-label="Main navigation"]') as HTMLElement | null;
+      setNavHeight(nav ? nav.offsetHeight : 0);
+    };
+    measureNav();
+    window.addEventListener("resize", measureNav);
     const playRadio = () => {
       audioRef.current?.play().catch(() => {});
     };
     window.addEventListener("smoke-ember:play-radio", playRadio);
     return () => {
+      window.removeEventListener("resize", measureNav);
       window.removeEventListener("smoke-ember:play-radio", playRadio);
     };
   }, []);
+
+  // Keep the page's bottom padding exactly the height of the fixed chrome
+  // (player bar + mobile bottom nav), so the player never covers content.
+  // When hidden, fall back to the layout's own padding.
+  useEffect(() => {
+    const applyPadding = () => {
+      if (dismissed) {
+        document.body.style.paddingBottom = "";
+        return;
+      }
+      const h = barRef.current ? barRef.current.offsetHeight : 0;
+      document.body.style.paddingBottom = `${h + navHeight}px`;
+    };
+    const clearForPrint = () => {
+      document.body.style.paddingBottom = "";
+    };
+    applyPadding();
+    window.addEventListener("resize", applyPadding);
+    window.addEventListener("beforeprint", clearForPrint);
+    window.addEventListener("afterprint", applyPadding);
+    return () => {
+      document.body.style.paddingBottom = "";
+      window.removeEventListener("resize", applyPadding);
+      window.removeEventListener("beforeprint", clearForPrint);
+      window.removeEventListener("afterprint", applyPadding);
+    };
+  }, [picksOpen, dismissed, navHeight]);
+
+  // Stop everything that is playing: pause the radio stream and reload
+  // the YouTube player paused, so nothing keeps playing in the background.
+  const stopPlayback = () => {
+    audioRef.current?.pause();
+    setPicksAutoplay(false);
+    setPicksOpen(false);
+    setPlayerKey((k) => k + 1);
+  };
+
+  const hidePlayer = () => {
+    stopPlayback();
+    try {
+      window.localStorage.setItem(DISMISSED_KEY, "1");
+    } catch {
+      // Storage unavailable — the player just hides for this visit.
+    }
+    setDismissed(true);
+  };
+
+  const showPlayer = () => {
+    try {
+      window.localStorage.removeItem(DISMISSED_KEY);
+    } catch {
+      // Storage unavailable — the player just shows for this visit.
+    }
+    setDismissed(false);
+  };
 
   // One audio element: tapping the station plays it, tapping it again pauses.
   const playStream = (url: string) => {
@@ -74,21 +155,35 @@ export default function PlayerBar() {
     a.play().catch(() => {});
   };
 
+  if (dismissed) {
+    return (
+      <button
+        type="button"
+        onClick={showPlayer}
+        aria-label="Show music player"
+        style={{ bottom: navHeight + 12 }}
+        className="fixed right-3 z-50 inline-flex items-center rounded-full border border-white/15 bg-ink/95 px-3 py-2 text-xs text-parchment backdrop-blur-md print:hidden"
+      >
+        ♪ Music
+      </button>
+    );
+  }
+
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 print:hidden">
+    <div ref={barRef} style={{ bottom: navHeight }} className="fixed inset-x-0 z-50 print:hidden">
       <div className={`mx-auto max-w-6xl px-4 ${picksOpen ? "" : "h-0 overflow-hidden"}`}>
-        <div className="rounded-t-2xl border border-white/10 border-b-0 bg-bark">
+        <div className="max-h-[62vh] overflow-y-auto rounded-t-2xl border border-white/10 border-b-0 bg-bark">
           <iframe
             key={playerKey}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen
             frameBorder="0"
-            height="315"
+            height="220"
             src={`https://www.youtube.com/embed/${currentPick.id}${picksAutoplay ? "?autoplay=1" : ""}`}
             className="w-full bg-bark"
             title={`${currentPick.title} — ${currentPick.artist}`}
           />
-          <div className="flex flex-wrap gap-2 px-3 pb-3">
+          <div className="flex max-h-44 flex-wrap gap-2 overflow-y-auto px-3 pb-3">
             {BLUEGRASS_PICKS.map((pick) => (
               <button
                 key={pick.id}
@@ -132,53 +227,62 @@ export default function PlayerBar() {
         </div>
       </div>
       <div className="border-t border-white/10 bg-ink/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-4 py-3">
-          {showChristmas && (
-            <button
-              type="button"
-              onClick={() => playStream(CHRISTMAS_STREAM)}
-              aria-label="Play or pause Christmas Classics"
-              className="inline-flex items-center rounded-full bg-ember px-4 py-2 text-sm font-semibold text-cream hover:bg-ember-hot"
-            >
-              {radioPlaying && currentStream === CHRISTMAS_STREAM ? "❚❚ Christmas Classics" : "▶ Christmas Classics"}
-            </button>
-          )}
-          <button
-            type="button"
-            onClick={() => {
-              if (!picksOpen) track("open_bluegrass_picks", {});
-              setPicksOpen((o) => !o);
-            }}
-            aria-label="Show or hide the bluegrass picks playlist"
-            className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm text-parchment hover:text-cream"
-          >
-            Bluegrass Picks {picksOpen ? "▲" : "▼"}
-          </button>
-          {showChristmas && (
+        <div className="mx-auto flex max-w-6xl items-center gap-2 px-3 py-2">
+          <div className="flex min-w-0 flex-1 flex-nowrap items-center gap-2 overflow-x-auto">
+            {showChristmas && (
+              <button
+                type="button"
+                onClick={() => playStream(CHRISTMAS_STREAM)}
+                aria-label="Play or pause Christmas Classics"
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-ember px-3 py-1.5 text-sm font-semibold text-cream hover:bg-ember-hot"
+              >
+                {radioPlaying && currentStream === CHRISTMAS_STREAM ? "❚❚ Christmas Classics" : "▶ Christmas Classics"}
+              </button>
+            )}
             <button
               type="button"
               onClick={() => {
-                if (isBanjoPlaying) {
-                  // Stop the bluegrass Christmas music: close the panel and
-                  // reload the player paused, so nothing keeps playing in the
-                  // background.
-                  setPicksAutoplay(false);
-                  setPicksOpen(false);
-                  setPlayerKey((k) => k + 1);
-                  return;
-                }
-                track("play_pick", { song: CHRISTMAS_PICKS[0].title, artist: CHRISTMAS_PICKS[0].artist });
-                setPicksAutoplay(true);
-                setCurrentPick(CHRISTMAS_PICKS[0]);
-                setPicksOpen(true);
+                if (!picksOpen) track("open_bluegrass_picks", {});
+                setPicksOpen((o) => !o);
               }}
-              aria-label={isBanjoPlaying ? "Stop bluegrass Christmas music" : `Play ${CHRISTMAS_PICKS[0].title} by ${CHRISTMAS_PICKS[0].artist}`}
-              className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-sm text-parchment hover:text-cream"
+              aria-label="Show or hide the bluegrass picks playlist"
+              className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-sm text-parchment hover:text-cream"
             >
-              {isBanjoPlaying ? "❚❚ Bluegrass Christmas" : "🎄 Bluegrass Christmas"}
+              Bluegrass Picks {picksOpen ? "▲" : "▼"}
             </button>
-          )}
-          <span className="text-xs text-subtle">Streams from the stations — costs the site nothing.</span>
+            {showChristmas && (
+              <button
+                type="button"
+                onClick={() => {
+                  if (isBanjoPlaying) {
+                    // Stop the bluegrass Christmas music: close the panel and
+                    // reload the player paused, so nothing keeps playing in the
+                    // background.
+                    stopPlayback();
+                    return;
+                  }
+                  track("play_pick", { song: CHRISTMAS_PICKS[0].title, artist: CHRISTMAS_PICKS[0].artist });
+                  setPicksAutoplay(true);
+                  setCurrentPick(CHRISTMAS_PICKS[0]);
+                  setPicksOpen(true);
+                }}
+                aria-label={isBanjoPlaying ? "Stop bluegrass Christmas music" : `Play ${CHRISTMAS_PICKS[0].title} by ${CHRISTMAS_PICKS[0].artist}`}
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-sm text-parchment hover:text-cream"
+              >
+                {isBanjoPlaying ? "❚❚ Bluegrass Christmas" : "🎄 Bluegrass Christmas"}
+              </button>
+            )}
+            <span className="hidden shrink-0 text-xs text-subtle md:inline">Streams from the stations — costs the site nothing.</span>
+          </div>
+          <button
+            type="button"
+            onClick={hidePlayer}
+            aria-label="Hide music player"
+            title="Hide music player"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-parchment hover:text-cream"
+          >
+            ✕
+          </button>
         </div>
       </div>
       <audio

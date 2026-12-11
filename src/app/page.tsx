@@ -47,7 +47,7 @@ export default function HomePage() {
           <div className="absolute inset-x-0 bottom-0 px-5 pb-5">
             <p className="text-[27px] font-extrabold leading-[1.1] text-cream">Pick how long you have.</p>
             <p className="mt-1 text-[16px] leading-6 text-parchment/90">Smoke and Ember hands you a cook that actually fits tonight.</p>
-            <p className="mt-2 text-lg font-semibold leading-6 text-parchment">{recipes.length} free barbecue recipes — pick one and cook it.</p>
+            <p className="mt-2"><span className="inline-block rounded-full bg-black/55 px-3 py-1 text-lg font-semibold leading-6 text-cream">{recipes.length} free barbecue recipes — pick one and cook it.</span></p>
           </div>
         </div>
         {/* Desktop: full-bleed Halloween hero for October */}
@@ -72,26 +72,6 @@ export default function HomePage() {
           <TonightPicker />
         </div>
       </section>
-      {/* Snowy Christmas backdrop: runs from the bottom of the hero through the Christmas section */}
-      <div className="relative overflow-hidden">
-        <Image src="/images/christmas-banner.jpg" alt="" fill sizes="100vw" className="object-cover object-top" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/35 to-ink/80" />
-        <ChristmasTree />
-        <CountdownIntroVideo />
-        <SantaTestimonialVideo />
-        <CountdownDailyVideo />
-        <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown catch-up">
-          <Link href="/christmas-countdown" className="group block overflow-hidden rounded-2xl border border-red-400/60 bg-gradient-to-r from-red-900 via-red-700 to-red-900 px-5 pb-4 pt-3 shadow-[0_0_30px_rgba(239,68,68,0.35)] hover:border-red-300">
-            <div aria-hidden className="flex justify-between">
-              {["#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80"].map((c, i) => (
-                <span key={i} className="h-2.5 w-2.5 animate-pulse rounded-full" style={{ backgroundColor: c, boxShadow: `0 0 8px 2px ${c}cc`, animationDelay: `${(i % 4) * 0.25}s` }} />
-              ))}
-            </div>
-            <p className="mt-3 text-xs uppercase tracking-[0.22em] text-red-200">Christmas Countdown — Catch up</p>
-            <p className="mt-1 font-display text-2xl italic text-white group-hover:text-yellow-200">Missed a day? Watch all the countdown videos →</p>
-            <p className="mt-1 text-sm text-red-100/90">Every day so far, newest first — tap to watch, full recipe under each one.</p>
-          </Link>
-        </section>
       <section className="relative mx-auto max-w-6xl px-4 pt-6">
         <form action="/recipes" method="get" role="search" className="flex gap-2">
           <label htmlFor="home-search" className="sr-only">Search recipes</label>
@@ -111,10 +91,20 @@ export default function HomePage() {
           <a href="#calculator" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Calculator</a>
         </nav>
       </section>
+      <section className="mx-auto max-w-6xl px-4 py-2">
+        <p className="text-xs uppercase tracking-[0.22em] text-subtle">The cook that sorts you out</p>
+        <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Featured pits</h2>
+        <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+      </section>
+      {/* Snowy Christmas backdrop: runs from the bottom of the hero through the Christmas section */}
+      <div className="relative overflow-hidden">
+        <Image src="/images/christmas-banner.jpg" alt="" fill sizes="100vw" className="object-cover object-top" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/35 to-ink/80" />
+        <ChristmasTree />
       <section className="relative mx-auto max-w-6xl px-4 pt-8">
         <p className="text-xs uppercase tracking-[0.22em] text-subtle">What this is</p>
         <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Pull up a chair.</h2>
-        <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">I&apos;ve been smoking meat for 20 years, and as I get older I can&apos;t remember things like I used to — times, and how to do certain things. Even I need a gentle reminder from time to time. That&apos;s what this app is for. It&apos;s my notes, written down so I don&apos;t have to hold it all in my head. 456 free barbecue recipes, a cook calculator, cooking tips, and a little bluegrass while you cook — all in one place, for anybody who needs a reminder like I do.</p>
+        <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">I&apos;ve been smoking meat for 20 years, and as I get older I can&apos;t remember things like I used to — times, and how to do certain things. Even I need a gentle reminder from time to time. That&apos;s what this app is for. It&apos;s my notes, written down so I don&apos;t have to hold it all in my head. {recipes.length} free barbecue recipes — {recipes.length - desserts().length} pit cooks and {desserts().length} sweets — a cook calculator, cooking tips, and a little bluegrass while you cook — all in one place, for anybody who needs a reminder like I do.</p>
         <blockquote className="mt-6 max-w-3xl border-l-4 border-ember pl-5">
           <p className="font-display text-2xl italic leading-snug text-cream">“Ask 100 people how to barbecue and you&apos;ll get 100 different answers. And you know what? They&apos;re all right.”</p>
           <p className="mt-3 text-lg leading-8 text-parchment">Every cook&apos;s got their own way, their own rub, their own wood, their own temp. That&apos;s what makes barbecue what it is. It ain&apos;t set in stone, it&apos;s a beginning. Take what works for you, leave what don&apos;t, and cook it your way. That&apos;s how it&apos;s supposed to be.</p>
@@ -154,6 +144,21 @@ export default function HomePage() {
           </div>
         </section>
       )}
+        <CountdownIntroVideo />
+        <SantaTestimonialVideo />
+        <CountdownDailyVideo />
+        <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown catch-up">
+          <Link href="/christmas-countdown" className="group block overflow-hidden rounded-2xl border border-red-400/60 bg-gradient-to-r from-red-900 via-red-700 to-red-900 px-5 pb-4 pt-3 shadow-[0_0_30px_rgba(239,68,68,0.35)] hover:border-red-300">
+            <div aria-hidden className="flex justify-between">
+              {["#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80"].map((c, i) => (
+                <span key={i} className="h-2.5 w-2.5 animate-pulse rounded-full" style={{ backgroundColor: c, boxShadow: `0 0 8px 2px ${c}cc`, animationDelay: `${(i % 4) * 0.25}s` }} />
+              ))}
+            </div>
+            <p className="mt-3 text-xs uppercase tracking-[0.22em] text-red-200">Christmas Countdown — Catch up</p>
+            <p className="mt-1 font-display text-2xl italic text-white group-hover:text-yellow-200">Missed a day? Watch all the countdown videos →</p>
+            <p className="mt-1 text-sm text-red-100/90">Every day so far, newest first — tap to watch, full recipe one tap away.</p>
+          </Link>
+        </section>
       </div>
       
       <section className="relative bg-bark/85 py-4">
@@ -176,11 +181,6 @@ export default function HomePage() {
             </Link>
           ))}
         </div>
-      </section>
-      <section className="mx-auto max-w-6xl px-4 py-2">
-        <p className="text-xs uppercase tracking-[0.22em] text-subtle">The cook that sorts you out</p>
-        <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Featured pits</h2>
-        <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
       </section>
       <section id="wild-game" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
         <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Wild game</p><h2 className="mt-2 font-display text-4xl italic glow-ember">From the woods to the pit</h2></div><Link href="/wild-game" className="text-sm text-ember hover:text-ember-hot">All game</Link></div>
@@ -245,6 +245,17 @@ export default function HomePage() {
             <p className="mt-1 text-sm text-parchment/80">Track your cooks — running timer, timestamped notes, temps, wraps — and keep profiles of your cookers with their hot zones and quirks. Lives on your device.</p>
           </div>
         </Link>
+      </section>
+      <section className="mx-auto max-w-6xl px-4 pb-4 pt-2">
+        <div className="overflow-hidden rounded-2xl border border-ember/30 bg-bark p-6 text-center sm:p-8">
+          <p className="text-xs uppercase tracking-[0.22em] text-ember">Keep cooking</p>
+          <h2 className="mt-2 font-display text-3xl italic text-cream glow-ember">Hungry for the next one?</h2>
+          <p className="mx-auto mt-2 max-w-xl text-parchment/85">{recipes.length} free barbecue recipes in the book — pick another cook, or save one for later and come back to it.</p>
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+            <Link href="/recipes" className="inline-flex h-11 items-center rounded-full bg-ember px-5 text-sm font-semibold text-cream hover:bg-ember-hot">Browse all recipes →</Link>
+            <Link href="/saved" className="inline-flex h-11 items-center rounded-full border border-ember px-5 text-sm font-semibold text-cream hover:bg-ember/20">My saved recipes</Link>
+          </div>
+        </div>
       </section>
     </main>
   );

@@ -12,7 +12,7 @@ import BackButton from "@/components/BackButton";
 export const metadata = {
   title: "Christmas Countdown Videos",
   description:
-    "Every Smoke and Ember Christmas Countdown video so far, newest first — tap to watch, full recipe under each one.",
+    "Every Smoke and Ember Christmas Countdown video so far, newest first — tap to watch, with the full recipe one tap away.",
 };
 
 export default function ChristmasCountdownPage() {
@@ -26,7 +26,7 @@ export default function ChristmasCountdownPage() {
           <p className="mt-4 text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Catch up</p>
           <h1 className="mt-2 font-display text-5xl italic text-cream glow-ember">All the countdown videos.</h1>
           <p className="mt-3 max-w-xl text-lg leading-8 text-parchment">
-            Missed a day? Every Christmas Countdown video so far, newest first. Tap to watch, full recipe under each one.
+            Missed a day? Every Christmas Countdown video so far, newest first. Tap to watch, with the full recipe one tap away.
           </p>
         </div>
         <CountdownArchive />
