@@ -201,7 +201,7 @@ export default function PlayerBar() {
         onClick={showPlayer}
         aria-label="Show music player"
         style={{ bottom: navHeight + 12 }}
-        className="fixed right-3 z-50 inline-flex items-center rounded-full border border-white/15 bg-ink/95 px-3 py-2 text-xs text-parchment backdrop-blur-md print:hidden"
+        className="fixed right-3 z-50 inline-flex items-center rounded-full border border-ink/25 bg-cream/95 px-3 py-2 text-xs font-semibold text-ink shadow backdrop-blur-md print:hidden"
       >
         ♪ Music
       </button>
@@ -211,7 +211,7 @@ export default function PlayerBar() {
   return (
     <div ref={barRef} style={{ bottom: navHeight }} className="fixed inset-x-0 z-50 print:hidden">
       <div className={`mx-auto max-w-6xl px-4 ${picksOpen ? "" : "h-0 overflow-hidden"}`}>
-        <div className="max-h-[62vh] overflow-y-auto rounded-t-2xl border border-white/10 border-b-0 bg-bark">
+        <div className="max-h-[62vh] overflow-y-auto rounded-t-2xl border border-ink/15 border-b-0 bg-cream">
           <iframe
             key={playerKey}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -219,7 +219,7 @@ export default function PlayerBar() {
             frameBorder="0"
             height="220"
             src={`https://www.youtube.com/embed/${currentPick.id}${picksAutoplay ? `?autoplay=1${resumeStart > 5 ? `&start=${resumeStart}` : ""}` : ""}`}
-            className="w-full bg-bark"
+            className="w-full bg-cream"
             title={`${currentPick.title} — ${currentPick.artist}`}
           />
           <div className="flex max-h-44 flex-wrap gap-2 overflow-y-auto px-3 pb-3">
@@ -237,13 +237,13 @@ export default function PlayerBar() {
                 className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs ${
                   currentPick.id === pick.id
                     ? "border-ember bg-ember font-semibold text-cream"
-                    : "border-white/15 text-parchment hover:text-cream"
+                    : "border-ink/25 text-ink hover:bg-white/40"
                 }`}
               >
                 {pick.title} — {pick.artist}
               </button>
             ))}
-            <div className="w-full pt-2 text-xs font-semibold uppercase tracking-wide text-subtle">🎄 Bluegrass Christmas</div>
+            <div className="w-full pt-2 text-xs font-semibold uppercase tracking-wide text-ink/70">🎄 Bluegrass Christmas</div>
             {CHRISTMAS_PICKS.map((pick) => (
               <button
                 key={pick.id}
@@ -258,7 +258,7 @@ export default function PlayerBar() {
                 className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs ${
                   currentPick.id === pick.id
                     ? "border-ember bg-ember font-semibold text-cream"
-                    : "border-white/15 text-parchment hover:text-cream"
+                    : "border-ink/25 text-ink hover:bg-white/40"
                 }`}
               >
                 {pick.title} — {pick.artist}
@@ -267,7 +267,7 @@ export default function PlayerBar() {
           </div>
         </div>
       </div>
-      <div className="border-t border-white/10 bg-ink/95 backdrop-blur-md">
+      <div className="border-t border-ink/15 bg-cream/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center gap-2 px-3 py-2">
           <div className="flex min-w-0 flex-1 flex-nowrap items-center gap-2 overflow-x-auto">
             {showChristmas && (
@@ -287,7 +287,7 @@ export default function PlayerBar() {
                 setPicksOpen((o) => !o);
               }}
               aria-label="Show or hide the bluegrass picks playlist"
-              className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-sm text-parchment hover:text-cream"
+              className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-ink/25 px-3 py-1.5 text-sm font-medium text-ink hover:bg-white/40"
             >
               Bluegrass Picks {picksOpen ? "▲" : "▼"}
             </button>
@@ -309,19 +309,19 @@ export default function PlayerBar() {
                   setPicksOpen(true);
                 }}
                 aria-label={isBanjoPlaying ? "Stop bluegrass Christmas music" : `Play ${CHRISTMAS_PICKS[0].title} by ${CHRISTMAS_PICKS[0].artist}`}
-                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-white/15 px-3 py-1.5 text-sm text-parchment hover:text-cream"
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-ink/25 px-3 py-1.5 text-sm font-medium text-ink hover:bg-white/40"
               >
                 {isBanjoPlaying ? "❚❚ Bluegrass Christmas" : "🎄 Bluegrass Christmas"}
               </button>
             )}
-            <span className="hidden shrink-0 text-xs text-subtle md:inline">Streams from the stations — costs the site nothing.</span>
+            <span className="hidden shrink-0 text-xs text-ink/70 md:inline">Streams from the stations — costs the site nothing.</span>
           </div>
           <button
             type="button"
             onClick={hidePlayer}
             aria-label="Hide music player"
             title="Hide music player"
-            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-parchment hover:text-cream"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-ink/25 text-sm text-ink hover:bg-white/40"
           >
             ✕
           </button>
