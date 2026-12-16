@@ -196,7 +196,7 @@ export default function HomePage() {
           {quotes.map((q) => (
             <Link key={q.slug} href={`/wisdom/${q.slug}`} className="group">
               <blockquote className="font-display text-2xl italic text-cream group-hover:text-ember">“{q.text}”</blockquote>
-              <p className="mt-2 text-xs uppercase tracking-[0.16em] text-subtle">Fire school</p>
+              <p className="mt-2 text-xs uppercase tracking-[0.16em] text-white">Fire school</p>
             </Link>
           ))}
         </div>
