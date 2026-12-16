@@ -21,8 +21,8 @@ const trophyBucks: TrophyBuck[] = [];
 export default function TrophyBucks() {
   return (
     <section className="mt-12">
-      <h2 className="font-display text-3xl italic">Trophy Bucks</h2>
-      <p className="mt-2 max-w-xl text-parchment/80">
+      <h2 className="font-display text-3xl italic text-ink">Trophy Bucks</h2>
+      <p className="mt-2 max-w-xl font-medium text-ink/80">
         The bucks our hunters are proud of — every one of them picked by Kelly.
         Legal harvests only, in season and tagged.
       </p>
