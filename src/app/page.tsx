@@ -68,7 +68,7 @@ export default function HomePage() {
         <form action="/recipes" method="get" role="search" className="flex gap-2">
           <label htmlFor="home-search" className="sr-only">Search recipes</label>
           <input id="home-search" name="q" type="search" placeholder="Search recipes — try brisket, turkey, or cobbler" className="h-14 min-w-0 flex-1 rounded-full border-2 border-ember/50 bg-bark px-5 text-base text-cream outline-none placeholder:text-subtle focus:border-ember" />
-          <button type="submit" className="inline-flex h-14 shrink-0 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-6 text-base">Search</button>
+          <button type="submit" className="inline-flex h-14 shrink-0 items-center rounded-full border border-[#44543a] bg-[#5f6f50] font-semibold text-[#f3ead8] shadow-sm hover:bg-[#44543a] px-6 text-base">Search</button>
         </form>
         <nav aria-label="Jump to a section" className="mt-3 flex flex-wrap items-center gap-2">
           <span className="py-2 text-base font-semibold text-ink">Jump to:</span>
