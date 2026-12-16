@@ -32,7 +32,7 @@ export default function Header() {
             <Link
               key={l.href}
               href={l.href}
-              className={`whitespace-nowrap rounded-full border px-4 py-2 text-base font-semibold ${path === l.href || path.startsWith(`${l.href}/`) ? "border-[#d9c29a] bg-[#d9c29a] text-ink" : "border-ink/25 bg-cream text-ink hover:bg-cream"}`}
+              className={`whitespace-nowrap rounded-full border px-4 py-2 text-base font-semibold ${path === l.href || path.startsWith(`${l.href}/`) ? "border-ink bg-cream text-ink shadow-sm underline decoration-[#5f6f50] decoration-2 underline-offset-4" : "border-cream/70 bg-cream text-ink hover:bg-[#e9d8b4]"}`}
             >
               {l.label}
             </Link>

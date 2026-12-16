@@ -72,16 +72,16 @@ export default function HomePage() {
         </form>
         <nav aria-label="Jump to a section" className="mt-3 flex flex-wrap items-center gap-2">
           <span className="py-2 text-base font-semibold text-ink">Jump to:</span>
-          <Link href="/christmas" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Christmas</Link>
-          <Link href="/friends-and-family" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Friends &amp; Family</Link>
-          <Link href="/wild-game" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Wild Game</Link>
-          <Link href="/recipes?protein=sides" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Sides</Link>
-          <Link href="/breads" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Breads</Link>
-          <Link href="/desserts" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Desserts</Link>
-          <Link href="/drinks" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Drinks</Link>
-          <Link href="/recipes?protein=rubs" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Rubs</Link>
-          <Link href="/recipes?protein=sauces" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Sauces</Link>
-          <a href="#calculator" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-[#f3ead8] hover:bg-[#5f6f50]">Calculator</a>
+          <Link href="/christmas" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Christmas</Link>
+          <Link href="/friends-and-family" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Friends &amp; Family</Link>
+          <Link href="/wild-game" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Wild Game</Link>
+          <Link href="/recipes?protein=sides" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Sides</Link>
+          <Link href="/breads" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Breads</Link>
+          <Link href="/desserts" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Desserts</Link>
+          <Link href="/drinks" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Drinks</Link>
+          <Link href="/recipes?protein=rubs" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Rubs</Link>
+          <Link href="/recipes?protein=sauces" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Sauces</Link>
+          <a href="#calculator" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Calculator</a>
         </nav>
       </section>
       <section className="relative overflow-hidden py-4">
@@ -117,22 +117,22 @@ export default function HomePage() {
       <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="What&apos;s in here">
         <p className="text-xs uppercase tracking-[0.22em] text-subtle">What&apos;s in here</p>
         <nav aria-label="Table of contents" className="mt-3 flex flex-wrap gap-2">
-          <Link href="/recipes" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">All recipes</Link>
-          <Link href="/friends-and-family" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Friends &amp; Family</Link>
-          <Link href="/christmas" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Christmas</Link>
-          <Link href="/wild-game" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Wild Game</Link>
-          <Link href="/recipes?protein=sides" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Sides</Link>
-          <Link href="/breads" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Breads</Link>
-          <Link href="/desserts" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Desserts</Link>
-          <Link href="/drinks" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Drinks</Link>
-          <Link href="/recipes?protein=rubs" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Rubs</Link>
-          <Link href="/recipes?protein=sauces" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Sauces</Link>
-          <a href="#calculator" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Cook calculator</a>
-          <a href="#top" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Tonight picker</a>
-          <Link href="/wisdom" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Cooking tips</Link>
-          <Link href="/cooks" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">My Cooks</Link>
-          <Link href="/competitions" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Competitions</Link>
-          <Link href="/temp-chart" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Temperature chart</Link>
+          <Link href="/recipes" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">All recipes</Link>
+          <Link href="/friends-and-family" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Friends &amp; Family</Link>
+          <Link href="/christmas" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Christmas</Link>
+          <Link href="/wild-game" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Wild Game</Link>
+          <Link href="/recipes?protein=sides" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Sides</Link>
+          <Link href="/breads" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Breads</Link>
+          <Link href="/desserts" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Desserts</Link>
+          <Link href="/drinks" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Drinks</Link>
+          <Link href="/recipes?protein=rubs" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Rubs</Link>
+          <Link href="/recipes?protein=sauces" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Sauces</Link>
+          <a href="#calculator" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Cook calculator</a>
+          <a href="#top" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Tonight picker</a>
+          <Link href="/wisdom" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Cooking tips</Link>
+          <Link href="/cooks" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">My Cooks</Link>
+          <Link href="/competitions" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Competitions</Link>
+          <Link href="/temp-chart" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Temperature chart</Link>
         </nav>
       </section>
       <CookCalculator />

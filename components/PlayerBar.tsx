@@ -201,7 +201,7 @@ export default function PlayerBar() {
         onClick={showPlayer}
         aria-label="Show music player"
         style={{ bottom: navHeight + 12 }}
-        className="fixed right-3 z-50 inline-flex items-center rounded-full border border-cream/40 bg-[#5f6f50]/95 px-3 py-2 text-xs font-semibold text-cream shadow backdrop-blur-md print:hidden"
+        className="fixed right-3 z-50 inline-flex items-center rounded-full border border-[#5f6f50] bg-cream px-3 py-2 text-xs font-semibold text-ink shadow backdrop-blur-md print:hidden"
       >
         ♪ Music
       </button>
@@ -236,8 +236,8 @@ export default function PlayerBar() {
                 aria-label={`Play ${pick.title} by ${pick.artist}`}
                 className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs ${
                   currentPick.id === pick.id
-                    ? "border-[#d9c29a] bg-[#d9c29a] font-semibold text-ink"
-                    : "border-cream bg-cream text-ink hover:bg-[#d9c29a]"
+                    ? "border-ink bg-cream font-semibold text-ink shadow-sm underline decoration-[#5f6f50] decoration-2 underline-offset-4"
+                    : "border-cream bg-cream text-ink hover:bg-[#e9d8b4]"
                 }`}
               >
                 {pick.title} — {pick.artist}
@@ -257,8 +257,8 @@ export default function PlayerBar() {
                 aria-label={`Play ${pick.title} by ${pick.artist}`}
                 className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs ${
                   currentPick.id === pick.id
-                    ? "border-[#d9c29a] bg-[#d9c29a] font-semibold text-ink"
-                    : "border-cream bg-cream text-ink hover:bg-[#d9c29a]"
+                    ? "border-ink bg-cream font-semibold text-ink shadow-sm underline decoration-[#5f6f50] decoration-2 underline-offset-4"
+                    : "border-cream bg-cream text-ink hover:bg-[#e9d8b4]"
                 }`}
               >
                 {pick.title} — {pick.artist}
@@ -275,7 +275,7 @@ export default function PlayerBar() {
                 type="button"
                 onClick={() => playStream(CHRISTMAS_STREAM)}
                 aria-label="Play or pause Christmas Classics"
-                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-[#d9c29a] px-3 py-1.5 text-sm font-semibold text-ink hover:bg-cream"
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-ink bg-cream px-3 py-1.5 text-sm font-semibold text-ink shadow-sm hover:bg-[#e9d8b4]"
               >
                 {radioPlaying && currentStream === CHRISTMAS_STREAM ? "❚❚ Christmas Classics" : "▶ Christmas Classics"}
               </button>
@@ -287,7 +287,7 @@ export default function PlayerBar() {
                 setPicksOpen((o) => !o);
               }}
               aria-label="Show or hide the bluegrass picks playlist"
-              className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-cream bg-cream px-3 py-1.5 text-sm font-medium text-ink hover:bg-[#d9c29a]"
+              className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-cream bg-cream px-3 py-1.5 text-sm font-medium text-ink hover:bg-[#e9d8b4]"
             >
               Bluegrass Picks {picksOpen ? "▲" : "▼"}
             </button>
@@ -309,7 +309,7 @@ export default function PlayerBar() {
                   setPicksOpen(true);
                 }}
                 aria-label={isBanjoPlaying ? "Show or hide the bluegrass Christmas playlist, music keeps playing" : `Play ${CHRISTMAS_PICKS[0].title} by ${CHRISTMAS_PICKS[0].artist}`}
-                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-cream bg-cream px-3 py-1.5 text-sm font-medium text-ink hover:bg-[#d9c29a]"
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-cream bg-cream px-3 py-1.5 text-sm font-medium text-ink hover:bg-[#e9d8b4]"
               >
                 {isBanjoPlaying ? `🎄 Bluegrass Christmas ${picksOpen ? "▲" : "▼"}` : "🎄 Bluegrass Christmas"}
               </button>
@@ -321,7 +321,7 @@ export default function PlayerBar() {
             onClick={hidePlayer}
             aria-label="Hide music player"
             title="Hide music player"
-            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-cream bg-cream text-sm text-ink hover:bg-[#d9c29a]"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-cream bg-cream text-sm text-ink hover:bg-[#e9d8b4]"
           >
             ✕
           </button>
