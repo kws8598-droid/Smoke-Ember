@@ -97,10 +97,16 @@ export default function HomePage() {
         <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Featured pits</h2>
         <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
       </section>
-      {/* Snowy Christmas backdrop: runs from the bottom of the hero through the Christmas section */}
-      <div className="relative overflow-hidden">
-        <Image src="/images/christmas-banner.jpg" alt="" fill sizes="100vw" className="object-cover object-top" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/35 to-ink/80" />
+      {/* Snowy Christmas backdrop: runs from the tree video through Pull up a chair to the countdown catch-up. Sticky full-screen frame so the wide banner stays focused the whole way down instead of stretching/zooming over this tall section (Kelly Dec 16). No overflow-hidden on the wrapper — that breaks sticky. */}
+      <div className="relative">
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <div className="sticky top-0 h-[100svh] overflow-hidden">
+            <Image src="/images/christmas-banner.jpg" alt="" fill sizes="100vw" className="object-cover object-center" />
+            <div className="absolute inset-0 bg-gradient-to-b from-ink/45 via-ink/25 to-ink/55" />
+            <div className="absolute inset-0 bg-gradient-to-r from-ink/40 via-transparent to-transparent" />
+          </div>
+        </div>
+        <div className="relative">
         <ChristmasTree />
       <section className="relative mx-auto max-w-6xl px-4 pt-8">
         <p className="text-xs uppercase tracking-[0.22em] text-subtle">What this is</p>
@@ -161,8 +167,9 @@ export default function HomePage() {
             <p className="mt-1 text-sm text-red-100/90">Every day so far, newest first — tap to watch, full recipe one tap away.</p>
           </Link>
         </section>
+        </div>
       </div>
-      
+
       <section className="relative bg-bark/85 py-4">
         <div className="mx-auto max-w-6xl px-4">
           <p className="text-xs uppercase tracking-[0.22em] text-subtle">The map</p>
