@@ -29,11 +29,11 @@ export default function DessertsPage() {
           query
         );
   return (
-    <main className="relative">
+    <main className="page-light relative">
       {/* Candy-stripe awning backdrop for Bub & Sissy's Sweet Shop */}
       <div aria-hidden className="pointer-events-none fixed inset-0">
         <Image src="/images/sweet-shop-awning-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-ink/50" />
+        <div className="absolute inset-0 bg-cream/25" />
       </div>
       <div className="relative mx-auto max-w-6xl px-4 py-12">
       <BackButton fallback="/" />

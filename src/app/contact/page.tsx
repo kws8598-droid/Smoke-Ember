@@ -2,7 +2,7 @@ import BackButton from "@/components/BackButton";
 
 export default function ContactPage() {
   return (
-    <main className="mx-auto max-w-3xl px-4 py-10">
+    <main className="page-light mx-auto max-w-3xl px-4 py-10">
       <BackButton fallback="/" />
       <p className="text-xs uppercase tracking-[0.2em] text-ember">Contact</p>
       <h1 className="mt-2 font-display text-4xl italic text-cream">Say howdy</h1>

@@ -76,7 +76,7 @@ export default function SavedPage() {
   }, [tab]);
   const list = recipes.filter((r) => slugs.includes(r.slug));
   return (
-    <main className="relative">
+    <main className="page-light relative">
       {/* Cream backdrop — tan panels/cards sit on it, matching the brightened pages */}
       <div aria-hidden className="pointer-events-none fixed inset-0 bg-[#f3ead8]" />
       <div className="relative mx-auto max-w-6xl px-4 py-12">

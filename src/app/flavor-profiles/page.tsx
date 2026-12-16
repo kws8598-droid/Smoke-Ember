@@ -35,7 +35,7 @@ export default function FlavorProfilesPage() {
     });
   }, [q, cat]);
   return (
-    <main className="mx-auto max-w-6xl px-4 py-12">
+    <main className="page-light mx-auto max-w-6xl px-4 py-12">
       <BackButton fallback="/wisdom" />
       <p className="text-xs uppercase tracking-[0.22em] text-subtle">Fire school</p>
       <h1 className="mt-2 font-display text-5xl italic">Flavor profiles</h1>

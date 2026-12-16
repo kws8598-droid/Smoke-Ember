@@ -24,7 +24,7 @@ export default async function AdminPage() {
   ]);
 
   return (
-    <main className="mx-auto max-w-xl px-4 py-10">
+    <main className="page-light mx-auto max-w-xl px-4 py-10">
       <BackButton fallback="/" />
       <div className="flex items-start justify-between gap-4">
         <div>

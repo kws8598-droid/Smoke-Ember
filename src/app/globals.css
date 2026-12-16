@@ -2,8 +2,8 @@
 @tailwind components;
 @tailwind utilities;
 
-:root { color-scheme: dark; }
-html, body { background: #1f160d; color: #f3ead8; }
+:root { color-scheme: light; }
+html, body { background: #f3ead8; color: #1f160d; }
 body { font-feature-settings: "ss01" on; }
 ::selection { background: #c45c26; color: #0c0907; }
 .font-display { font-optical-sizing: auto; }
@@ -19,7 +19,7 @@ input, button, textarea { font: inherit; }
 
 /* Deer camp theme: active only when the venison filter is on at /recipes */
 .theme-venison {
-  background-color: #252a1c;
+  background-color: #e9d8b4;
   background-image:
     radial-gradient(ellipse 220px 130px at 12% 18%, rgba(58,58,34,.95) 0 55%, transparent 72%),
     radial-gradient(ellipse 180px 150px at 82% 10%, rgba(92,66,40,.9) 0 55%, transparent 72%),
@@ -40,7 +40,7 @@ input, button, textarea { font: inherit; }
 
 .theme-sauces {
   background-image:
-    linear-gradient(rgba(15, 11, 7, 0.72), rgba(15, 11, 7, 0.72)),
+    linear-gradient(rgba(243,234,216,.55), rgba(243,234,216,.55)),
     url('/images/sauces-bg.jpg');
   background-size: 480px auto;
   background-repeat: repeat;
@@ -48,40 +48,40 @@ input, button, textarea { font: inherit; }
 }
 .theme-mutton {
   background-image:
-    linear-gradient(rgba(15, 11, 7, 0.72), rgba(15, 11, 7, 0.72)),
+    linear-gradient(rgba(243,234,216,.55), rgba(243,234,216,.55)),
     url('/images/mutton-bg.jpg');
   background-size: 480px auto;
   background-repeat: repeat;
   background-attachment: fixed;
 }
 .theme-poultry {
-  background-color: #171208;
+  background-color: #e9d8b4;
   background-image:
-    linear-gradient(rgba(18, 13, 5, .82), rgba(18, 13, 5, .82)),
+    linear-gradient(rgba(243,234,216,.55), rgba(243,234,216,.55)),
     url("/images/poultry-bg.jpg");
   background-size: 640px;
   background-attachment: fixed;
 }
 .theme-beef {
-  background-color: #141109;
+  background-color: #e9d8b4;
   background-image:
-    linear-gradient(rgba(15, 11, 5, .8), rgba(15, 11, 5, .8)),
+    linear-gradient(rgba(243,234,216,.55), rgba(243,234,216,.55)),
     url("/images/beef-bg.jpg");
   background-size: 640px;
   background-attachment: fixed;
 }
 .theme-pork {
-  background-color: #141009;
+  background-color: #e9d8b4;
   background-image:
-    linear-gradient(rgba(14, 10, 5, .8), rgba(14, 10, 5, .8)),
+    linear-gradient(rgba(243,234,216,.55), rgba(243,234,216,.55)),
     url("/images/pork-bg.jpg");
   background-size: 640px;
   background-attachment: fixed;
 }
 .theme-fish {
-  background-color: #0d181b;
+  background-color: #e9d8b4;
   background-image:
-    linear-gradient(rgba(9, 18, 21, .78), rgba(9, 18, 21, .78)),
+    linear-gradient(rgba(243,234,216,.55), rgba(243,234,216,.55)),
     url("/images/fish-bg.jpg");
   background-size: 520px;
   background-attachment: fixed;
@@ -147,3 +147,21 @@ input[class*="bg-black"]::placeholder { color: #57452f; opacity: 1; }
 .home-light .text-subtle { color: rgba(31,22,13,.75); }
 .home-light [class*="text-cream"] { color: #1f160d; }
 .home-light a:hover { color: #9a4518; }
+
+/* Light pages (Kelly, Dec 16): every page except Tips/Wisdom sits on cream/tan.
+   page-light flips the old dark-theme text colors to dark-on-light. */
+.page-light { color: #1f160d; }
+.page-light .text-cream, .page-light [class*="text-cream"] { color: #1f160d; }
+.page-light [class*="text-parchment"] { color: rgba(31,22,13,.85); }
+.page-light .text-subtle, .page-light [class*="text-subtle"] { color: #57452f; }
+.page-light .text-ember, .page-light [class*="text-ember"] { color: #9a4518; }
+.page-light .text-white, .page-light [class*="text-white"] { color: #1f160d; }
+.page-light .bg-ember, .page-light [class*="bg-[#c45c26]"] { color: #f3ead8; }
+.page-light .border-white\/5, .page-light .border-white\/10,
+.page-light .border-white\/15, .page-light .border-white\/20 { border-color: #b89a6a; }
+.page-light .bg-ink\/60, .page-light .bg-ink\/50, .page-light .bg-black\/30,
+.page-light .bg-black\/20, .page-light .bg-white\/5 { background-color: #e9d8b4; color: #1f160d; }
+.page-light .glow-ember { text-shadow: none; }
+.page-light a:hover { color: #9a4518; }
+/* Tips/Wisdom keep the dark background (Kelly, Dec 16) */
+.keep-dark { background-color: #1f160d; color: #f3ead8; }

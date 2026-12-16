@@ -95,7 +95,7 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
           <p className="mt-4 max-w-2xl text-lg text-parchment/90">{r.story}</p>
         </div>
       </section>
-      <section className="mx-auto grid max-w-6xl gap-10 px-4 py-10 lg:grid-cols-[1fr_320px]">
+      <section className="page-light mx-auto grid max-w-6xl gap-10 px-4 py-10 lg:grid-cols-[1fr_320px]">
         <div>
           <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
             {[["Time", formatHours(r.hours)], ["Pit", r.pitTemp], ["Done", r.finish], ["Wood", r.wood]].map(([k, v]) => (
@@ -155,7 +155,7 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
         </aside>
       </section>
       {r.video && (
-        <section className="mx-auto max-w-6xl px-4 pb-16 print:hidden">
+        <section className="page-light mx-auto max-w-6xl px-4 pb-16 print:hidden">
           <h2 className="font-display text-3xl italic glow-ember">Watch the cook</h2>
           {r.video.endsWith(".mp4") ? (
             <div className="mt-6 overflow-hidden rounded-2xl border border-white/10 mx-auto max-w-md">
@@ -185,7 +185,7 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
         </section>
       )}
       {more.length > 0 && (
-        <section className="mx-auto max-w-6xl px-4 pb-16 print:hidden">
+        <section className="page-light mx-auto max-w-6xl px-4 pb-16 print:hidden">
           <h2 className="font-display text-3xl italic glow-ember">You might also like</h2>
           <div className="mt-6 grid gap-0 md:grid-cols-3">
             {more.map((m) => (
@@ -194,7 +194,7 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
           </div>
         </section>
       )}
-      <section className="mx-auto max-w-6xl px-4 pb-16 print:hidden">
+      <section className="page-light mx-auto max-w-6xl px-4 pb-16 print:hidden">
         <h2 className="font-display text-3xl italic glow-ember">Keep cooking</h2>
         <div className="mt-6">
           <Link href={nextHref} className="group flex items-center justify-between gap-4 overflow-hidden rounded-2xl border border-ember/30 bg-bark p-5 hover:border-ember/60">

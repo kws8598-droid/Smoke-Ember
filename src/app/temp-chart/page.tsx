@@ -172,7 +172,7 @@ export default function TempChartPage() {
       .filter((g) => g.items.length > 0);
   }, [q]);
   return (
-    <main className="mx-auto max-w-6xl px-4 py-12">
+    <main className="page-light mx-auto max-w-6xl px-4 py-12">
       <BackButton fallback="/guide" />
       <p className="mt-4 text-xs uppercase tracking-[0.22em] text-subtle">Fire school</p>
       <h1 className="mt-2 font-display text-5xl italic">Pit tools</h1>

@@ -60,7 +60,7 @@ function LoginInner() {
   }
 
   return (
-    <main className="mx-auto max-w-md px-4 py-16">
+    <main className="page-light mx-auto max-w-md px-4 py-16">
       <BackButton fallback="/" />
       <p className="text-xs uppercase tracking-[0.22em] text-white/40">Pit office</p>
       <h1 className="mt-2 font-display text-4xl italic">Admin login</h1>

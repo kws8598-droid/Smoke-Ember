@@ -38,7 +38,7 @@ export default function FishPage() {
   const dips = dipsSlugs.map(bySlug).filter(Boolean);
   const total = smokedFish.length + shellfish.length + dips.length;
   return (
-    <main className="relative">
+    <main className="page-light relative">
       <div className="relative mx-auto max-w-6xl px-4 py-12">
         <BackButton fallback="/" />
         <p className="text-xs uppercase tracking-[0.22em] text-subtle">Fish &amp; seafood</p>

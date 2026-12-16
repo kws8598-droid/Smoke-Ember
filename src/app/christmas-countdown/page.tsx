@@ -17,10 +17,10 @@ export const metadata = {
 
 export default function ChristmasCountdownPage() {
   return (
-    <main className="relative">
+    <main className="page-light relative">
       <div className="relative overflow-hidden">
         <Image src="/images/christmas-banner.jpg" alt="" fill sizes="100vw" className="object-cover object-top" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/35 to-ink/80" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-cream/40 via-cream/25 to-cream/70" />
         <div className="relative mx-auto max-w-6xl px-4 pt-8">
           <BackButton fallback="/" />
           <p className="mt-4 text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Catch up</p>

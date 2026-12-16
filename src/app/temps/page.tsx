@@ -41,7 +41,7 @@ const measures: [string, string][] = [
 
 export default function TempsPage() {
   return (
-    <main className="mx-auto max-w-4xl px-4 py-8">
+    <main className="page-light mx-auto max-w-4xl px-4 py-8">
       <BackButton fallback="/guide" />
       <p className="text-xs uppercase tracking-[0.22em] text-subtle">Pit reference</p>
       <h1 className="mt-2 font-display text-4xl italic text-cream glow-ember">Smoking Chart</h1>

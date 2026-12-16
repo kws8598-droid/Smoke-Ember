@@ -12,11 +12,11 @@ const schools = [
 export default function GuidePage() {
   const counts = Object.fromEntries(Object.keys(regionCopy).map((id) => [id, recipes.filter((r) => r.region === id).length]));
   return (
-    <main className="relative">
+    <main className="page-light relative">
       {/* Open cookbook backdrop */}
       <div aria-hidden className="pointer-events-none fixed inset-0">
         <Image src="/images/guide-page-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-ink/65" />
+        <div className="absolute inset-0 bg-cream/25" />
       </div>
       <div className="relative mx-auto max-w-6xl px-4 py-12">
       <BackButton fallback="/" />

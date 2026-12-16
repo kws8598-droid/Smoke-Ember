@@ -24,7 +24,7 @@ export default function CompetitionsPage() {
   const sorted = [...events].sort((a, b) => a.start.localeCompare(b.start));
   const groups = groupByMonth(sorted);
   return (
-    <main className="mx-auto max-w-6xl px-4 pb-16">
+    <main className="page-light mx-auto max-w-6xl px-4 pb-16">
       <BackButton fallback="/" />
       <div className="relative -mx-4 overflow-hidden">
         <div className="relative h-52 sm:h-72">
