@@ -211,9 +211,13 @@ export default function HomePage() {
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{gameCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>
-      <section id="sides" className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
-        <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Pitmaster sides</p><h2 className="mt-2 font-display text-4xl italic text-ink">The plate around the meat</h2></div><Link href="/recipes?protein=sides" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All sides →</Link></div>
+      <section id="sides" className="relative scroll-mt-40 overflow-hidden py-6 text-ink">
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <Image src="/images/plate-around-meat-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
+          <div className="absolute inset-0 bg-cream/20" />
+        </div>
+        <div className="relative mx-auto max-w-6xl px-4">
+        <div className="flex items-end justify-between gap-4"><div className="rounded-2xl bg-cream/85 px-4 py-3"><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Pitmaster sides</p><h2 className="mt-2 font-display text-4xl italic text-ink">The plate around the meat</h2></div><Link href="/recipes?protein=sides" className="rounded-full bg-cream px-3 py-1 text-sm font-semibold text-ink hover:text-ember">All sides →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSides.length ? extraSides : sides().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>
