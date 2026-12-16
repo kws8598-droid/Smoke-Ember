@@ -140,3 +140,10 @@ input[class*="bg-black"]::placeholder { color: #57452f; opacity: 1; }
 .keep-dark .bg-bark [class*="text-parchment"] { color: rgba(215,203,179,.85); }
 .keep-dark .bg-bark .text-ember { color: #e07a3d; }
 .bg-bark .bg-ember { color: #f3ead8; }
+
+/* Homepage footer goes cream to match the light sections above it (Kelly, Dec 16).
+   Scoped to the homepage only — Tips/Wisdom and other pages keep the dark footer. */
+.home-light { background-color: #f3ead8; color: #1f160d; margin-top: 0 !important; border-color: #b89a6a; }
+.home-light .text-subtle { color: rgba(31,22,13,.75); }
+.home-light [class*="text-cream"] { color: #1f160d; }
+.home-light a:hover { color: #9a4518; }

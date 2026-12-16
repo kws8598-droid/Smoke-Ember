@@ -72,7 +72,7 @@ export default function Footer() {
   const path = usePathname();
   return (
     <>
-      <footer className="mt-20 hidden border-t border-white/5 md:block">
+      <footer className={`mt-20 hidden border-t border-white/5 md:block ${path === "/" ? "home-light" : ""}`}>
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 text-sm text-subtle md:flex-row md:items-center md:justify-between">
           <p className="font-display italic text-cream/80">Smoke &#9670; Ember</p>
           <p>You run the fire. This is a guide, not a food-safety inspector.</p>
@@ -94,7 +94,7 @@ export default function Footer() {
           <VisitCounter />
         </div>
       </footer>
-      <div className="mt-16 border-t border-white/5 px-4 pb-32 pt-6 text-center md:hidden">
+      <div className={`mt-16 border-t border-white/5 px-4 pb-32 pt-6 text-center md:hidden ${path === "/" ? "home-light" : ""}`}>
         <BackToTopButton />
         <div className="mt-6">
           <VisitCounter />

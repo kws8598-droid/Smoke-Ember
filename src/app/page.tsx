@@ -211,31 +211,42 @@ export default function HomePage() {
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{gameCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>
-      <section id="sides" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Pitmaster sides</p><h2 className="mt-2 font-display text-4xl italic glow-ember">The plate around the meat</h2></div><Link href="/recipes?protein=sides" className="text-sm text-ember hover:text-ember-hot">All sides →</Link></div>
+      <section id="sides" className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Pitmaster sides</p><h2 className="mt-2 font-display text-4xl italic text-ink">The plate around the meat</h2></div><Link href="/recipes?protein=sides" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All sides →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSides.length ? extraSides : sides().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        </div>
       </section>
-      <section id="breads" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Breads &amp; biscuits</p><h2 className="mt-2 font-display text-4xl italic glow-ember">Bread for the table</h2></div><Link href="/breads" className="text-sm text-ember hover:text-ember-hot">All breads →</Link></div>
+      <section id="breads" className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Breads &amp; biscuits</p><h2 className="mt-2 font-display text-4xl italic text-ink">Bread for the table</h2></div><Link href="/breads" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All breads →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{breadCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        </div>
       </section>
-      <section id="desserts" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Southern desserts</p><h2 className="mt-2 font-display text-4xl italic glow-ember">Close the plate</h2></div><Link href="/desserts" className="text-sm text-ember hover:text-ember-hot">All desserts →</Link></div>
+      <section id="desserts" className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Southern desserts</p><h2 className="mt-2 font-display text-4xl italic text-ink">Close the plate</h2></div><Link href="/desserts" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All desserts →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSweet.length ? extraSweet : desserts().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        </div>
       </section>
-      <section id="drinks" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Something to drink</p><h2 className="mt-2 font-display text-4xl italic glow-ember">Drinks</h2></div><Link href="/drinks" className="text-sm font-semibold text-ember hover:text-ember-hot">All drinks →</Link></div>
+      <section id="drinks" className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Something to drink</p><h2 className="mt-2 font-display text-4xl italic text-ink">Drinks</h2></div><Link href="/drinks" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All drinks →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{drinks.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        </div>
       </section>
-      <section id="rubs" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">House bottles</p><h2 className="mt-2 font-display text-4xl italic glow-ember">Rubs and sauces</h2></div><div className="flex gap-4"><Link href="/recipes?protein=rubs" className="text-sm font-semibold text-ember hover:text-ember-hot">All rubs →</Link><Link href="/recipes?protein=sauces" className="text-sm font-semibold text-ember hover:text-ember-hot">All sauces →</Link></div></div>
+      <section id="rubs" className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">House bottles</p><h2 className="mt-2 font-display text-4xl italic text-ink">Rubs and sauces</h2></div><div className="flex gap-4"><Link href="/recipes?protein=rubs" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All rubs →</Link><Link href="/recipes?protein=sauces" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All sauces →</Link></div></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraBottles.length ? extraBottles : pantry().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        </div>
       </section>
-      <section className="mx-auto max-w-6xl px-4 py-2">
-        <p className="text-xs uppercase tracking-[0.22em] text-subtle">Fire school</p>
-        <h2 className="mt-2 font-display text-4xl italic glow-ember">Notes from the pit</h2>
+      <section className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
+        <p className="text-xs uppercase tracking-[0.22em] text-ink/70">Fire school</p>
+        <h2 className="mt-2 font-display text-4xl italic text-ink">Notes from the pit</h2>
         <div className="mt-3 grid gap-0 md:grid-cols-2">{wisdom.slice(0, 6).map((w) => (
-          <Link key={w.slug} href={`/wisdom/${w.slug}`} className="group overflow-hidden rounded-2xl border border-white/5 bg-bark hover:border-ember/40">
+          <Link key={w.slug} href={`/wisdom/${w.slug}`} className="group overflow-hidden rounded-2xl border border-[#b89a6a] bg-bark hover:border-ember/40">
             <div className="relative h-36">
               <Image src={w.image} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/80 to-transparent" />
@@ -247,10 +258,12 @@ export default function HomePage() {
             </div>
           </Link>
         ))}</div>
-        <p className="mt-6 text-sm text-subtle">{recipes.length} original cooks. No invented plates.</p>
+        <p className="mt-6 text-sm text-ink/70">{recipes.length} original cooks. No invented plates.</p>
+        </div>
       </section>
-      <section className="mx-auto max-w-6xl px-4 py-2">
-        <Link href="/competitions" className="group relative block overflow-hidden rounded-2xl border border-white/5 hover:border-ember/40">
+      <section className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
+        <Link href="/competitions" className="group relative block overflow-hidden rounded-2xl border border-[#b89a6a] hover:border-ember/40">
           <div className="relative h-44 sm:h-56">
             <Image src="/images/competitions-header.jpg" alt="BBQ competition with smokers and trophies" fill sizes="100vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/30 to-transparent" />
@@ -261,8 +274,10 @@ export default function HomePage() {
             <p className="mt-1 text-sm text-parchment/80">KCBS and MBN cook-offs across the South, Texas to Virginia — updated monthly.</p>
           </div>
         </Link>
+        </div>
       </section>
-      <section className="mx-auto max-w-6xl px-4 py-2">
+      <section className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
         <Link href="/cooks" className="group block overflow-hidden rounded-2xl border border-ember/30 bg-bark hover:border-ember/60">
           <div className="p-5 sm:p-6">
             <p className="text-[11px] uppercase tracking-[0.18em] text-ember">New</p>
@@ -270,16 +285,19 @@ export default function HomePage() {
             <p className="mt-1 text-sm text-parchment/80">Track your cooks — running timer, timestamped notes, temps, wraps — and keep profiles of your cookers with their hot zones and quirks. Lives on your device.</p>
           </div>
         </Link>
+        </div>
       </section>
-      <section className="mx-auto max-w-6xl px-4 pb-4 pt-2">
+      <section className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
+        <div className="mx-auto max-w-6xl px-4">
         <div className="overflow-hidden rounded-2xl border border-ember/30 bg-bark p-6 text-center sm:p-8">
           <p className="text-xs uppercase tracking-[0.22em] text-ember">Keep cooking</p>
-          <h2 className="mt-2 font-display text-3xl italic text-cream glow-ember">Hungry for the next one?</h2>
+          <h2 className="mt-2 font-display text-3xl italic text-cream text-ink">Hungry for the next one?</h2>
           <p className="mx-auto mt-2 max-w-xl text-parchment/85">{recipes.length} free barbecue recipes in the book — pick another cook, or save one for later and come back to it.</p>
           <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
             <Link href="/recipes" className="inline-flex h-11 items-center rounded-full bg-ember px-5 text-sm font-semibold text-cream hover:bg-ember-hot">Browse all recipes →</Link>
             <Link href="/saved" className="inline-flex h-11 items-center rounded-full border border-ember px-5 text-sm font-semibold text-cream hover:bg-ember/20">My saved recipes</Link>
           </div>
+        </div>
         </div>
       </section>
     </main>
