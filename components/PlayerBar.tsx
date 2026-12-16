@@ -28,6 +28,7 @@ const CHRISTMAS_PICKS = [
 ];
 
 const DISMISSED_KEY = "smoke-ember:player-hidden";
+const SESSION_KEY = "smoke-ember:player-session";
 
 // A single persistent player that lives in the site layout, so it keeps
 // playing while you click between pages (the layout does not remount on
@@ -51,6 +52,7 @@ export default function PlayerBar() {
   const [currentStream, setCurrentStream] = useState(CHRISTMAS_STREAM);
   // Bump to force the YouTube player to remount (reload paused) when stopping.
   const [playerKey, setPlayerKey] = useState(0);
+  const [resumeStart, setResumeStart] = useState(0);
   // Visitor hid the player with the ✕ — remembered across visits.
   const [dismissed, setDismissed] = useState(false);
   // Height of the mobile bottom nav (0 on desktop, where it is hidden).
@@ -69,6 +71,25 @@ export default function PlayerBar() {
       if (window.localStorage.getItem(DISMISSED_KEY) === "1") setDismissed(true);
     } catch {
       // Storage unavailable — the player just stays visible.
+    }
+    // Resume Bluegrass Picks across a full page load (browser back/forward
+    // restore, a service-worker update reload, or a plain link) — in-app
+    // navigation already keeps this layout mounted, but a reload used to
+    // stop the music cold. Restores the song near where it left off.
+    try {
+      const raw = window.sessionStorage.getItem(SESSION_KEY);
+      if (raw) {
+        const saved = JSON.parse(raw) as { id?: string; startedAt?: number };
+        const pick = [...BLUEGRASS_PICKS, ...CHRISTMAS_PICKS].find((p) => p.id === saved.id);
+        if (pick && saved.startedAt && Date.now() - saved.startedAt < 2 * 60 * 60 * 1000) {
+          setCurrentPick(pick);
+          setResumeStart(Math.max(0, Math.floor((Date.now() - saved.startedAt) / 1000)));
+          setPicksAutoplay(true);
+          setPicksOpen(true);
+        }
+      }
+    } catch {
+      // Storage unavailable — playback just starts fresh.
     }
     const measureNav = () => {
       const nav = document.querySelector('nav[aria-label="Main navigation"]') as HTMLElement | null;
@@ -112,6 +133,24 @@ export default function PlayerBar() {
       window.removeEventListener("afterprint", applyPadding);
     };
   }, [picksOpen, dismissed, navHeight]);
+
+  // Remember the playing pick for this tab session so a reload can resume it.
+  useEffect(() => {
+    try {
+      if (picksAutoplay) {
+        window.sessionStorage.setItem(
+          SESSION_KEY,
+          JSON.stringify({ id: currentPick.id, startedAt: Date.now() - resumeStart * 1000 })
+        );
+      } else {
+        window.sessionStorage.removeItem(SESSION_KEY);
+      }
+    } catch {
+      // Storage unavailable — resume just won't happen.
+    }
+    // resumeStart intentionally excluded: it is the offset at restore time.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [picksAutoplay, currentPick]);
 
   // Stop everything that is playing: pause the radio stream and reload
   // the YouTube player paused, so nothing keeps playing in the background.
@@ -179,7 +218,7 @@ export default function PlayerBar() {
             allowFullScreen
             frameBorder="0"
             height="220"
-            src={`https://www.youtube.com/embed/${currentPick.id}${picksAutoplay ? "?autoplay=1" : ""}`}
+            src={`https://www.youtube.com/embed/${currentPick.id}${picksAutoplay ? `?autoplay=1${resumeStart > 5 ? `&start=${resumeStart}` : ""}` : ""}`}
             className="w-full bg-bark"
             title={`${currentPick.title} — ${currentPick.artist}`}
           />
@@ -190,6 +229,7 @@ export default function PlayerBar() {
                 type="button"
                 onClick={() => {
                   track("play_pick", { song: pick.title, artist: pick.artist });
+                  setResumeStart(0);
                   setPicksAutoplay(true);
                   setCurrentPick(pick);
                 }}
@@ -210,6 +250,7 @@ export default function PlayerBar() {
                 type="button"
                 onClick={() => {
                   track("play_pick", { song: pick.title, artist: pick.artist });
+                  setResumeStart(0);
                   setPicksAutoplay(true);
                   setCurrentPick(pick);
                 }}
@@ -262,6 +303,7 @@ export default function PlayerBar() {
                     return;
                   }
                   track("play_pick", { song: CHRISTMAS_PICKS[0].title, artist: CHRISTMAS_PICKS[0].artist });
+                  setResumeStart(0);
                   setPicksAutoplay(true);
                   setCurrentPick(CHRISTMAS_PICKS[0]);
                   setPicksOpen(true);
