@@ -22502,5 +22502,111 @@
   "summary": "Megan's Monte Cristo for Christmas leftovers \u2014 smoked ham and smoked turkey with Swiss, Dijon and raspberry jam, triple-stacked, dipped in egg custard and pan-fried golden, dusted with powdered sugar.",
   "title": "Megan's Monte Cristo",
   "wood": "None \u2014 skillet, meats already smoked"
+ },
+ {
+  "difficulty": "easy",
+  "hours": {
+   "max": 6,
+   "min": 5
+  },
+  "image": "/images/jacobs-deer-roast.jpg",
+  "ingredients": [
+   {
+    "group": "The roast",
+    "items": [
+     "1 deer neck roast, 3 to 4 lb (shoulder roast works too), silverskin and hard deer fat trimmed off",
+     "2 tsp kosher salt",
+     "1 Tbsp coarse black pepper",
+     "2 tsp granulated garlic",
+     "1 Tbsp cooking oil or bacon grease, for searing (optional)"
+    ]
+   },
+   {
+    "group": "The pot",
+    "items": [
+     "3 cups beef broth, low-sodium if you have it",
+     "1 can (14.5 oz) diced tomatoes, with their juice",
+     "4 cloves garlic, minced",
+     "2 medium yellow onions, cut in thick wedges",
+     "3 celery stalks, cut in 1-inch pieces",
+     "2 lb potatoes (Yukon Gold or russet), cut in big chunks",
+     "1 lb carrots, peeled and cut in 2-inch chunks",
+     "2 bay leaves",
+     "1 tsp dried thyme (optional)",
+     "1 Tbsp Worcestershire sauce (optional)"
+    ]
+   },
+   {
+    "group": "The roux gravy",
+    "items": [
+     "3 Tbsp butter or bacon grease",
+     "3 Tbsp all-purpose flour"
+    ]
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Pit note",
+    "text": "The neck is the best cut for this \u2014 it is full of connective tissue that melts into the gravy and keeps the meat moist. A shoulder roast is second best. Backstrap and tenderloin will dry out in a long braise; those get cooked hot and fast to medium-rare."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Trim the deer fat and silverskin before seasoning. That is where most of the strong gamey flavor lives."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Potatoes and carrots go in late so they hold together. Onions and celery go in early because they melt into the broth."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Cook the roux to peanut-butter color, no darker \u2014 a dark roux thins out and can turn bitter against the tomatoes."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Leftovers keep 3 to 4 days in the fridge in their gravy and reheat gentle \u2014 do not boil them."
+   }
+  ],
+  "protein": "venison",
+  "region": "kentucky",
+  "servings": "6-8",
+  "slug": "jacobs-deer-roast",
+  "steps": [
+   {
+    "body": "Trim the silverskin and any hard white deer fat off the roast \u2014 deer fat turns waxy and carries the gamey taste. Mix the salt, pepper, and garlic and rub it all over the roast. Cold meat goes on the pit, so season it straight from the fridge.",
+    "title": "Season it plain"
+   },
+   {
+    "body": "Smoker at 250\u00b0F with oak, hickory, or cherry. Put the roast on cold and smoke it about 2 hours, until it has good color and reads around 140-150\u00b0F inside. This step is for flavor \u2014 the pot does the tenderizing.",
+    "title": "Smoke it first"
+   },
+   {
+    "body": "Put the smoked roast in a Dutch oven. Pour in the beef broth and the tomatoes with their juice. Add the minced garlic, onions, celery, bay leaves, and thyme and Worcestershire if you are using them. The liquid should come about halfway up the roast \u2014 add a little water if it does not.",
+    "title": "Into the broth"
+   },
+   {
+    "body": "Cover the pot and put it back on the smoker (or in a 300\u00b0F oven) for 2 hours. Keep it at a bare simmer, not a hard boil \u2014 boiling makes lean deer meat tight and dry.",
+    "title": "Braise it covered"
+   },
+   {
+    "body": "Add the potatoes and carrots around the roast, pushing them down into the broth. Cover again and cook 1 to 1 1/2 hours more, until the potatoes are tender and the roast pulls apart with a fork. The meat should probe tender around 200-205\u00b0F, but fork-tender is the real test.",
+    "title": "Vegetables in"
+   },
+   {
+    "title": "Make the roux gravy",
+    "body": "Lift the roast and vegetables out to a platter and tent them loose. Strain the broth if you want it smooth, or leave the tomato bits in \u2014 either way is fine. In the same Dutch oven over medium heat, melt the butter or bacon grease, whisk in the flour, and cook it 2 to 3 minutes, stirring, until it smells nutty and turns the color of peanut butter. Whisk the hot broth back in a ladle at a time so it does not lump, then simmer 3 to 5 minutes until it coats a spoon. Taste and salt it at the end."
+   },
+   {
+    "title": "Rest and serve",
+    "body": "Put the roast and vegetables back in the gravy, or spoon the gravy over them on the platter. Let it sit 10 minutes before you pull or slice the meat. Resting is the biggest tip of all. Serve it right out of the pot with plenty of gravy over the potatoes."
+   }
+  ],
+  "story": "Named for Jacob. This is the plain country way to do a deer roast: smoke it first for flavor, then let it finish covered in beef broth and tomatoes with the vegetables right in the pot, and thicken the broth into gravy with a roux at the end. No ranch packet, no pepperoncini \u2014 that is the Smoke and Ember Venison Pot Roast already on the app. This one is salt, pepper, and garlic and a good gravy, the way a roast ought to taste. The neck is the cut you want \u2014 it is full of connective tissue that melts and keeps lean deer meat moist through the long braise. A shoulder roast works too. Do not try this with backstrap \u2014 save that for a hot, fast cook.",
+  "summary": "A smoked deer neck roast braised in beef broth and tomatoes with potatoes, onions, carrots, and celery \u2014 plain salt, pepper, and garlic, cooked low until it falls apart, with the broth thickened into gravy with a roux.",
+  "title": "Jacob's Deer Roast",
+  "wood": "Oak, hickory, or cherry",
+  "pitTemp": "250\u00b0F smoke, then 300\u00b0F braise",
+  "finish": "Fork-tender, probes tender around 200-205\u00b0F",
+  "school": "Kentucky",
+  "hoursLabel": "5-6 hours, smoke first then braise"
  }
 ]
