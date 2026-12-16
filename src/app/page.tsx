@@ -170,10 +170,14 @@ export default function HomePage() {
         </div>
       </div>
 
-      <section className="relative bg-bark/85 py-4">
-        <div className="mx-auto max-w-6xl px-4">
-          <p className="text-xs uppercase tracking-[0.22em] text-subtle">The map</p>
-          <h2 className="mt-2 font-display text-4xl italic glow-ember">Regional flavors</h2>
+      <section className="relative overflow-hidden py-4">
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <Image src="/images/regional-bg-route66.jpg" alt="" fill sizes="100vw" className="object-cover" />
+          <div className="absolute inset-0 bg-cream/20" />
+        </div>
+        <div className="relative mx-auto max-w-6xl px-4">
+          <p className="text-xs uppercase tracking-[0.22em] text-ink/70">The map</p>
+          <h2 className="mt-2 font-display text-4xl italic text-ink">Regional flavors</h2>
           <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{Object.entries(regionCopy).map(([id, meta]) => (
             <Link key={id} href={`/recipes?region=${id}`} className="overflow-hidden rounded-2xl border border-white/5">
               <div className="relative h-36"><Image src={meta.image} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover" /><div className="absolute inset-0 bg-gradient-to-t from-ink to-transparent" /><div className="absolute bottom-3 left-3 right-3"><h3 className="font-display text-2xl italic text-cream">{meta.label}</h3><p className="text-sm text-parchment/85">{meta.line}</p></div></div>
@@ -191,9 +195,15 @@ export default function HomePage() {
           ))}
         </div>
       </section>
-      <section id="wild-game" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Wild game</p><h2 className="mt-2 font-display text-4xl italic glow-ember">From the woods to the pit</h2></div><Link href="/wild-game" className="text-sm text-ember hover:text-ember-hot">All game →</Link></div>
+      <section id="wild-game" className="relative scroll-mt-40 overflow-hidden pb-2 pt-4">
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <Image src="/images/woods-to-pit-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
+          <div className="absolute inset-0 bg-cream/20" />
+        </div>
+        <div className="relative mx-auto max-w-6xl px-4">
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Wild game</p><h2 className="mt-2 font-display text-4xl italic text-ink">From the woods to the pit</h2></div><Link href="/wild-game" className="rounded-full bg-cream/85 px-3 py-1 text-sm font-semibold text-ink hover:text-ember">All game →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{gameCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        </div>
       </section>
       <section id="sides" className="mx-auto max-w-6xl scroll-mt-40 px-4 pb-2">
         <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-subtle">Pitmaster sides</p><h2 className="mt-2 font-display text-4xl italic glow-ember">The plate around the meat</h2></div><Link href="/recipes?protein=sides" className="text-sm text-ember hover:text-ember-hot">All sides →</Link></div>
