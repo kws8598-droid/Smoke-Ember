@@ -92,10 +92,16 @@ export default function HomePage() {
           <a href="#calculator" className="rounded-full border border-ember/40 bg-ember/20 px-4 py-2 text-base font-semibold text-cream hover:bg-ember/30">Calculator</a>
         </nav>
       </section>
-      <section className="mx-auto max-w-6xl px-4 py-2">
-        <p className="text-xs uppercase tracking-[0.22em] text-subtle">The cook that sorts you out</p>
-        <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Featured pits</h2>
-        <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+      <section className="relative overflow-hidden py-4">
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <Image src="/images/featured-pits-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
+          <div className="absolute inset-0 bg-cream/20" />
+        </div>
+        <div className="relative mx-auto max-w-6xl px-4">
+          <p className="text-xs uppercase tracking-[0.22em] text-ink/70">The cook that sorts you out</p>
+          <h2 className="mt-2 font-display text-4xl italic text-ink">Featured pits</h2>
+          <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        </div>
       </section>
       {/* Snowy Christmas backdrop: runs from the tree video through Pull up a chair to the countdown catch-up. Sticky full-screen frame so the wide banner stays focused the whole way down instead of stretching/zooming over this tall section (Kelly Dec 16). No overflow-hidden on the wrapper — that breaks sticky. */}
       <div className="relative">
