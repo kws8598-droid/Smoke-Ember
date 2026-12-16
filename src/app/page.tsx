@@ -38,37 +38,30 @@ export default function HomePage() {
         <Image src="/images/homepage-wood-bg.jpg" alt="" fill sizes="100vw" className="object-cover contrast-[1.12]" />
         <div className="absolute inset-0 bg-ink/45" />
       </div>
-      <section className="relative overflow-hidden sm:min-h-[88vh]">
-        {/* Mobile: Halloween still at the top for October, picker card sits below it */}
-        <div className="relative aspect-[4/3] w-full sm:hidden">
-          <Image src="/images/santa-critters-hero.jpg" alt="Santa standing in the snow with the critters by the smoker, Smoke and Ember shed" fill priority sizes="100vw" className="object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-transparent to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 px-5 pb-5">
-            <p className="text-[27px] font-extrabold leading-[1.1] text-cream">Pick how long you have.</p>
-            <p className="mt-1 text-[16px] leading-6 text-parchment/90">Smoke and Ember hands you a cook that actually fits tonight.</p>
-            <p className="mt-2"><span className="inline-block rounded-full bg-black/55 px-3 py-1 text-lg font-semibold leading-6 text-cream">{recipes.length} free barbecue recipes — pick one and cook it.</span></p>
-          </div>
+      <section className="relative">
+        {/* Manger hero (Kelly, Dec 16): verse only across the bottom of the picture, no headline over the scene. Verse is real text, not baked in, so a phone crop can't cut it. */}
+        <div className="relative aspect-[4/3] w-full overflow-hidden sm:aspect-auto sm:h-[82vh] sm:min-h-[560px]">
+          <Image src="/images/manger-hero.jpg" alt="Baby Jesus in the manger with Mary and Joseph, the three kings bearing gifts, and the Christmas star over Bethlehem" fill priority sizes="100vw" className="object-cover object-[68%_center] sm:object-center" />
+          <div aria-hidden className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-ink/75 via-ink/25 to-transparent" />
+          <h1 className="sr-only">Smoke and Ember — free barbecue recipes</h1>
+          <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">&ldquo;For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo; — Luke 2:11</p>
         </div>
-        {/* Desktop: full-bleed Halloween hero for October */}
-        <Image src="/images/santa-critters-hero.jpg" alt="Santa standing in the snow with the critters by the smoker, Smoke and Ember shed" fill priority sizes="100vw" className="hero-still hidden object-cover sm:block" />
-        <div className="absolute inset-0 hidden bg-gradient-to-t from-ink via-ink/55 to-ink/20 sm:block" />
-        <div className="relative mx-auto max-w-6xl px-4 py-8 sm:grid sm:min-h-[88vh] sm:items-end sm:gap-10 sm:pb-28 sm:pt-24 md:grid-cols-2">
-          <div className="hidden sm:block">
-            <p className="text-xs uppercase tracking-[0.28em] text-ember">The pit is lit</p>
-            <h1 className="mt-3 font-display text-5xl italic leading-[0.95] text-cream glow-ember sm:text-7xl">Pull up a chair.</h1>
-            <p className="mt-5 max-w-md text-lg text-parchment">Pick how long you have. Smoke and Ember hands you a cook that actually fits tonight.</p>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <Link href="/recipes" className="inline-flex h-11 items-center rounded-full bg-ember px-5 text-sm text-cream hover:bg-ember-hot">See all recipes →</Link>
-              <Link href="/wisdom" className="text-sm text-parchment hover:text-cream">Cooking tips</Link>
-              <a href="#calculator" className="inline-flex h-11 items-center rounded-full border border-ember px-5 text-sm font-semibold text-cream hover:bg-ember/20">Cook calculator</a>
+        <div className="relative bg-cream">
+          <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 py-8 md:grid-cols-2">
+            <div>
+              <p className="text-xs uppercase tracking-[0.28em] text-ember">The pit is lit</p>
+              <p className="mt-3 font-display text-4xl italic leading-[1.05] text-ink sm:text-5xl">Pick how long you have.</p>
+              <p className="mt-4 max-w-md text-lg text-ink/80">Smoke and Ember hands you a cook that actually fits tonight. {recipes.length} free barbecue recipes — pick one and cook it.</p>
+              <div className="mt-6 flex flex-wrap items-center gap-4">
+                <Link href="/recipes" className="inline-flex h-11 items-center rounded-full bg-ember px-5 text-sm text-cream hover:bg-ember-hot">See all recipes →</Link>
+                <Link href="/wisdom" className="text-sm font-semibold text-ink underline decoration-ember decoration-2 underline-offset-4">Cooking tips</Link>
+                <a href="#calculator" className="inline-flex h-11 items-center rounded-full border border-ember px-5 text-sm font-semibold text-ink hover:bg-ember/20">Cook calculator</a>
+              </div>
+            </div>
+            <div className="rounded-[30px] bg-ink shadow-2xl">
+              <TonightPicker />
             </div>
           </div>
-          <div className="mb-6 flex flex-wrap items-center gap-4 sm:hidden">
-            <Link href="/recipes" className="inline-flex h-11 items-center rounded-full bg-ember px-5 text-sm text-cream hover:bg-ember-hot">See all recipes →</Link>
-            <Link href="/wisdom" className="text-sm text-parchment hover:text-cream">Cooking tips</Link>
-            <a href="#calculator" className="inline-flex h-11 items-center rounded-full border border-ember px-5 text-sm font-semibold text-cream hover:bg-ember/20">Cook calculator</a>
-          </div>
-          <TonightPicker />
         </div>
       </section>
       <section className="relative mx-auto max-w-6xl px-4 pt-6">
