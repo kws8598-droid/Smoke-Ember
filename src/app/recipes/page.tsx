@@ -90,16 +90,16 @@ function RecipesInner() {
   }, [protein, q, time, region, liveRecipes]);
   return (
     <main className="relative">
-      {/* BBQ joint wall backdrop */}
+      {/* Vintage red-truck roadside barbecue joint backdrop */}
       <div aria-hidden className="pointer-events-none fixed inset-0">
         <Image src="/images/recipes-page-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-ink/60" />
+        <div className="absolute inset-0 bg-cream/20" />
       </div>
       <div className="relative mx-auto max-w-6xl px-4 py-12">
       <BackButton fallback="/" />
-      <p className="text-xs uppercase tracking-[0.22em] text-subtle">The book</p>
-      <h1 className="mt-2 font-display text-5xl italic">Recipes</h1>
-      <p className="mt-3 max-w-xl text-parchment/80">Regional cooks, pantry bottles, and the sides that make a plate.</p>
+      <p className="text-xs font-semibold uppercase tracking-[0.22em] text-ink/70">The book</p>
+      <h1 className="mt-2 font-display text-5xl italic text-ink">Recipes</h1>
+      <p className="mt-3 max-w-xl font-medium text-ink/80">Regional cooks, pantry bottles, and the sides that make a plate.</p>
       {protein === "venison" && (
         <>
           <div className="relative mt-8 h-48 overflow-hidden rounded-2xl border border-white/10 sm:h-64">
@@ -155,17 +155,17 @@ function RecipesInner() {
       {protein === "game" && <DeerForecast />}
       {protein === "venison" && <DeerForecast />}
       <div className="mt-8">
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search the book…" aria-label="Search recipes" className="h-12 w-full rounded-full border border-white/10 bg-bark px-5 text-base outline-none focus:border-ember" />
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search the book…" aria-label="Search recipes" className="h-12 w-full rounded-full border border-ink/20 bg-bark px-5 text-base text-cream outline-none placeholder:text-parchment/60 focus:border-ember" />
       </div>
       <div className="mt-4 flex flex-wrap items-center gap-2">
-        <button type="button" onClick={() => setShowFilters((s) => !s)} aria-expanded={showFilters} className="inline-flex h-11 items-center rounded-full border border-white/15 px-4 text-sm text-parchment hover:text-cream">
+        <button type="button" onClick={() => setShowFilters((s) => !s)} aria-expanded={showFilters} className="inline-flex h-11 items-center rounded-full border border-ink/20 bg-cream/85 px-4 text-sm font-medium text-ink hover:bg-cream">
           Filters {activeFilters.length > 0 ? `(${activeFilters.length})` : ""} {showFilters ? "▲" : "▼"}
         </button>
         {!showFilters && activeFilters.length > 0 && (
-          <span className="text-sm text-subtle">Showing: {activeFilters.join(" · ")}</span>
+          <span className="rounded-full bg-cream/85 px-3 py-1 text-sm font-medium text-ink">Showing: {activeFilters.join(" · ")}</span>
         )}
         {activeFilters.length > 0 && (
-          <button type="button" onClick={() => { selectProtein("all"); selectRegion("all"); setTime("all"); }} className="inline-flex h-11 items-center rounded-full px-3 text-sm text-ember hover:text-ember-hot">Clear filters</button>
+          <button type="button" onClick={() => { selectProtein("all"); selectRegion("all"); setTime("all"); }} className="inline-flex h-11 items-center rounded-full bg-cream/85 px-3 text-sm font-semibold text-[#9a4518] hover:bg-cream">Clear filters</button>
         )}
       </div>
       {showFilters && (
@@ -174,23 +174,23 @@ function RecipesInner() {
             <button key={p} onClick={() => selectProtein(p)} className={`h-11 rounded-full px-3 text-sm capitalize ${protein === p ? "bg-ember text-cream" : "bg-ash text-parchment"}`}>{p === "all" ? "All" : p === "game" ? "Wild Game" : p}</button>
           ))}<button onClick={() => router.push("/breads")} className="h-11 rounded-full px-3 text-sm capitalize bg-ash text-parchment">Breads &amp; Biscuits</button></div>
           <div className="mt-4 flex flex-wrap gap-2">
-            <button onClick={() => selectRegion("all")} className={`h-11 rounded-full px-3 text-xs ${region === "all" ? "bg-cream text-ink" : "text-subtle"}`}>Any region</button>
+            <button onClick={() => selectRegion("all")} className={`h-11 rounded-full px-3 text-xs ${region === "all" ? "bg-ink text-cream" : "bg-cream/85 text-ink"}`}>Any region</button>
             {Object.entries(regionCopy).map(([id, meta]) => (
-              <button key={id} onClick={() => selectRegion(id)} className={`h-11 rounded-full px-3 text-xs ${region === id ? "bg-cream text-ink" : "text-subtle"}`}>{meta.label}</button>
+              <button key={id} onClick={() => selectRegion(id)} className={`h-11 rounded-full px-3 text-xs ${region === id ? "bg-ink text-cream" : "bg-cream/85 text-ink"}`}>{meta.label}</button>
             ))}
           </div>
           <div className="mt-4 flex flex-wrap items-center gap-3">
             {["all", "2h", "afternoon", "all-day"].map((t) => (
-              <button key={t} onClick={() => setTime(t)} className={`h-11 rounded-full px-3 text-xs ${time === t ? "bg-cream text-ink" : "text-subtle"}`}>{t === "all" ? "Any time" : t === "2h" ? "2 hours" : t === "afternoon" ? "Afternoon" : "All day"}</button>
+              <button key={t} onClick={() => setTime(t)} className={`h-11 rounded-full px-3 text-xs ${time === t ? "bg-ink text-cream" : "bg-cream/85 text-ink"}`}>{t === "all" ? "Any time" : t === "2h" ? "2 hours" : t === "afternoon" ? "Afternoon" : "All day"}</button>
             ))}
           </div>
         </>
       )}
-      <p className="mt-6 text-sm text-subtle">
+      <p className="mt-6 inline-block rounded-full bg-cream/85 px-3 py-1 text-sm font-medium text-ink">
         {filtersActive ? (
           <>{list.length} {q.trim() ? "recipes" : "cooks"}</>
         ) : (
-          <>{cookCount} cooks here, plus {dessertCount} sweets on the <Link href="/desserts" className="font-semibold text-ember hover:text-ember-hot">Desserts</Link> page — {totalRecipes} recipes in all</>
+          <>{cookCount} cooks here, plus {dessertCount} sweets on the <Link href="/desserts" className="font-semibold text-[#9a4518] underline hover:text-ember">Desserts</Link> page — {totalRecipes} recipes in all</>
         )}
       </p>
       <div className="mt-6 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{list.map((r) => <RecipeCard key={r.slug} recipe={r} />)}</div>
