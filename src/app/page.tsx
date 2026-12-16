@@ -5,7 +5,6 @@ import CookCalculator from "@/components/CookCalculator";
 import InstallBanner from "@/components/InstallBanner";
 import RecipeCard from "@/components/RecipeCard";
 import ChristmasCountdown from "@/components/ChristmasCountdown";
-import ChristmasTree from "@/components/ChristmasTree";
 import CountdownIntroVideo from "@/components/CountdownIntroVideo";
 import SantaTestimonialVideo from "@/components/SantaTestimonialVideo";
 import CountdownDailyVideo from "@/components/CountdownDailyVideo";
@@ -103,7 +102,7 @@ export default function HomePage() {
           <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>
-      {/* Snowy Christmas backdrop: runs from the tree video through Pull up a chair to the countdown catch-up. Sticky full-screen frame so the wide banner stays focused the whole way down instead of stretching/zooming over this tall section (Kelly Dec 16). No overflow-hidden on the wrapper — that breaks sticky. */}
+      {/* Snowy Christmas backdrop: runs through Pull up a chair to the countdown catch-up. Sticky full-screen frame so the wide banner stays focused the whole way down instead of stretching/zooming over this tall section (Kelly Dec 16). No overflow-hidden on the wrapper — that breaks sticky. */}
       <div className="relative">
         <div aria-hidden className="pointer-events-none absolute inset-0">
           <div className="sticky top-0 h-[100svh] overflow-hidden">
@@ -113,7 +112,6 @@ export default function HomePage() {
           </div>
         </div>
         <div className="relative">
-        <ChristmasTree />
       <section className="relative mx-auto max-w-6xl px-4 pt-8">
         <p className="text-xs uppercase tracking-[0.22em] text-subtle">What this is</p>
         <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Pull up a chair.</h2>
