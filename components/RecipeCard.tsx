@@ -28,7 +28,7 @@ export default function RecipeCard({ recipe, large = false }: { recipe: Recipe; 
   const diff = (live.difficulty || "").toLowerCase();
   const badge = diffStyles[diff] || "bg-ash/90 text-parchment";
   return (
-    <Link href={href} className="group overflow-hidden rounded-2xl border border-white/5 bg-bark transition duration-300 hover:-translate-y-1 hover:border-ember/40 hover:shadow-[0_10px_36px_rgba(196,92,38,0.22)]">
+    <Link href={href} className="group overflow-hidden rounded-2xl border border-[#d8c9a8] bg-cream shadow-[0_6px_24px_rgba(43,32,21,0.18)] transition duration-300 hover:-translate-y-1 hover:border-ember/60 hover:shadow-[0_10px_36px_rgba(196,92,38,0.28)]">
       <div className={`relative overflow-hidden ${large ? "h-64" : "h-44"}`}>
         <Image src={img(live.image)} alt={live.title} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover transition duration-500 group-hover:scale-105" unoptimized={rawSlugs.has(live.slug)} />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/80 to-transparent" />
@@ -38,9 +38,9 @@ export default function RecipeCard({ recipe, large = false }: { recipe: Recipe; 
         ) : null}
       </div>
       <div className="p-4">
-        <h3 className="font-display text-xl text-cream group-hover:text-ember-hot">{live.title}</h3>
-        <p className="mt-2 line-clamp-2 text-sm text-parchment/80">{live.summary}</p>
-        <p className="mt-3 text-xs uppercase tracking-[0.16em] text-subtle">{formatHours(live.hours)}{live.wood ? ` \u00b7 ${live.wood}` : ""}</p>
+        <h3 className="font-display text-xl text-ink group-hover:text-ember">{live.title}</h3>
+        <p className="mt-2 line-clamp-2 text-sm text-ink/75">{live.summary}</p>
+        <p className="mt-3 text-xs uppercase tracking-[0.16em] text-[#6b5a44]">{formatHours(live.hours)}{live.wood ? ` \u00b7 ${live.wood}` : ""}</p>
       </div>
     </Link>
   );
