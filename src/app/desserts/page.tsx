@@ -59,19 +59,19 @@ export default function DessertsPage() {
       <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
         <div className="text-center">
           <Image src="/images/oliver-portrait.jpg" alt="Oliver" width={800} height={1067} className="aspect-[3/4] w-full rounded-2xl border border-white/10 object-cover" />
-          <p className="mt-2 font-display text-lg italic text-cream">Oliver</p>
+          <p className="mt-2 font-display text-lg font-semibold italic text-[#44543a]">Oliver</p>
         </div>
         <div className="text-center">
           <Image src="/images/brooklyn-portrait.jpg" alt="Brooklyn" width={800} height={1067} className="aspect-[3/4] w-full rounded-2xl border border-white/10 object-cover" />
-          <p className="mt-2 font-display text-lg italic text-cream">Brooklyn</p>
+          <p className="mt-2 font-display text-lg font-semibold italic text-[#44543a]">Brooklyn</p>
         </div>
         <div className="text-center">
           <Image src="/images/preston-portrait.jpg" alt="Preston" width={800} height={1067} className="aspect-[3/4] w-full rounded-2xl border border-white/10 object-cover" />
-          <p className="mt-2 font-display text-lg italic text-cream">Preston</p>
+          <p className="mt-2 font-display text-lg font-semibold italic text-[#44543a]">Preston</p>
         </div>
         <div className="text-center">
           <Image src="/images/finn-portrait.jpg" alt="Finn" width={800} height={1067} className="aspect-[3/4] w-full rounded-2xl border border-white/10 object-cover" />
-          <p className="mt-2 font-display text-lg italic text-cream">Finn</p>
+          <p className="mt-2 font-display text-lg font-semibold italic text-[#44543a]">Finn</p>
         </div>
       </div>
       {matches ? (
