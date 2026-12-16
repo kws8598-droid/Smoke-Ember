@@ -186,8 +186,8 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-6xl gap-4 px-4 lg:grid-cols-3">
           {quotes.map((q) => (
             <Link key={q.slug} href={`/wisdom/${q.slug}`} className="group">
-              <blockquote className="font-display text-2xl italic text-cream group-hover:text-ember">“{q.text}”</blockquote>
-              <p className="mt-2 text-xs uppercase tracking-[0.16em] text-white">Fire school</p>
+              <blockquote className="font-display text-2xl italic text-[#44543a] group-hover:text-[#33452c]">“{q.text}”</blockquote>
+              <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#44543a]">Fire school</p>
             </Link>
           ))}
         </div>
