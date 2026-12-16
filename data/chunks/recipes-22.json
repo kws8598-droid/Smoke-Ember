@@ -22313,5 +22313,102 @@
       }
     ],
     "image": "/images/ember-smoked-sweet-cinnamon-chex-mix.jpg"
+  },
+  {
+    "title": "Ember Smoked Porchetta",
+    "slug": "ember-smoked-porchetta",
+    "region": "backyard",
+    "protein": "pork",
+    "difficulty": "weekend",
+    "hours": {
+      "min": 4,
+      "max": 6
+    },
+    "servings": "6-7 lb roll, about 10-12 servings",
+    "wood": "Apple or cherry, mild",
+    "pitTemp": "250-275°F, then 475-500°F crisp finish",
+    "finish": "155-165°F center, skin blistered crisp",
+    "school": "Italian street food",
+    "summary": "Italian porchetta done the Ember way — pork belly rolled around a loin with fennel, rosemary and garlic, smoked low, then blasted hot so the skin crackles.",
+    "story": "Porchetta is Italy's rolled pork roast — belly wrapped around loin, seasoned heavy with fennel and herbs, roasted until the skin turns to crackling. It's street food there, sliced into sandwiches, and it's a showpiece anywhere. This one gets clean smoke first, then a hot finish for the skin. Written down exact so you don't have to hold it in your head, then taste and adjust it to your people.",
+    "ingredients": [
+      {
+        "group": "Meat",
+        "items": [
+          "1 skin-on pork belly, 4-5 lb, in one flat piece (ask the butcher, skin on is the whole point)",
+          "1 boneless pork loin, about 2 lb, trimmed to fit the belly width",
+          "Butcher's twine"
+        ]
+      },
+      {
+        "group": "Fennel-herb seasoning",
+        "items": [
+          "2 Tbsp fennel seed, cracked coarse",
+          "2 Tbsp fresh rosemary, chopped fine",
+          "6 cloves garlic, minced (about 2 Tbsp)",
+          "1 Tbsp coarse black pepper",
+          "1 tsp red pepper flakes",
+          "Zest of 1 lemon",
+          "1 1/2 Tbsp kosher salt",
+          "2 Tbsp olive oil"
+        ]
+      },
+      {
+        "group": "Skin",
+        "items": [
+          "1 tsp kosher salt for the skin",
+          "1 tsp baking powder, optional — helps skin blister"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Score the skin",
+        "body": "Pat belly dry. Score skin in a tight crosshatch or close parallel lines with a sharp knife or box cutter, through skin only, not deep into fat. This lets fat render and skin crisp instead of staying rubbery."
+      },
+      {
+        "title": "Season the flesh side",
+        "body": "Flip belly flesh-up. Mix fennel, rosemary, garlic, pepper, red pepper flakes, lemon zest, salt and olive oil into a paste. Rub it all over the flesh side, edge to edge. Season the loin all over with a spoonful of the paste too."
+      },
+      {
+        "title": "Roll and tie",
+        "body": "Lay loin along one edge of the belly and roll the belly tight around it, skin outside, seam down. Tie with butcher's twine every 1 inch, snug — a loose roll slices apart."
+      },
+      {
+        "title": "Dry the skin overnight",
+        "body": "Rub skin salt (and baking powder if using) over the skin. Set roll seam-down on a rack over a pan, uncovered in the fridge overnight, 12-24 hours. Dry skin is what crackles. Wet skin steams and stays chewy."
+      },
+      {
+        "title": "Smoke low",
+        "body": "Smoke at 250-275°F, apple or cherry, seam down, until center reads 155-165°F — about 3 1/2 to 5 hours for a full roll. Cold meat on the pit, clean thin smoke. The skin will look leathery at this point. That's normal, crisp comes next."
+      },
+      {
+        "title": "Blast the skin crisp",
+        "body": "Finish at 475-500°F in the oven 15-25 minutes, or on a hot grill turning often, until skin blisters and crackles all over. Watch it close the whole time — crackling goes to burnt in a minute. If one side lags, turn that side to the heat."
+      },
+      {
+        "title": "Rest and slice",
+        "body": "Rest 20-30 minutes tented loose — never wrap tight or steam softens the skin. Cut twine, slice thick with a serrated knife, sawing through crackling. Serve slices as the main, or chopped into sandwiches with greens and a squeeze of lemon."
+      }
+    ],
+    "proTips": [
+      {
+        "text": "Skin on or don't bother — skinless belly rolled up is a pork roast, not porchetta.",
+        "voice": "Pit note"
+      },
+      {
+        "text": "Overnight uncovered in the fridge is not optional. Dry skin crackles, wet skin chews.",
+        "voice": "Pit note"
+      },
+      {
+        "text": "Mild wood. Belly fat grabs smoke fast and heavy hickory turns it bitter.",
+        "voice": "Pit note"
+      },
+      {
+        "text": "Leftovers fry up in a skillet next morning and the skin crisps right back.",
+        "voice": "Pit note"
+      }
+    ],
+    "image": "/images/ember-smoked-porchetta.jpg"
   }
 ]
