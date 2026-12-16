@@ -53,9 +53,9 @@ export default function HomePage() {
               <p className="mt-3 font-display text-4xl italic leading-[1.05] text-ink sm:text-5xl">Pick how long you have.</p>
               <p className="mt-4 max-w-md text-lg text-ink/80">Smoke and Ember hands you a cook that actually fits tonight. {recipes.length} free barbecue recipes — pick one and cook it.</p>
               <div className="mt-6 flex flex-wrap items-center gap-4">
-                <Link href="/recipes" className="inline-flex h-11 items-center rounded-full bg-ember px-5 text-sm text-cream hover:bg-ember-hot">See all recipes →</Link>
+                <Link href="/recipes" className="inline-flex h-11 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-5 text-sm">See all recipes →</Link>
                 <Link href="/wisdom" className="text-sm font-semibold text-ink underline decoration-ember decoration-2 underline-offset-4">Cooking tips</Link>
-                <a href="#calculator" className="inline-flex h-11 items-center rounded-full border border-ember px-5 text-sm font-semibold text-ink hover:bg-ember/20">Cook calculator</a>
+                <a href="#calculator" className="inline-flex h-11 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-5 text-sm">Cook calculator</a>
               </div>
             </div>
             <div className="rounded-[30px] bg-ink shadow-2xl">
@@ -68,7 +68,7 @@ export default function HomePage() {
         <form action="/recipes" method="get" role="search" className="flex gap-2">
           <label htmlFor="home-search" className="sr-only">Search recipes</label>
           <input id="home-search" name="q" type="search" placeholder="Search recipes — try brisket, turkey, or cobbler" className="h-14 min-w-0 flex-1 rounded-full border-2 border-ember/50 bg-bark px-5 text-base text-cream outline-none placeholder:text-subtle focus:border-ember" />
-          <button type="submit" className="inline-flex h-14 shrink-0 items-center rounded-full bg-ember px-6 text-base font-semibold text-cream hover:bg-ember-hot">Search</button>
+          <button type="submit" className="inline-flex h-14 shrink-0 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-6 text-base">Search</button>
         </form>
         <nav aria-label="Jump to a section" className="mt-3 flex flex-wrap items-center gap-2">
           <span className="py-2 text-base font-semibold text-ink">Jump to:</span>
@@ -289,8 +289,8 @@ export default function HomePage() {
           <h2 className="mt-2 font-display text-3xl italic text-cream text-ink">Hungry for the next one?</h2>
           <p className="mx-auto mt-2 max-w-xl text-parchment/85">{recipes.length} free barbecue recipes in the book — pick another cook, or save one for later and come back to it.</p>
           <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-            <Link href="/recipes" className="inline-flex h-11 items-center rounded-full bg-ember px-5 text-sm font-semibold text-cream hover:bg-ember-hot">Browse all recipes →</Link>
-            <Link href="/saved" className="inline-flex h-11 items-center rounded-full border border-ember px-5 text-sm font-semibold text-cream hover:bg-ember/20">My saved recipes</Link>
+            <Link href="/recipes" className="inline-flex h-11 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-5 text-sm">Browse all recipes →</Link>
+            <Link href="/saved" className="inline-flex h-11 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-5 text-sm">My saved recipes</Link>
           </div>
         </div>
         </div>
