@@ -430,7 +430,7 @@ function CooksTab() {
 
       {past.length > 0 && (
         <div className="mt-8">
-          <h2 className="font-display text-2xl text-cream">Cook history</h2>
+          <h2 className="font-display text-2xl text-ink">Cook history</h2>
           <div className="mt-4 space-y-3">
             {past.map((c) => {
               const open = openId === c.id;
@@ -488,26 +488,32 @@ function CooksTab() {
 export default function CooksPage() {
   const [tab, setTab] = useState<"cooks" | "cookers">("cooks");
   return (
-    <main className="mx-auto max-w-6xl px-4 py-12">
+    <main className="relative">
+      {/* 1940s pitmaster backdrop */}
+      <div aria-hidden className="pointer-events-none fixed inset-0">
+        <Image src="/images/my-cooks-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
+        <div className="absolute inset-0 bg-cream/20" />
+      </div>
+      <div className="relative mx-auto max-w-6xl px-4 py-12">
       <BackButton fallback="/" />
       <div className="relative mb-8 h-48 overflow-hidden rounded-2xl border border-white/5 sm:h-64">
         <Image src="/images/my-cooks-header.jpg" alt="Smoker with barbecue and a cook journal" fill sizes="100vw" className="object-cover" priority />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/70 to-transparent" />
       </div>
-      <p className="text-xs uppercase tracking-[0.22em] text-subtle">This device</p>
-      <h1 className="mt-2 font-display text-5xl italic">My cooks</h1>
-      <p className="mt-3 max-w-2xl text-parchment/80">
+      <p className="text-xs font-semibold uppercase tracking-[0.22em] text-ink/70">This device</p>
+      <h1 className="mt-2 font-display text-5xl italic text-ink">My cooks</h1>
+      <p className="mt-3 max-w-2xl font-medium text-ink/80">
         Your cook notebook — timers, timestamped notes, temps, wraps, and your cooker profiles.
         Lives in the browser on this device, not the cloud.
       </p>
       <div className="mt-4 flex flex-wrap gap-2 text-sm">
-        <Link href="/temp-chart" className="rounded-full border border-white/15 px-4 py-1.5 text-parchment hover:border-ember">
+        <Link href="/temp-chart" className="rounded-full border border-ink/20 bg-cream/80 px-4 py-1.5 font-medium text-ink hover:border-ember">
           ⏱ Time estimates
         </Link>
-        <Link href="/wisdom" className="rounded-full border border-white/15 px-4 py-1.5 text-parchment hover:border-ember">
+        <Link href="/wisdom" className="rounded-full border border-ink/20 bg-cream/80 px-4 py-1.5 font-medium text-ink hover:border-ember">
           🔥 Pit tips
         </Link>
-        <Link href="/recipes" className="rounded-full border border-white/15 px-4 py-1.5 text-parchment hover:border-ember">
+        <Link href="/recipes" className="rounded-full border border-ink/20 bg-cream/80 px-4 py-1.5 font-medium text-ink hover:border-ember">
           📖 Recipes
         </Link>
       </div>
@@ -516,7 +522,7 @@ export default function CooksPage() {
           <button
             key={t}
             onClick={() => setTab(t)}
-            className={`rounded-full px-4 py-2 text-sm ${tab === t ? "bg-ember font-semibold text-ink" : "border border-white/15 text-parchment hover:border-ember"}`}
+            className={`rounded-full px-4 py-2 text-sm ${tab === t ? "bg-ember font-semibold text-ink" : "border border-ink/20 bg-cream/80 font-medium text-ink hover:border-ember"}`}
           >
             {t === "cooks" ? "Cook log" : "My cookers"}
           </button>
@@ -525,6 +531,7 @@ export default function CooksPage() {
       <div className="mt-6">{tab === "cooks" ? <CooksTab /> : <CookersTab />}</div>
       <div className="mt-10">
         <BackButton fallback="/" />
+      </div>
       </div>
     </main>
   );
