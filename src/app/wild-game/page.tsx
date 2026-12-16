@@ -50,15 +50,20 @@ export default function GamePage() {
   const total = venison.length + water.length + small.length + bigGame.length;
   return (
     <main className="relative">
+      {/* Kentucky autumn deer-season backdrop */}
+      <div aria-hidden className="pointer-events-none fixed inset-0">
+        <Image src="/images/wild-game-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
+        <div className="absolute inset-0 bg-cream/20" />
+      </div>
       <div className="relative mx-auto max-w-6xl px-4 py-12">
         <BackButton fallback="/" />
-        <p className="text-xs uppercase tracking-[0.22em] text-subtle">Wild game</p>
-        <h1 className="mt-2 font-display text-5xl italic">From the Woods to the Pit</h1>
-        <p className="mt-3 max-w-xl text-parchment/80">
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-ink/70">Wild game</p>
+        <h1 className="mt-2 font-display text-5xl italic text-ink">From the Woods to the Pit</h1>
+        <p className="mt-3 max-w-xl font-medium text-ink/80">
           The cooks that start with a hunt — deer, duck, gator, and frog legs, smoked the
           Smoke &amp; Ember way. Kelly has eaten buffalo, elk, rabbit, deer, and squirrel.
         </p>
-        <p className="mt-3 max-w-xl text-sm text-parchment/80">
+        <p className="mt-3 max-w-xl text-sm font-medium text-ink/80">
           Before you hunt, check{" "}
           <a
             href="https://fw.ky.gov/"
@@ -88,32 +93,32 @@ export default function GamePage() {
           </p>
         </div>
         <DeerForecast />
-        <p className="mt-6 text-sm text-subtle">{total} game cooks</p>
-        <h2 className="mt-8 font-display text-3xl italic">Venison</h2>
-        <p className="mt-2 max-w-xl text-parchment/80">
+        <p className="mt-6 text-sm font-semibold text-ink/70">{total} game cooks</p>
+        <h2 className="mt-8 font-display text-3xl italic text-ink">Venison</h2>
+        <p className="mt-2 max-w-xl font-medium text-ink/80">
           The backbone of this page — backstrap to snack sticks, and every deer-camp pot
           in between.
         </p>
         <div className="mt-6 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">
           {venison.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}
         </div>
-        <h2 className="mt-12 font-display text-3xl italic">Big Game</h2>
-        <p className="mt-2 max-w-xl text-parchment/80">
+        <h2 className="mt-12 font-display text-3xl italic text-ink">Big Game</h2>
+        <p className="mt-2 max-w-xl font-medium text-ink/80">
           The big ones — buffalo and elk. Lean meat, so the
           fat goes back in before it ever sees the fire.
         </p>
         <div className="mt-6 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">
           {bigGame.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}
         </div>
-        <h2 className="mt-12 font-display text-3xl italic">Water &amp; Swamp</h2>
-        <p className="mt-2 max-w-xl text-parchment/80">
+        <h2 className="mt-12 font-display text-3xl italic text-ink">Water &amp; Swamp</h2>
+        <p className="mt-2 max-w-xl font-medium text-ink/80">
           Duck off the water, gator out of the swamp, and frog legs for whoever gigs them.
         </p>
         <div className="mt-6 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">
           {water.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}
         </div>
-        <h2 className="mt-12 font-display text-3xl italic">Small Game</h2>
-        <p className="mt-2 max-w-xl text-parchment/80">
+        <h2 className="mt-12 font-display text-3xl italic text-ink">Small Game</h2>
+        <p className="mt-2 max-w-xl font-medium text-ink/80">
           Rabbit now, squirrel when its turn comes — brined, smoked, and braised
           tender, the country way.
         </p>
