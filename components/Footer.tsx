@@ -112,7 +112,7 @@ export default function Footer() {
           <Link
             key={item.href}
             href={item.href}
-            className={`flex min-h-[52px] flex-col items-center justify-center gap-0.5 text-[11px] ${isActive(path, item.href) ? "font-semibold text-[#9a4518]" : "text-ink/70"}`}
+            className={`flex min-h-[52px] flex-col items-center justify-center gap-0.5 text-[11px] ${isActive(path, item.href) ? "font-semibold text-[#55663f]" : "text-ink/70"}`}
           >
             <span aria-hidden="true">{item.icon}</span>
             <span>{item.label}</span>

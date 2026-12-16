@@ -5,8 +5,8 @@ const config: Config = {
     extend: {
       colors: {
         ink: "#1f160d",
-        ember: "#c45c26",
-        "ember-hot": "#e07a3d",
+        ember: "#6f7f5e",
+        "ember-hot": "#5f6f50",
         cream: "#f3ead8",
         parchment: "#d7cbb3",
         bark: "#2b2015",

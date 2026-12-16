@@ -221,25 +221,25 @@ export default function HomePage() {
       </section>
       <section id="breads" className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
         <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Breads &amp; biscuits</p><h2 className="mt-2 font-display text-4xl italic text-ink">Bread for the table</h2></div><Link href="/breads" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All breads →</Link></div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Breads &amp; biscuits</p><h2 className="mt-2 font-display text-4xl italic text-ink">Bread for the table</h2></div><Link href="/breads" className="text-sm font-semibold text-[#55663f] hover:text-ember">All breads →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{breadCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>
       <section id="desserts" className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
         <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Southern desserts</p><h2 className="mt-2 font-display text-4xl italic text-ink">Close the plate</h2></div><Link href="/desserts" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All desserts →</Link></div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Southern desserts</p><h2 className="mt-2 font-display text-4xl italic text-ink">Close the plate</h2></div><Link href="/desserts" className="text-sm font-semibold text-[#55663f] hover:text-ember">All desserts →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSweet.length ? extraSweet : desserts().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>
       <section id="drinks" className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
         <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Something to drink</p><h2 className="mt-2 font-display text-4xl italic text-ink">Drinks</h2></div><Link href="/drinks" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All drinks →</Link></div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Something to drink</p><h2 className="mt-2 font-display text-4xl italic text-ink">Drinks</h2></div><Link href="/drinks" className="text-sm font-semibold text-[#55663f] hover:text-ember">All drinks →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{drinks.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>
       <section id="rubs" className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
         <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">House bottles</p><h2 className="mt-2 font-display text-4xl italic text-ink">Rubs and sauces</h2></div><div className="flex gap-4"><Link href="/recipes?protein=rubs" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All rubs →</Link><Link href="/recipes?protein=sauces" className="text-sm font-semibold text-[#9a4518] hover:text-ember">All sauces →</Link></div></div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">House bottles</p><h2 className="mt-2 font-display text-4xl italic text-ink">Rubs and sauces</h2></div><div className="flex gap-4"><Link href="/recipes?protein=rubs" className="text-sm font-semibold text-[#55663f] hover:text-ember">All rubs →</Link><Link href="/recipes?protein=sauces" className="text-sm font-semibold text-[#55663f] hover:text-ember">All sauces →</Link></div></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraBottles.length ? extraBottles : pantry().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>

@@ -5,9 +5,9 @@
 :root { color-scheme: light; }
 html, body { background: #f3ead8; color: #1f160d; }
 body { font-feature-settings: "ss01" on; }
-::selection { background: #c45c26; color: #0c0907; }
+::selection { background: #6f7f5e; color: #0c0907; }
 .font-display { font-optical-sizing: auto; }
-.glow-ember { text-shadow: 0 0 22px rgba(224,122,61,.5), 0 0 70px rgba(196,92,38,.28); }
+.glow-ember { text-shadow: 0 0 22px rgba(111,127,94,.55), 0 0 70px rgba(95,111,80,.3); }
 input, button, textarea { font: inherit; }
 
 .hero-still { animation: still-in 1.2s ease both; }
@@ -37,6 +37,42 @@ input, button, textarea { font: inherit; }
 .theme-venison .bg-cream h3 { color: #1f160d; }
 .theme-venison .text-subtle { color: #c9803e; }
 .theme-venison input:focus { border-color: #ff5a00; }
+
+/* Venison keeps hunting orange everywhere (Kelly, Dec 16) even though the
+   ember color went sage site-wide: borders, hovers, focus, opacity variants,
+   and literal orange hex classes. */
+.theme-venison .border-ember { border-color: #ff5a00; }
+.theme-venison [class*="border-ember/"] { border-color: rgba(255,90,0,.45); }
+.theme-venison .bg-ember\/20 { background-color: rgba(255,90,0,.2); }
+.theme-venison .bg-ember\/30 { background-color: rgba(255,90,0,.3); }
+.theme-venison .bg-ember\/90 { background-color: rgba(255,90,0,.9); }
+.theme-venison .hover\:bg-ember\/20:hover { background-color: rgba(255,90,0,.2); }
+.theme-venison .hover\:bg-ember\/30:hover { background-color: rgba(255,90,0,.3); }
+.theme-venison .hover\:bg-ember-hot:hover { background-color: #ff7a1a; }
+.theme-venison .hover\:text-ember:hover { color: #ff8a3d; }
+.theme-venison .hover\:text-ember-hot:hover { color: #ffa25e; }
+.theme-venison .group:hover .group-hover\:text-ember { color: #ff8a3d; }
+.theme-venison .group:hover .group-hover\:text-ember-hot { color: #ffa25e; }
+.theme-venison .hover\:border-ember\/40:hover { border-color: rgba(255,90,0,.4); }
+.theme-venison .hover\:border-ember\/60:hover { border-color: rgba(255,90,0,.6); }
+.theme-venison .focus\:border-ember:focus { border-color: #ff5a00; }
+.theme-venison .decoration-ember { text-decoration-color: #ff5a00; }
+.theme-venison .bg-bark .text-ember,
+.theme-venison .page-light .text-ember { color: #ff8a3d; }
+.theme-venison a:hover { color: #ff8a3d; }
+
+/* Literal orange hex classes left in markup go sage too (Kelly, Dec 16),
+   except under the venison theme above. */
+[class*="bg-[#c45c26]"] { background-color: #6f7f5e !important; }
+[class*="text-[#c45c26]"], [class*="text-[#9a4518]"],
+[class*="text-[#e07a3d]"] { color: #55663f !important; }
+[class*="border-[#c45c26]"] { border-color: #6f7f5e !important; }
+.theme-venison [class*="bg-[#c45c26]"] { background-color: #ff5a00 !important; }
+.theme-venison [class*="text-[#c45c26]"],
+.theme-venison [class*="text-[#9a4518]"],
+.theme-venison [class*="text-[#e07a3d]"] { color: #ff8a3d !important; }
+.theme-venison [class*="border-[#c45c26]"] { border-color: #ff5a00 !important; }
+
 
 .theme-sauces {
   background-image:
@@ -117,7 +153,7 @@ input, button, textarea { font: inherit; }
 .bg-bark .text-cream, .bg-bark [class*="text-cream"] { color: #1f160d; }
 .bg-bark [class*="text-parchment"] { color: rgba(31,22,13,.85); }
 .bg-bark .text-subtle, .bg-bark [class*="placeholder:text-subtle"] { color: #57452f; }
-.bg-bark .text-ember, .bg-bark [class*="text-ember"] { color: #9a4518; }
+.bg-bark .text-ember, .bg-bark [class*="text-ember"] { color: #55663f; }
 .bg-bark .border-white\/5, .bg-bark .border-white\/10,
 .bg-bark .border-white\/15 { border-color: #b89a6a; }
 /* Nested dark sub-panels inside tan panels go light cream */
@@ -138,7 +174,7 @@ input[class*="bg-black"]::placeholder { color: #57452f; opacity: 1; }
 .keep-dark .bg-bark h1, .keep-dark .bg-bark h2, .keep-dark .bg-bark h3,
 .keep-dark .bg-bark .text-cream { color: #f3ead8; }
 .keep-dark .bg-bark [class*="text-parchment"] { color: rgba(215,203,179,.85); }
-.keep-dark .bg-bark .text-ember { color: #e07a3d; }
+.keep-dark .bg-bark .text-ember { color: #a9ba97; }
 .bg-bark .bg-ember { color: #f3ead8; }
 
 /* Homepage footer goes cream to match the light sections above it (Kelly, Dec 16).
@@ -146,7 +182,7 @@ input[class*="bg-black"]::placeholder { color: #57452f; opacity: 1; }
 .home-light { background-color: #f3ead8; color: #1f160d; margin-top: 0 !important; border-color: #b89a6a; }
 .home-light .text-subtle { color: rgba(31,22,13,.75); }
 .home-light [class*="text-cream"] { color: #1f160d; }
-.home-light a:hover { color: #9a4518; }
+.home-light a:hover { color: #55663f; }
 
 /* Light pages (Kelly, Dec 16): every page except Tips/Wisdom sits on cream/tan.
    page-light flips the old dark-theme text colors to dark-on-light. */
@@ -154,7 +190,7 @@ input[class*="bg-black"]::placeholder { color: #57452f; opacity: 1; }
 .page-light .text-cream, .page-light [class*="text-cream"] { color: #1f160d; }
 .page-light [class*="text-parchment"] { color: rgba(31,22,13,.85); }
 .page-light .text-subtle, .page-light [class*="text-subtle"] { color: #57452f; }
-.page-light .text-ember, .page-light [class*="text-ember"] { color: #9a4518; }
+.page-light .text-ember, .page-light [class*="text-ember"] { color: #55663f; }
 .page-light .text-white, .page-light [class*="text-white"] { color: #1f160d; }
 .page-light .bg-ember, .page-light [class*="bg-[#c45c26]"] { color: #f3ead8; }
 .page-light .border-white\/5, .page-light .border-white\/10,
@@ -162,6 +198,6 @@ input[class*="bg-black"]::placeholder { color: #57452f; opacity: 1; }
 .page-light .bg-ink\/60, .page-light .bg-ink\/50, .page-light .bg-black\/30,
 .page-light .bg-black\/20, .page-light .bg-white\/5 { background-color: #e9d8b4; color: #1f160d; }
 .page-light .glow-ember { text-shadow: none; }
-.page-light a:hover { color: #9a4518; }
+.page-light a:hover { color: #55663f; }
 /* Tips/Wisdom keep the dark background (Kelly, Dec 16) */
 .keep-dark { background-color: #1f160d; color: #f3ead8; }
