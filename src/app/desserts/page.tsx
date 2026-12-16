@@ -53,7 +53,7 @@ export default function DessertsPage() {
       <div className="relative mt-6 h-48 overflow-hidden rounded-2xl border border-white/10 sm:h-64">
         <Image src="/images/desserts-banner.jpg" alt="Bub and Sissy's Sweet Shop — vintage counter with pies, cakes and candy jars" fill sizes="100vw" className="object-cover" loading="lazy" />
       </div>
-      <p className="mt-4 text-center font-display text-lg italic text-[#ff8a3d]">
+      <p className="mt-4 text-center font-display text-lg font-semibold italic text-[#44543a]">
         Bub &amp; Sissy&apos;s Sweet Shop &mdash; featuring Oliver&apos;s Oreos
       </p>
       <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
