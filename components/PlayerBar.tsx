@@ -201,7 +201,7 @@ export default function PlayerBar() {
         onClick={showPlayer}
         aria-label="Show music player"
         style={{ bottom: navHeight + 12 }}
-        className="fixed right-3 z-50 inline-flex items-center rounded-full border border-ink/25 bg-[#c8a87a]/95 px-3 py-2 text-xs font-semibold text-ink shadow backdrop-blur-md print:hidden"
+        className="fixed right-3 z-50 inline-flex items-center rounded-full border border-cream/40 bg-[#5f6f50]/95 px-3 py-2 text-xs font-semibold text-cream shadow backdrop-blur-md print:hidden"
       >
         ♪ Music
       </button>
@@ -211,7 +211,7 @@ export default function PlayerBar() {
   return (
     <div ref={barRef} style={{ bottom: navHeight }} className="fixed inset-x-0 z-50 print:hidden">
       <div className={`mx-auto max-w-6xl px-4 ${picksOpen ? "" : "h-px overflow-hidden"}`}>
-        <div className="max-h-[62vh] overflow-y-auto rounded-t-2xl border border-ink/15 border-b-0 bg-[#c8a87a]">
+        <div className="max-h-[62vh] overflow-y-auto rounded-t-2xl border border-cream/25 border-b-0 bg-[#5f6f50]">
           <iframe
             key={playerKey}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -219,7 +219,7 @@ export default function PlayerBar() {
             frameBorder="0"
             height="220"
             src={`https://www.youtube.com/embed/${currentPick.id}${picksAutoplay ? `?autoplay=1${resumeStart > 5 ? `&start=${resumeStart}` : ""}` : ""}`}
-            className="w-full bg-[#c8a87a]"
+            className="w-full bg-[#5f6f50]"
             title={`${currentPick.title} — ${currentPick.artist}`}
           />
           <div className="flex max-h-44 flex-wrap gap-2 overflow-y-auto px-3 pb-3">
@@ -236,14 +236,14 @@ export default function PlayerBar() {
                 aria-label={`Play ${pick.title} by ${pick.artist}`}
                 className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs ${
                   currentPick.id === pick.id
-                    ? "border-ember bg-ember font-semibold text-cream"
-                    : "border-ink/25 text-ink hover:bg-cream/40"
+                    ? "border-[#d9c29a] bg-[#d9c29a] font-semibold text-ink"
+                    : "border-cream bg-cream text-ink hover:bg-[#d9c29a]"
                 }`}
               >
                 {pick.title} — {pick.artist}
               </button>
             ))}
-            <div className="w-full pt-2 text-xs font-semibold uppercase tracking-wide text-ink/70">🎄 Bluegrass Christmas</div>
+            <div className="w-full pt-2 text-xs font-semibold uppercase tracking-wide text-cream">🎄 Bluegrass Christmas</div>
             {CHRISTMAS_PICKS.map((pick) => (
               <button
                 key={pick.id}
@@ -257,8 +257,8 @@ export default function PlayerBar() {
                 aria-label={`Play ${pick.title} by ${pick.artist}`}
                 className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs ${
                   currentPick.id === pick.id
-                    ? "border-ember bg-ember font-semibold text-cream"
-                    : "border-ink/25 text-ink hover:bg-cream/40"
+                    ? "border-[#d9c29a] bg-[#d9c29a] font-semibold text-ink"
+                    : "border-cream bg-cream text-ink hover:bg-[#d9c29a]"
                 }`}
               >
                 {pick.title} — {pick.artist}
@@ -267,7 +267,7 @@ export default function PlayerBar() {
           </div>
         </div>
       </div>
-      <div className="border-t border-ink/15 bg-[#c8a87a]/95 backdrop-blur-md">
+      <div className="border-t border-cream/25 bg-[#5f6f50]/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center gap-2 px-3 py-2">
           <div className="flex min-w-0 flex-1 flex-nowrap items-center gap-2 overflow-x-auto">
             {showChristmas && (
@@ -275,7 +275,7 @@ export default function PlayerBar() {
                 type="button"
                 onClick={() => playStream(CHRISTMAS_STREAM)}
                 aria-label="Play or pause Christmas Classics"
-                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-ember px-3 py-1.5 text-sm font-semibold text-cream hover:bg-ember-hot"
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-[#d9c29a] px-3 py-1.5 text-sm font-semibold text-ink hover:bg-cream"
               >
                 {radioPlaying && currentStream === CHRISTMAS_STREAM ? "❚❚ Christmas Classics" : "▶ Christmas Classics"}
               </button>
@@ -287,7 +287,7 @@ export default function PlayerBar() {
                 setPicksOpen((o) => !o);
               }}
               aria-label="Show or hide the bluegrass picks playlist"
-              className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-ink/25 px-3 py-1.5 text-sm font-medium text-ink hover:bg-cream/40"
+              className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-cream bg-cream px-3 py-1.5 text-sm font-medium text-ink hover:bg-[#d9c29a]"
             >
               Bluegrass Picks {picksOpen ? "▲" : "▼"}
             </button>
@@ -309,19 +309,19 @@ export default function PlayerBar() {
                   setPicksOpen(true);
                 }}
                 aria-label={isBanjoPlaying ? "Show or hide the bluegrass Christmas playlist, music keeps playing" : `Play ${CHRISTMAS_PICKS[0].title} by ${CHRISTMAS_PICKS[0].artist}`}
-                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-ink/25 px-3 py-1.5 text-sm font-medium text-ink hover:bg-cream/40"
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-cream bg-cream px-3 py-1.5 text-sm font-medium text-ink hover:bg-[#d9c29a]"
               >
                 {isBanjoPlaying ? `🎄 Bluegrass Christmas ${picksOpen ? "▲" : "▼"}` : "🎄 Bluegrass Christmas"}
               </button>
             )}
-            <span className="hidden shrink-0 text-xs text-ink/70 md:inline">Streams from the stations — costs the site nothing.</span>
+            <span className="hidden shrink-0 text-xs text-cream md:inline">Streams from the stations — costs the site nothing.</span>
           </div>
           <button
             type="button"
             onClick={hidePlayer}
             aria-label="Hide music player"
             title="Hide music player"
-            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-ink/25 text-sm text-ink hover:bg-cream/40"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-cream bg-cream text-sm text-ink hover:bg-[#d9c29a]"
           >
             ✕
           </button>

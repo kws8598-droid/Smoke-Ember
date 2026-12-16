@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#c8a87a",
+  themeColor: "#5f6f50",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -60,7 +60,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta name="theme-color" content="#c8a87a" />
+        <meta name="theme-color" content="#5f6f50" />
         <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" /> 
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1197692196854903" crossOrigin="anonymous" /> </head>
       <body className="min-h-screen pb-20 font-sans antialiased print:pb-0">
