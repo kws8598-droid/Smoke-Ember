@@ -61,7 +61,7 @@ export default function PlayerBar() {
   // The bluegrass Christmas track is the active player while it was
   // started with autoplay, even when the picks panel is closed (the panel
   // never unmounts, so the music keeps playing). Tapping its button again
-  // stops it.
+  // only minimizes/reopens the panel — it never stops the music.
   const isBanjoPlaying = CHRISTMAS_PICKS.some((p) => p.id === currentPick.id) && picksAutoplay;
   useEffect(() => {
     // Christmas Classics is a November/December feature: it arrives with
@@ -210,7 +210,7 @@ export default function PlayerBar() {
 
   return (
     <div ref={barRef} style={{ bottom: navHeight }} className="fixed inset-x-0 z-50 print:hidden">
-      <div className={`mx-auto max-w-6xl px-4 ${picksOpen ? "" : "h-0 overflow-hidden"}`}>
+      <div className={`mx-auto max-w-6xl px-4 ${picksOpen ? "" : "h-px overflow-hidden"}`}>
         <div className="max-h-[62vh] overflow-y-auto rounded-t-2xl border border-ink/15 border-b-0 bg-[#c8a87a]">
           <iframe
             key={playerKey}
@@ -296,10 +296,10 @@ export default function PlayerBar() {
                 type="button"
                 onClick={() => {
                   if (isBanjoPlaying) {
-                    // Stop the bluegrass Christmas music: close the panel and
-                    // reload the player paused, so nothing keeps playing in the
-                    // background.
-                    stopPlayback();
+                    // Minimize (or reopen) the panel only — the music keeps
+                    // playing while Kelly goes to another page. Stopping is
+                    // the ✕ hide button, never this one.
+                    setPicksOpen((o) => !o);
                     return;
                   }
                   track("play_pick", { song: CHRISTMAS_PICKS[0].title, artist: CHRISTMAS_PICKS[0].artist });
@@ -308,10 +308,10 @@ export default function PlayerBar() {
                   setCurrentPick(CHRISTMAS_PICKS[0]);
                   setPicksOpen(true);
                 }}
-                aria-label={isBanjoPlaying ? "Stop bluegrass Christmas music" : `Play ${CHRISTMAS_PICKS[0].title} by ${CHRISTMAS_PICKS[0].artist}`}
+                aria-label={isBanjoPlaying ? "Show or hide the bluegrass Christmas playlist, music keeps playing" : `Play ${CHRISTMAS_PICKS[0].title} by ${CHRISTMAS_PICKS[0].artist}`}
                 className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-ink/25 px-3 py-1.5 text-sm font-medium text-ink hover:bg-cream/40"
               >
-                {isBanjoPlaying ? "❚❚ Bluegrass Christmas" : "🎄 Bluegrass Christmas"}
+                {isBanjoPlaying ? `🎄 Bluegrass Christmas ${picksOpen ? "▲" : "▼"}` : "🎄 Bluegrass Christmas"}
               </button>
             )}
             <span className="hidden shrink-0 text-xs text-ink/70 md:inline">Streams from the stations — costs the site nothing.</span>
