@@ -20,7 +20,7 @@ export default function BackButton({ fallback = "/" }: { fallback?: string }) {
         }
         router.push(fallback);
       }}
-      className="inline-flex items-center rounded-full bg-black/50 px-4 py-2 text-sm font-semibold text-cream hover:bg-black/70"
+      className="inline-flex items-center rounded-full border border-ink/25 bg-cream px-4 py-2 text-sm font-semibold text-ink hover:bg-[#e8d5ae]"
     >
       ← Back
     </button>

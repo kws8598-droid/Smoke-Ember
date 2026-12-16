@@ -107,12 +107,12 @@ export default function Footer() {
           <a href="https://www.facebook.com/profile.php?id=61596493118758" target="_blank" rel="noopener noreferrer" className="hover:text-cream">Facebook</a>
         </div>
       </div>
-      <nav aria-label="Main navigation" className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-6 border-t border-white/10 bg-ink/95 pb-[max(.35rem,env(safe-area-inset-bottom))] pt-2 backdrop-blur-md md:hidden">
+      <nav aria-label="Main navigation" className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-6 border-t border-ink/15 bg-[#c8a87a]/95 pb-[max(.35rem,env(safe-area-inset-bottom))] pt-2 backdrop-blur-md md:hidden">
         {nav.map((item) => (
           <Link
             key={item.href}
             href={item.href}
-            className={`flex min-h-[52px] flex-col items-center justify-center gap-0.5 text-[11px] ${isActive(path, item.href) ? "text-ember-hot" : "text-subtle"}`}
+            className={`flex min-h-[52px] flex-col items-center justify-center gap-0.5 text-[11px] ${isActive(path, item.href) ? "font-semibold text-[#9a4518]" : "text-ink/70"}`}
           >
             <span aria-hidden="true">{item.icon}</span>
             <span>{item.label}</span>

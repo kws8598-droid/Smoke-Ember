@@ -41,7 +41,7 @@ export default function ShareButton({ title, text, url }: Props) {
     <button
       type="button"
       onClick={onShare}
-      className="shrink-0 rounded-full border border-ink/25 bg-cream/50 px-3 py-1.5 text-sm font-semibold text-ink hover:border-ember"
+      className="shrink-0 rounded-full border border-ink/25 bg-cream px-3 py-1.5 text-sm font-semibold text-ink hover:border-ember"
     >
       {copied ? "Copied!" : "Share"}
     </button>

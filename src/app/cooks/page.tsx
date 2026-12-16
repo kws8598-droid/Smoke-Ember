@@ -507,13 +507,13 @@ export default function CooksPage() {
         Lives in the browser on this device, not the cloud.
       </p>
       <div className="mt-4 flex flex-wrap gap-2 text-sm">
-        <Link href="/temp-chart" className="rounded-full border border-ink/20 bg-cream/80 px-4 py-1.5 font-medium text-ink hover:border-ember">
+        <Link href="/temp-chart" className="rounded-full border border-ink/20 bg-cream px-4 py-1.5 font-medium text-ink hover:border-ember">
           ⏱ Time estimates
         </Link>
-        <Link href="/wisdom" className="rounded-full border border-ink/20 bg-cream/80 px-4 py-1.5 font-medium text-ink hover:border-ember">
+        <Link href="/wisdom" className="rounded-full border border-ink/20 bg-cream px-4 py-1.5 font-medium text-ink hover:border-ember">
           🔥 Pit tips
         </Link>
-        <Link href="/recipes" className="rounded-full border border-ink/20 bg-cream/80 px-4 py-1.5 font-medium text-ink hover:border-ember">
+        <Link href="/recipes" className="rounded-full border border-ink/20 bg-cream px-4 py-1.5 font-medium text-ink hover:border-ember">
           📖 Recipes
         </Link>
       </div>
@@ -522,7 +522,7 @@ export default function CooksPage() {
           <button
             key={t}
             onClick={() => setTab(t)}
-            className={`rounded-full px-4 py-2 text-sm ${tab === t ? "bg-ember font-semibold text-ink" : "border border-ink/20 bg-cream/80 font-medium text-ink hover:border-ember"}`}
+            className={`rounded-full px-4 py-2 text-sm ${tab === t ? "bg-ember font-semibold text-ink" : "border border-ink/20 bg-cream font-medium text-ink hover:border-ember"}`}
           >
             {t === "cooks" ? "Cook log" : "My cookers"}
           </button>

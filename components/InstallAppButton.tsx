@@ -57,7 +57,7 @@ export default function InstallAppButton() {
               setShowHelp((v) => !v);
             }
           }}
-          className="rounded-full bg-cream px-4 py-1.5 text-sm font-bold text-ink hover:bg-white"
+          className="rounded-full bg-cream px-4 py-1.5 text-sm font-bold text-ink hover:bg-[#e8d5ae]"
         >
           Install App
         </button>

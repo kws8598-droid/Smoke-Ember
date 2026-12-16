@@ -5,7 +5,7 @@ import { wisdom } from "@/lib/data";
 export const metadata = { title: "Fire school" };
 export default function WisdomPage() {
   return (
-    <main className="relative">
+    <main className="keep-dark relative">
       {/* Glowing embers backdrop */}
       <div aria-hidden className="pointer-events-none fixed inset-0">
         <Image src="/images/tips-page-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />

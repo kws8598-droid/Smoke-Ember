@@ -8,7 +8,7 @@ export default function WisdomArticle({ params }: { params: { slug: string } }) 
   const w = getWisdom(params.slug);
   if (!w) notFound();
   return (
-    <main>
+    <main className="keep-dark">
       <section className="relative min-h-[40vh] overflow-hidden">
         <Image src={w.image} alt="" fill priority sizes="100vw" className="object-cover" unoptimized />
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-ink/25" />

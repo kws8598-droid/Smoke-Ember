@@ -207,7 +207,7 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-cream/20" />
         </div>
         <div className="relative mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Wild game</p><h2 className="mt-2 font-display text-4xl italic text-ink">From the woods to the pit</h2></div><Link href="/wild-game" className="rounded-full bg-cream/85 px-3 py-1 text-sm font-semibold text-ink hover:text-ember">All game →</Link></div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Wild game</p><h2 className="mt-2 font-display text-4xl italic text-ink">From the woods to the pit</h2></div><Link href="/wild-game" className="rounded-full bg-cream px-3 py-1 text-sm font-semibold text-ink hover:text-ember">All game →</Link></div>
         <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{gameCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
         </div>
       </section>

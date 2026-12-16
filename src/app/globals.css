@@ -106,3 +106,37 @@ input, button, textarea { font: inherit; }
   ol > li, ul > li { break-inside: avoid; }
 }
 
+
+/* Tan panels + cream bubbles (Kelly, Dec 16): dark bark panels go tan with
+   dark text site-wide; the Tips/Wisdom pages keep their dark background. */
+.bg-bark { background-color: #d9c29a; color: #1f160d; }
+.bg-bark\/85 { background-color: rgba(217,194,154,.92); color: #1f160d; }
+.bg-bark\/80 { background-color: #e0cba6; color: #1f160d; }
+.bg-bark\/60 { background-color: #e8d5ae; color: #1f160d; }
+.bg-bark h1, .bg-bark h2, .bg-bark h3, .bg-bark h4,
+.bg-bark .text-cream, .bg-bark [class*="text-cream"] { color: #1f160d; }
+.bg-bark [class*="text-parchment"] { color: rgba(31,22,13,.85); }
+.bg-bark .text-subtle, .bg-bark [class*="placeholder:text-subtle"] { color: #57452f; }
+.bg-bark .text-ember, .bg-bark [class*="text-ember"] { color: #9a4518; }
+.bg-bark .border-white\/5, .bg-bark .border-white\/10,
+.bg-bark .border-white\/15 { border-color: #b89a6a; }
+/* Nested dark sub-panels inside tan panels go light cream */
+.bg-bark .bg-ink\/60, .bg-bark .bg-black\/30, .bg-bark .bg-black\/20,
+.bg-bark .bg-white\/5 { background-color: #f3ead8; color: #1f160d; }
+/* Search bars and form fields: tan with dark text, cream inside tan panels */
+input[class*="bg-bark"], input[class*="bg-ink"], input[class*="bg-black"],
+textarea[class*="bg-bark"], textarea[class*="bg-ink"], textarea[class*="bg-black"],
+select[class*="bg-bark"], select[class*="bg-ink"], select[class*="bg-black"] {
+  background-color: #d9c29a; color: #1f160d; border-color: #b89a6a;
+}
+.bg-bark input[class*="bg-"], .bg-bark textarea[class*="bg-"],
+.bg-bark select[class*="bg-"] { background-color: #f3ead8; color: #1f160d; }
+input[class*="bg-bark"]::placeholder, input[class*="bg-ink"]::placeholder,
+input[class*="bg-black"]::placeholder { color: #57452f; opacity: 1; }
+/* Tips/Wisdom keep the dark background and dark panels */
+.keep-dark .bg-bark { background-color: #2b2015; color: #f3ead8; }
+.keep-dark .bg-bark h1, .keep-dark .bg-bark h2, .keep-dark .bg-bark h3,
+.keep-dark .bg-bark .text-cream { color: #f3ead8; }
+.keep-dark .bg-bark [class*="text-parchment"] { color: rgba(215,203,179,.85); }
+.keep-dark .bg-bark .text-ember { color: #e07a3d; }
+.bg-bark .bg-ember { color: #f3ead8; }
