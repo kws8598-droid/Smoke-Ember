@@ -22617,23 +22617,37 @@
   },
   "image": "/images/mamaws-green-beans-and-taters.jpg",
   "ingredients": [
-   "1 to 2 quarts Roma green beans, snapped and washed",
-   "3 yellow potatoes, cut into pieces",
-   "1 medium yellow onion, cut up",
-   "2 chicken bouillon cubes",
-   "2 teaspoons onion powder",
-   "2 teaspoons minced garlic",
-   "2 tablespoons olive oil",
-   "1 tablespoon oregano",
-   "About 2 oz salt pork or 2 strips bacon, cut into 2-inch strips",
-   "1 teaspoon salt",
-   "1/2 teaspoon crushed red pepper flakes",
-   "Water to just cover, about 4 cups"
+   {
+    "group": "The pot",
+    "items": [
+     "1 to 2 quarts Roma green beans, snapped and washed",
+     "3 yellow potatoes, cut into pieces",
+     "1 medium yellow onion, cut up",
+     "2 chicken bouillon cubes",
+     "2 teaspoons onion powder",
+     "2 teaspoons minced garlic",
+     "2 tablespoons olive oil",
+     "1 tablespoon oregano",
+     "About 2 oz salt pork or 2 strips bacon, cut into 2-inch strips",
+     "1 teaspoon salt",
+     "1/2 teaspoon crushed red pepper flakes",
+     "Water to just cover, about 4 cups"
+    ]
+   }
   ],
   "proTips": [
-   "Roma beans are flat and meaty - they hold up to a long covered simmer better than round beans.",
-   "Taste before adding more salt at the end; bouillon plus salt pork or bacon may already be enough.",
-   "Leftovers keep getting better - the beans and taters soak up that oregano broth overnight."
+   {
+    "voice": "Kitchen note",
+    "text": "Roma beans are flat and meaty - they hold up to a long covered simmer better than round beans."
+   },
+   {
+    "voice": "Kitchen note",
+    "text": "Taste before adding more salt at the end; bouillon plus salt pork or bacon may already be enough."
+   },
+   {
+    "voice": "Kitchen note",
+    "text": "Leftovers keep getting better - the beans and taters soak up that oregano broth overnight."
+   }
   ],
   "protein": "sides",
   "region": "kentucky",
