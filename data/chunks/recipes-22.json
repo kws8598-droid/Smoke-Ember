@@ -22679,5 +22679,77 @@
   "finish": "Taters fork-tender, beans tender in savory pot likker",
   "school": "Kentucky",
   "hoursLabel": "About 45 minutes to 1 hour, covered on the stove"
+ },
+ {
+  "title": "Ember Almond Joys",
+  "slug": "ember-almond-joys",
+  "region": "backyard",
+  "protein": "desserts",
+  "difficulty": "easy",
+  "hours": {
+   "max": 1,
+   "min": 1
+  },
+  "servings": "about 10 bars",
+  "wood": "Pantry",
+  "pitTemp": "None — no bake, chill to set",
+  "finish": "Chocolate set, almond on every bar — keep chilled",
+  "school": null,
+  "summary": "Soft, chewy coconut centers held together with sweetened condensed milk, frozen firm, cut into bars, topped with a whole almond on every bar, and dipped in milk chocolate — the homemade Almond Joy, no baking.",
+  "story": "Everybody knows the coconut candy bar — sweet white coconut in the middle, a whole almond on top, chocolate all the way around. This is the homemade way to get there with pantry staples: shredded coconut, sweetened condensed milk, almonds, and chocolate. The condensed milk does all the work, holding the coconut together without any cooking. Freeze the slab firm before you cut and dip, press an almond into every bar, and they come out clean.",
+  "ingredients": [
+   {
+    "group": "Coconut centers",
+    "items": [
+     "2 cups unsweetened shredded coconut",
+     "1/2 cup sweetened condensed milk",
+     "10 whole almonds, one for every bar"
+    ]
+   },
+   {
+    "group": "Chocolate coating",
+    "items": [
+     "10 oz milk chocolate, chopped or chips",
+     "1 tsp coconut oil, optional, for a smoother, shinier coating"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "body": "Stir the shredded coconut and sweetened condensed milk together in a bowl until it forms a thick, sticky mixture that holds together when you squeeze it.",
+    "title": "Mix the centers"
+   },
+   {
+    "body": "Press the mixture firmly into a parchment-lined tray or small pan, about 1 inch thick, smoothing the top. Freeze 30 minutes, until firm all the way through.",
+    "title": "Press and freeze"
+   },
+   {
+    "body": "Lift the slab out and cut it into about 10 rectangular bars. Press a whole almond into the top of every bar. Put the bars back in the freezer while the chocolate melts so they stay cold.",
+    "title": "Cut the bars"
+   },
+   {
+    "body": "Melt the chocolate with the coconut oil in the microwave in 30-second bursts, stirring in between, until smooth and pourable. Do not overheat it or it will turn thick and dull.",
+    "title": "Melt the chocolate"
+   },
+   {
+    "body": "Dip each cold bar in the chocolate, covering it fully. Lift it out with a fork, let the excess drip off, and set it on parchment paper.",
+    "title": "Dip"
+   },
+   {
+    "body": "Chill 20 to 30 minutes until the chocolate is set. Keep the bars in the fridge in an airtight container up to 1 week.",
+    "title": "Set and store"
+   }
+  ],
+  "proTips": [
+   {
+    "text": "Cold centers are the whole trick. If the bars warm up, they soften and fall apart in the warm chocolate — dip a few at a time and keep the rest in the freezer.",
+    "voice": "Sweet Shop note"
+   },
+   {
+    "voice": "Sweet Shop note",
+    "text": "Milk chocolate gives the sweeter candy-bar taste. Dark chocolate cuts the condensed milk sweetness a little if somebody wants that version."
+   }
+  ],
+  "image": "/images/ember-almond-joys.jpg"
  }
 ]
