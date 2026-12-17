@@ -22608,5 +22608,62 @@
   "finish": "Fork-tender, probes tender around 200-205\u00b0F",
   "school": "Kentucky",
   "hoursLabel": "5-6 hours, smoke first then braise"
+ },
+ {
+  "difficulty": "easy",
+  "hours": {
+   "max": 1,
+   "min": 0.75
+  },
+  "image": "/images/mamaws-green-beans-and-taters.jpg",
+  "ingredients": [
+   "1 to 2 quarts Roma green beans, snapped and washed",
+   "3 yellow potatoes, cut into pieces",
+   "1 medium yellow onion, cut up",
+   "2 chicken bouillon cubes",
+   "2 teaspoons onion powder",
+   "2 teaspoons minced garlic",
+   "2 tablespoons olive oil",
+   "1 tablespoon oregano",
+   "About 2 oz salt pork or 2 strips bacon, cut into 2-inch strips",
+   "1 teaspoon salt",
+   "1/2 teaspoon crushed red pepper flakes",
+   "Water to just cover, about 4 cups"
+  ],
+  "proTips": [
+   "Roma beans are flat and meaty - they hold up to a long covered simmer better than round beans.",
+   "Taste before adding more salt at the end; bouillon plus salt pork or bacon may already be enough.",
+   "Leftovers keep getting better - the beans and taters soak up that oregano broth overnight."
+  ],
+  "protein": "sides",
+  "region": "kentucky",
+  "servings": "6",
+  "slug": "mamaws-green-beans-and-taters",
+  "steps": [
+   {
+    "body": "Put the Roma beans, potato pieces, and onion in a heavy pot with a lid. Add the bouillon cubes, onion powder, minced garlic, olive oil, oregano, salt pork or bacon strips, salt, and crushed pepper flakes.",
+    "title": "Load the pot"
+   },
+   {
+    "body": "Pour in water to just cover everything, about 4 cups to start. Stir it once so the bouillon and seasonings get through the pot.",
+    "title": "Cover with water"
+   },
+   {
+    "body": "Bring it up to a boil, then cover and cook on medium heat till the taters are done - fork-tender, about 35 to 45 minutes. Stir now and then and add a splash of water if it cooks down too far.",
+    "title": "Cook covered"
+   },
+   {
+    "body": "Taste the broth before serving - bouillon and salt pork bring their own salt, so adjust at the end. Serve hot with the pot likker spooned over.",
+    "title": "Taste and serve"
+   }
+  ],
+  "story": "Shared by Twana Chelle, from her Mamaw. Flat Roma beans, yellow potatoes, and a savory broth with oregano and a little crushed pepper heat, cooked covered till the taters are done. The kind of pot that sat on Mamaw's stove and fed whoever walked in.",
+  "summary": "Roma flat green beans and yellow taters simmered covered with onion, chicken bouillon, oregano, garlic, and salt pork or bacon - Twana Chelle's Mamaw's pot.",
+  "title": "Mamaw's Green Beans and Taters",
+  "wood": "Stovetop",
+  "pitTemp": "Stovetop, medium heat, covered",
+  "finish": "Taters fork-tender, beans tender in savory pot likker",
+  "school": "Kentucky",
+  "hoursLabel": "About 45 minutes to 1 hour, covered on the stove"
  }
 ]
