@@ -152,25 +152,14 @@ export default function HomePage() {
           <p className="mt-3 text-lg leading-8 text-parchment">Every cook&apos;s got their own way, their own rub, their own wood, their own temp. That&apos;s what makes barbecue what it is. It ain&apos;t set in stone, it&apos;s a beginning. Take what works for you, leave what don&apos;t, and cook it your way. That&apos;s how it&apos;s supposed to be.</p>
         </blockquote>
       </section>
-      <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="What&apos;s in here">
-        <p className="text-xs uppercase tracking-[0.22em] text-subtle">What&apos;s in here</p>
-        <nav aria-label="Table of contents" className="mt-3 flex flex-wrap gap-2">
-          <Link href="/recipes" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">All recipes</Link>
-          <Link href="/friends-and-family" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Friends &amp; Family</Link>
-          <Link href="/christmas" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Christmas</Link>
-          <Link href="/wild-game" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Wild Game</Link>
-          <Link href="/recipes?protein=sides" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Sides</Link>
-          <Link href="/breads" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Breads</Link>
-          <Link href="/desserts" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Desserts</Link>
-          <Link href="/drinks" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Drinks</Link>
-          <Link href="/recipes?protein=rubs" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Rubs</Link>
-          <Link href="/recipes?protein=sauces" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Sauces</Link>
-          <a href="#calculator" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Cook calculator</a>
-          <a href="#top" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Tonight picker</a>
-          <Link href="/wisdom" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Cooking tips</Link>
-          <Link href="/cooks" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">My Cooks</Link>
-          <Link href="/competitions" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Competitions</Link>
-          <Link href="/temp-chart" className="rounded-full border border-[#b89a6a] bg-[#f3ead8] shadow-sm px-4 py-2 text-base font-semibold text-ink hover:bg-[#e9d8b4]">Temperature chart</Link>
+      <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="More in here">
+        <nav aria-label="More" className="flex flex-wrap gap-x-5 gap-y-2 text-base font-semibold">
+          <Link href="/friends-and-family" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Friends &amp; Family</Link>
+          <Link href="/drinks" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Drinks</Link>
+          <a href="#calculator" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Cook calculator</a>
+          <a href="#top" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Tonight picker</a>
+          <Link href="/competitions" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Competitions</Link>
+          <Link href="/temp-chart" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Temperature chart</Link>
         </nav>
       </section>
       <CookCalculator />
