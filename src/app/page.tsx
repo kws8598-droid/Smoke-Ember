@@ -53,13 +53,13 @@ export default function HomePage() {
       return true;
     });
   const cards = dedupe(featured.map((s) => getRecipe(s)));
-  const christmas = dedupe(christmasSlugs.map((s) => getRecipe(s))).slice(0, 39);
-  const gameCards = dedupe(gameSlugs.map((s) => getRecipe(s)));
-  const extraSides = dedupe(["cast-iron-green-beans", "mustard-potato-salad", "potlikker-collards", "memphis-bbq-spaghetti", "hush-puppies", "alabama-cheese-grits"].map((s) => getRecipe(s)));
-  const breadCards = dedupe(breadSlugs.map((s) => getRecipe(s))).slice(0, 6);
-  const extraSweet = dedupe(["banana-pudding", "texas-sheet-cake", "red-velvet-cake", "southern-pound-cake", "fried-peach-pies", "pecan-pralines"].map((s) => getRecipe(s)));
-  const drinks = dedupe(drinksSlugs.map((s) => getRecipe(s)));
-  const extraBottles = dedupe(house.map((s) => getRecipe(s)));
+  const christmas = dedupe(christmasSlugs.map((s) => getRecipe(s))).slice(0, 10);
+  const gameCards = dedupe(gameSlugs.map((s) => getRecipe(s))).slice(0, 4);
+  const extraSides = dedupe(["cast-iron-green-beans", "mustard-potato-salad", "potlikker-collards", "memphis-bbq-spaghetti", "hush-puppies", "alabama-cheese-grits"].map((s) => getRecipe(s))).slice(0, 4);
+  const breadCards = dedupe(breadSlugs.map((s) => getRecipe(s))).slice(0, 4);
+  const extraSweet = dedupe(["banana-pudding", "texas-sheet-cake", "red-velvet-cake", "southern-pound-cake", "fried-peach-pies", "pecan-pralines"].map((s) => getRecipe(s))).slice(0, 4);
+  const drinks = dedupe(drinksSlugs.map((s) => getRecipe(s))).slice(0, 6);
+  const extraBottles = dedupe(house.map((s) => getRecipe(s))).slice(0, 4);
   return (
     <main id="top" className="relative">
       {/* Weathered store-wood backdrop, like the country store wall in the header picture */}
@@ -89,6 +89,16 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+      {christmas.length > 0 && (
+        <section id="christmas" className="relative scroll-mt-40 bg-ink">
+          <div className="relative mx-auto max-w-6xl px-4 py-8">
+            <h3 className="font-display text-3xl italic text-cream">Christmas recipes</h3>
+            <p className="mt-2 max-w-xl text-parchment/85">Holiday cooks for the table — prime rib, Christmas sweets, and everything in between, all with a little smoke on it.</p>
+            <div className="mt-4 grid gap-0 md:grid-cols-2">{christmas.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+            <p className="mt-4"><Link href="/christmas" className="text-sm font-semibold text-ember hover:text-ember-hot">See all Christmas recipes →</Link></p>
+          </div>
+        </section>
+      )}
         {/* Simple top (Kelly, Dec 17): search first, ten big picture tiles, Start here — so simple a child could use it. Everything else stays below. */}
         <div className="relative bg-[#f3ead8]">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
@@ -184,29 +194,8 @@ export default function HomePage() {
       </section>
       <CookCalculator />
       <InstallBanner />
-      {christmas.length > 0 && (
-        <section id="christmas" className="relative scroll-mt-40">
-          <div className="relative mx-auto max-w-6xl px-4 py-14">
-            <p className="mt-2 max-w-xl text-parchment/85">Holiday cooks for the table — prime rib, Christmas sweets, and everything in between, all with a little smoke on it.</p>
-            <div className="mt-4 grid gap-0 md:grid-cols-2">{christmas.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
-            <p className="mt-4"><Link href="/christmas" className="text-sm font-semibold text-ember hover:text-ember-hot">All Christmas cooks →</Link></p>
-          </div>
-        </section>
-      )}
         <CountdownIntroVideo />
         <SantaTestimonialVideo />
-        <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown catch-up">
-          <Link href="/christmas-countdown" className="group block overflow-hidden rounded-2xl border border-red-400/60 bg-gradient-to-r from-red-900 via-red-700 to-red-900 px-5 pb-4 pt-3 shadow-[0_0_30px_rgba(239,68,68,0.35)] hover:border-red-300">
-            <div aria-hidden className="flex justify-between">
-              {["#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80","#fde047","#38bdf8","#f87171","#4ade80"].map((c, i) => (
-                <span key={i} className="h-2.5 w-2.5 animate-pulse rounded-full" style={{ backgroundColor: c, boxShadow: `0 0 8px 2px ${c}cc`, animationDelay: `${(i % 4) * 0.25}s` }} />
-              ))}
-            </div>
-            <p className="mt-3 text-xs uppercase tracking-[0.22em] text-red-200">Christmas Countdown — Catch up</p>
-            <p className="mt-1 font-display text-2xl italic text-white group-hover:text-yellow-200">Missed a day? Watch all the countdown videos →</p>
-            <p className="mt-1 text-sm text-red-100/90">Every day so far, newest first — tap to watch, full recipe one tap away.</p>
-          </Link>
-        </section>
         </div>
       </div>
 
