@@ -22,6 +22,26 @@ const christmasSlugs = ["ember-prime-rib-roast", "ember-cherry-dr-pepper-double-
 const gameSlugs = ["smoked-venison-backstrap", "bacon-wrapped-venison-bites", "smoked-alligator-tail", "smoked-duck", "smoked-venison-jerky", "deer-camp-sweet-heat-chili"];
 const breadSlugs = ["ember-parker-house-rolls", "ember-sweet-potato-rolls", "ember-classic-yeast-dinner-rolls", "ember-potato-rolls", "ember-honey-butter-rolls", "ember-buttermilk-biscuits", "ember-cathead-biscuits", "skillet-cornbread", "hush-puppies"];
 
+
+const simpleTiles = [
+  { label: "Recipes", href: "/recipes", image: "/images/brisket.jpg" },
+  { label: "Christmas", href: "/christmas", image: "/images/ember-honey-baked-ham.jpg" },
+  { label: "Desserts", href: "/desserts", image: "/images/black-forest-cheesecake.jpg" },
+  { label: "Wild Game", href: "/wild-game", image: "/images/jacobs-deer-roast.jpg" },
+  { label: "Breads", href: "/breads", image: "/images/ember-buttermilk-biscuits.jpg" },
+  { label: "Sides", href: "/recipes?protein=sides", image: "/images/mac-cheese.jpg" },
+  { label: "Rubs", href: "/recipes?protein=rubs", image: "/images/ember-house-rub.jpg" },
+  { label: "Sauces", href: "/recipes?protein=sauces", image: "/images/kc-sauce.jpg" },
+  { label: "Tips", href: "/wisdom", image: "/images/ember-pulled-pork.jpg" },
+  { label: "My Cooks", href: "/cooks", image: "/images/cherry-dr-pepper-turkey.jpg" },
+];
+const startHere = [
+  { title: "Ember Pulled Pork", note: "The classic", href: "/recipes/ember-pulled-pork", image: "/images/ember-pulled-pork.jpg" },
+  { title: "Central Texas Brisket", note: "Salt, pepper, post oak", href: "/recipes/central-texas-brisket", image: "/images/brisket.jpg" },
+  { title: "Cherry Dr Pepper Turkey", note: "Kelly's signature", href: "/recipes/cherry-dr-pepper-turkey", image: "/images/cherry-dr-pepper-turkey.jpg" },
+  { title: "Cherry Dr Pepper Ham", note: "Christmas ready", href: "/recipes/ember-cherry-dr-pepper-double-smoked-ham", image: "/images/ember-cherry-dr-pepper-double-smoked-ham.jpg" },
+];
+
 export default function HomePage() {
   const cards = featured.map((s) => getRecipe(s)).filter(Boolean);
   const extraSides = ["cast-iron-green-beans", "mustard-potato-salad", "potlikker-collards", "memphis-bbq-spaghetti", "hush-puppies", "alabama-cheese-grits"].map((s) => getRecipe(s)).filter(Boolean);
@@ -46,6 +66,44 @@ export default function HomePage() {
           <h1 className="sr-only">Smoke and Ember — free barbecue recipes</h1>
           <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">&ldquo;For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo; — Luke 2:11</p>
         </div>
+        {/* Simple top (Kelly, Dec 17): search first, ten big picture tiles, Start here — so simple a child could use it. Everything else stays below. */}
+        <div className="relative bg-[#f3ead8]">
+          <div className="relative mx-auto max-w-6xl px-4 py-6">
+            <h2 className="text-center font-display text-4xl font-bold text-ink sm:text-5xl">Smoke and Ember</h2>
+            <p className="mt-2 text-center text-lg text-[#55663f]">Pull up a chair. {recipes.length} recipes, free.</p>
+            <form action="/recipes" method="get" role="search" className="mt-5 flex gap-2">
+              <label htmlFor="home-search" className="sr-only">Search recipes</label>
+              <input id="home-search" name="q" type="search" placeholder="Search ribs, ham, beans…" className="h-14 min-w-0 flex-1 rounded-2xl border-2 border-[#d8c9a8] bg-white px-5 text-lg text-ink outline-none placeholder:text-ink/50 focus:border-[#6f7f5e]" />
+              <button type="submit" className="inline-flex h-14 shrink-0 items-center rounded-2xl border border-[#44543a] bg-[#5f6f50] px-5 text-lg font-semibold text-[#f3ead8] shadow-sm hover:bg-[#44543a]">Search</button>
+            </form>
+            <nav aria-label="Main sections" className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+              {simpleTiles.map((t) => (
+                <Link key={t.label} href={t.href} className="relative flex h-24 items-center justify-center overflow-hidden rounded-2xl shadow-sm sm:h-28">
+                  <Image src={t.image} alt="" fill sizes="(max-width: 640px) 50vw, 320px" className="object-cover" />
+                  <span aria-hidden className="absolute inset-0 bg-ink/45" />
+                  <span className="relative px-2 text-center text-2xl font-extrabold text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.9)]">{t.label}</span>
+                </Link>
+              ))}
+            </nav>
+            <h3 className="mt-7 font-display text-3xl font-bold text-ink">Start here</h3>
+            <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-4">
+              {startHere.map((r) => (
+                <Link key={r.href} href={r.href} className="overflow-hidden rounded-2xl border border-[#d8c9a8] bg-white shadow-sm">
+                  <span className="relative block aspect-[3/2]">
+                    <Image src={r.image} alt={r.title} fill sizes="(max-width: 640px) 50vw, 320px" className="object-cover" />
+                  </span>
+                  <span className="block p-3">
+                    <span className="block text-base font-bold leading-snug text-ink sm:text-lg">{r.title}</span>
+                    <span className="mt-1 block text-sm text-[#55663f]">{r.note}</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+            <div className="mt-7 rounded-3xl bg-ink px-2 py-4">
+              <CountdownDailyVideo />
+            </div>
+          </div>
+        </div>
         <div className="relative bg-cream">
           <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 py-8 md:grid-cols-2">
             <div>
@@ -63,26 +121,6 @@ export default function HomePage() {
             </div>
           </div>
         </div>
-      </section>
-      <section className="relative mx-auto max-w-6xl px-4 pt-6">
-        <form action="/recipes" method="get" role="search" className="flex gap-2">
-          <label htmlFor="home-search" className="sr-only">Search recipes</label>
-          <input id="home-search" name="q" type="search" placeholder="Search recipes — try brisket, turkey, or cobbler" className="h-14 min-w-0 flex-1 rounded-full border-2 border-ember/50 bg-bark px-5 text-base text-cream outline-none placeholder:text-subtle focus:border-ember" />
-          <button type="submit" className="inline-flex h-14 shrink-0 items-center rounded-full border border-[#44543a] bg-[#5f6f50] font-semibold text-[#f3ead8] shadow-sm hover:bg-[#44543a] px-6 text-base">Search</button>
-        </form>
-        <nav aria-label="Jump to a section" className="mt-3 flex flex-wrap items-center gap-2">
-          <span className="py-2 text-base font-semibold text-ink">Jump to:</span>
-          <Link href="/christmas" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Christmas</Link>
-          <Link href="/friends-and-family" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Friends &amp; Family</Link>
-          <Link href="/wild-game" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Wild Game</Link>
-          <Link href="/recipes?protein=sides" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Sides</Link>
-          <Link href="/breads" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Breads</Link>
-          <Link href="/desserts" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Desserts</Link>
-          <Link href="/drinks" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Drinks</Link>
-          <Link href="/recipes?protein=rubs" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Rubs</Link>
-          <Link href="/recipes?protein=sauces" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Sauces</Link>
-          <a href="#calculator" className="rounded-full border border-[#5a6a4c] bg-[#6f7f5e] shadow-sm px-4 py-2 text-base font-semibold text-cream hover:bg-[#5f6f50]">Calculator</a>
-        </nav>
       </section>
       <section className="relative overflow-hidden py-4">
         <div aria-hidden className="pointer-events-none absolute inset-0">
@@ -151,7 +189,6 @@ export default function HomePage() {
       )}
         <CountdownIntroVideo />
         <SantaTestimonialVideo />
-        <CountdownDailyVideo />
         <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown catch-up">
           <Link href="/christmas-countdown" className="group block overflow-hidden rounded-2xl border border-red-400/60 bg-gradient-to-r from-red-900 via-red-700 to-red-900 px-5 pb-4 pt-3 shadow-[0_0_30px_rgba(239,68,68,0.35)] hover:border-red-300">
             <div aria-hidden className="flex justify-between">
