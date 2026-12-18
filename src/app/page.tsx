@@ -43,14 +43,23 @@ const startHere = [
 ];
 
 export default function HomePage() {
-  const cards = featured.map((s) => getRecipe(s)).filter(Boolean);
-  const extraSides = ["cast-iron-green-beans", "mustard-potato-salad", "potlikker-collards", "memphis-bbq-spaghetti", "hush-puppies", "alabama-cheese-grits"].map((s) => getRecipe(s)).filter(Boolean);
-  const extraSweet = ["banana-pudding", "texas-sheet-cake", "red-velvet-cake", "southern-pound-cake", "fried-peach-pies", "pecan-pralines"].map((s) => getRecipe(s)).filter(Boolean);
-  const extraBottles = house.map((s) => getRecipe(s)).filter(Boolean);
-  const christmas = christmasSlugs.map((s) => getRecipe(s)).filter(Boolean).slice(0, 39);
-  const drinks = drinksSlugs.map((s) => getRecipe(s)).filter(Boolean);
-  const gameCards = gameSlugs.map((s) => getRecipe(s)).filter(Boolean);
-  const breadCards = breadSlugs.map((s) => getRecipe(s)).filter(Boolean).slice(0, 6);
+  // No doubled cards (Kelly, Dec 17): a recipe shows once on the homepage,
+  // first section wins — Start Here copies stay, later repeats drop out.
+  const seenSlugs = new Set(["ember-pulled-pork", "central-texas-brisket", "cherry-dr-pepper-turkey", "ember-cherry-dr-pepper-double-smoked-ham"]);
+  const dedupe = <T extends { slug: string }>(list: (T | undefined | null)[]): T[] =>
+    list.filter((r): r is T => {
+      if (!r || seenSlugs.has(r.slug)) return false;
+      seenSlugs.add(r.slug);
+      return true;
+    });
+  const cards = dedupe(featured.map((s) => getRecipe(s)));
+  const christmas = dedupe(christmasSlugs.map((s) => getRecipe(s))).slice(0, 39);
+  const gameCards = dedupe(gameSlugs.map((s) => getRecipe(s)));
+  const extraSides = dedupe(["cast-iron-green-beans", "mustard-potato-salad", "potlikker-collards", "memphis-bbq-spaghetti", "hush-puppies", "alabama-cheese-grits"].map((s) => getRecipe(s)));
+  const breadCards = dedupe(breadSlugs.map((s) => getRecipe(s))).slice(0, 6);
+  const extraSweet = dedupe(["banana-pudding", "texas-sheet-cake", "red-velvet-cake", "southern-pound-cake", "fried-peach-pies", "pecan-pralines"].map((s) => getRecipe(s)));
+  const drinks = dedupe(drinksSlugs.map((s) => getRecipe(s)));
+  const extraBottles = dedupe(house.map((s) => getRecipe(s)));
   return (
     <main id="top" className="relative">
       {/* Weathered store-wood backdrop, like the country store wall in the header picture */}
@@ -72,8 +81,11 @@ export default function HomePage() {
             <p className="text-xs uppercase tracking-[0.22em] text-ember">December at the pit</p>
             <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">A Smoke-Ember Christmas</h2>
             <ChristmasCountdown />
-            <div className="mt-4 rounded-3xl bg-ink px-2 py-4">
+            <div className="mt-4 rounded-3xl border border-ember/40 bg-ink px-2 py-4">
               <CountdownDailyVideo />
+              <p className="mt-4 text-center">
+                <Link href="/christmas-countdown" className="inline-flex h-11 items-center rounded-full border border-ember/60 px-5 text-base font-semibold text-cream hover:bg-ember/20">Watch all the countdown videos →</Link>
+              </p>
             </div>
           </div>
         </div>
