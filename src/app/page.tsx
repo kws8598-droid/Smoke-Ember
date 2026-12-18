@@ -30,6 +30,7 @@ const simpleTiles = [
   { label: "Wild Game", href: "/wild-game", image: "/images/jacobs-deer-roast.jpg" },
   { label: "Breads", href: "/breads", image: "/images/ember-buttermilk-biscuits.jpg" },
   { label: "Sides", href: "/recipes?protein=sides", image: "/images/mac-cheese.jpg" },
+  { label: "Appetizers", href: "/appetizers", image: "/images/ember-redneck-egg-rolls.jpg" },
   { label: "Rubs", href: "/recipes?protein=rubs", image: "/images/ember-house-rub.jpg" },
   { label: "Sauces", href: "/recipes?protein=sauces", image: "/images/kc-sauce.jpg" },
   { label: "Tips", href: "/wisdom", image: "/images/ember-pulled-pork.jpg" },
