@@ -76,7 +76,7 @@ export default function HomePage() {
           <h1 className="sr-only">Smoke and Ember — free barbecue recipes</h1>
           <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">&ldquo;For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo; — Luke 2:11</p>
         </div>
-        {/* Christmas countdown under the manger (Kelly, Dec 17): timer + daily video before search/tiles. */}
+        {/* Christmas countdown under the manger (Kelly, Dec 17): timer + daily video, then search/tiles, then Christmas recipes (Kelly, Dec 17 night). */}
         <div className="relative bg-ink">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
             <p className="text-xs uppercase tracking-[0.22em] text-ember">December at the pit</p>
@@ -90,16 +90,6 @@ export default function HomePage() {
             </div>
           </div>
         </div>
-      {christmas.length > 0 && (
-        <section id="christmas" className="relative scroll-mt-40 bg-ink">
-          <div className="relative mx-auto max-w-6xl px-4 py-8">
-            <h3 className="font-display text-3xl italic text-cream">Christmas recipes</h3>
-            <p className="mt-2 max-w-xl text-parchment/85">Holiday cooks for the table — prime rib, Christmas sweets, and everything in between, all with a little smoke on it.</p>
-            <div className="mt-4 grid gap-0 md:grid-cols-2">{christmas.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
-            <p className="mt-4"><Link href="/christmas" className="text-sm font-semibold text-ember hover:text-ember-hot">See all Christmas recipes →</Link></p>
-          </div>
-        </section>
-      )}
         {/* Simple top (Kelly, Dec 17): search first, ten big picture tiles, Start here — so simple a child could use it. Everything else stays below. */}
         <div className="relative bg-[#f3ead8]">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
@@ -119,7 +109,21 @@ export default function HomePage() {
                 </Link>
               ))}
             </nav>
-            <h3 className="mt-7 font-display text-3xl font-bold text-ink">Start here</h3>
+          </div>
+        </div>
+      {christmas.length > 0 && (
+        <section id="christmas" className="relative scroll-mt-40 bg-ink">
+          <div className="relative mx-auto max-w-6xl px-4 py-8">
+            <h3 className="font-display text-3xl italic text-cream">Christmas recipes</h3>
+            <p className="mt-2 max-w-xl text-parchment/85">Holiday cooks for the table — prime rib, Christmas sweets, and everything in between, all with a little smoke on it.</p>
+            <div className="mt-4 grid gap-0 md:grid-cols-2">{christmas.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+            <p className="mt-4"><Link href="/christmas" className="text-sm font-semibold text-ember hover:text-ember-hot">See all Christmas recipes →</Link></p>
+          </div>
+        </section>
+      )}
+        <div className="relative bg-[#f3ead8]">
+          <div className="relative mx-auto max-w-6xl px-4 py-6">
+            <h3 className="font-display text-3xl font-bold text-ink">Start here</h3>
             <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-4">
               {startHere.map((r) => (
                 <Link key={r.href} href={r.href} className="overflow-hidden rounded-2xl border border-[#d8c9a8] bg-white shadow-sm">
