@@ -32,6 +32,7 @@ const bitesSlugs = [
   "smoked-deviled-eggs",
   "smoked-barbecue-meatballs",
   "ember-redneck-egg-rolls",
+  "ember-smoked-oysters-rockefeller",
 ];
 
 const shareSlugs = [
