@@ -95,6 +95,7 @@ export default function HomePage() {
           <div className="relative mx-auto max-w-6xl px-4 py-6">
             <h2 className="text-center font-display text-4xl font-bold text-ink sm:text-5xl">Smoke and Ember</h2>
             <p className="mt-2 text-center text-lg text-[#55663f]">Pull up a chair. {recipes.length} recipes, free.</p>
+            <p className="mt-1 text-center text-base italic text-[#55663f]">Not everything here starts on the smoker — but you can smoke anything.</p>
             <form action="/recipes" method="get" role="search" className="mt-5 flex gap-2">
               <label htmlFor="home-search" className="sr-only">Search recipes</label>
               <input id="home-search" name="q" type="search" placeholder="Search ribs, ham, beans…" className="h-14 min-w-0 flex-1 rounded-2xl border-2 border-[#d8c9a8] bg-white px-5 text-lg text-ink outline-none placeholder:text-ink/50 focus:border-[#6f7f5e]" />
