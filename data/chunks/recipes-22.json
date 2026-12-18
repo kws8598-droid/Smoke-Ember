@@ -22844,5 +22844,80 @@
    }
   ],
   "image": "/images/ember-smoked-oysters-rockefeller.jpg"
+ },
+ {
+  "title": "Ember Italian Milk Cake",
+  "slug": "ember-italian-milk-cake",
+  "region": "backyard",
+  "protein": "desserts",
+  "difficulty": "easy",
+  "hours": {
+   "max": 5,
+   "min": 4
+  },
+  "servings": "8 slices",
+  "wood": "Pantry",
+  "pitTemp": "Oven 340°F",
+  "finish": "Chilled at least 3 hours, dusted with powdered sugar",
+  "school": null,
+  "summary": "The Italian Lattaiolo — a crustless milk cake with barely any flour, lemon peel and vanilla in the milk, beaten egg whites folded through, baked soft like custard and served cold under powdered sugar.",
+  "story": "In Italy this one is called a Lattaiolo, a milk cake, and it is about as simple as a cake gets: a whole quart of milk, four eggs, and just enough flour to hold it together. The lemon peel goes in the milk while it heats, so the whole cake carries a gentle lemon taste without any juice. It bakes up soft and pale like a custard, and the fridge does the finishing — give it its three hours cold and it slices clean. Written down exact to start; taste it and sweeten it to your family's liking.",
+  "ingredients": [
+   {
+    "group": "Cake",
+    "items": [
+     "4 1/4 cups whole milk (1 liter)",
+     "Peel of 1/2 lemon, in wide strips",
+     "4 eggs, separated",
+     "3/4 cup sugar",
+     "1 Tbsp vanilla extract",
+     "1/3 cup all-purpose flour (50 g)"
+    ]
+   },
+   {
+    "group": "To finish",
+    "items": [
+     "Powdered sugar, for dusting",
+     "Butter and parchment paper, for the pan"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "body": "Put the milk and lemon peel in a pot and bring it to a boil. Take it off the heat and let it cool down. Fish the lemon peel out before you use the milk.",
+    "title": "Heat the milk"
+   },
+   {
+    "body": "Beat the egg yolks with the sugar and vanilla until pale and the sugar is dissolved. Stir in the flour until smooth.",
+    "title": "Beat the yolks"
+   },
+   {
+    "body": "Pour the cooled milk into the yolk mixture, stirring as you go, until it is all one thin batter.",
+    "title": "Add the milk"
+   },
+   {
+    "body": "Beat the egg whites to soft peaks. Fold them through the batter gently with a spatula, keeping as much air in as you can.",
+    "title": "Fold in the whites"
+   },
+   {
+    "body": "Pour the batter into a buttered, parchment-lined 8-inch round deep pan. Bake at 340°F for 45 minutes, until set. The top stays pale — that is right for this cake.",
+    "title": "Bake"
+   },
+   {
+    "body": "Let the cake cool to room temperature, then refrigerate at least 3 hours. Dust with powdered sugar right before serving and slice it cold.",
+    "title": "Chill and serve"
+   }
+  ],
+  "proTips": [
+   {
+    "text": "Do not rush the chill. Warm, this cake is soft like pudding; cold, it firms up and slices like a cake.",
+    "voice": "Sweet Shop note"
+   },
+   {
+    "text": "Peel the lemon in wide strips with as little white pith as you can — the pith is where the bitterness lives.",
+    "voice": "Sweet Shop note"
+   }
+  ],
+  "image": "/images/ember-italian-milk-cake.jpg"
  }
 ]
