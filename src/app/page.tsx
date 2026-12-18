@@ -66,6 +66,17 @@ export default function HomePage() {
           <h1 className="sr-only">Smoke and Ember — free barbecue recipes</h1>
           <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">&ldquo;For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo; — Luke 2:11</p>
         </div>
+        {/* Christmas countdown under the manger (Kelly, Dec 17): timer + daily video before search/tiles. */}
+        <div className="relative bg-ink">
+          <div className="relative mx-auto max-w-6xl px-4 py-6">
+            <p className="text-xs uppercase tracking-[0.22em] text-ember">December at the pit</p>
+            <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">A Smoke-Ember Christmas</h2>
+            <ChristmasCountdown />
+            <div className="mt-4 rounded-3xl bg-ink px-2 py-4">
+              <CountdownDailyVideo />
+            </div>
+          </div>
+        </div>
         {/* Simple top (Kelly, Dec 17): search first, ten big picture tiles, Start here — so simple a child could use it. Everything else stays below. */}
         <div className="relative bg-[#f3ead8]">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
@@ -98,9 +109,6 @@ export default function HomePage() {
                   </span>
                 </Link>
               ))}
-            </div>
-            <div className="mt-7 rounded-3xl bg-ink px-2 py-4">
-              <CountdownDailyVideo />
             </div>
           </div>
         </div>
@@ -167,10 +175,7 @@ export default function HomePage() {
       {christmas.length > 0 && (
         <section id="christmas" className="relative scroll-mt-40">
           <div className="relative mx-auto max-w-6xl px-4 py-14">
-            <p className="text-xs uppercase tracking-[0.22em] text-ember">December at the pit</p>
-            <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">A Smoke-Ember Christmas</h2>
             <p className="mt-2 max-w-xl text-parchment/85">Holiday cooks for the table — prime rib, Christmas sweets, and everything in between, all with a little smoke on it.</p>
-            <ChristmasCountdown />
             <div className="mt-4 grid gap-0 md:grid-cols-2">{christmas.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
             <p className="mt-4"><Link href="/christmas" className="text-sm font-semibold text-ember hover:text-ember-hot">All Christmas cooks →</Link></p>
           </div>
