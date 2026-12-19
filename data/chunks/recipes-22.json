@@ -18700,7 +18700,7 @@
       },
       {
         "title": "Stir till peanut butter",
-        "body": "Turn the heat to medium-high and stir with a long sturdy wooden spoon for about 10 minutes. When the candy turns the color of peanut butter, it's done — that's about 285–290°F; hard crack is 300°F if you want to go that high. Trust the color more than the number."
+        "body": "Keep it at a steady medium heat — melt the butter and sugar together slow first, then stir slow with a long sturdy wooden spoon, scraping the bottom, for about 10 minutes. Don't crank the heat: a sudden heat jump can split the toffee and leave butter pooling on top. When the candy turns the color of peanut butter, it's done — that's about 285–290°F; hard crack is 300°F if you want to go that high. Trust the color more than the number."
       },
       {
         "title": "Pour it out",
@@ -18716,10 +18716,26 @@
       }
     ],
     "proTips": [
-      "The peanut-butter color test works — set a jar of peanut butter next to the stove and cook till the candy matches it. No peanut butter goes IN the recipe.",
-      "Sugar on the edge of the pot is the enemy — it crystallizes the whole batch. Pour the sugar into the center of the melted butter. A damp pastry brush on the edges, or covering the pot for a minute at the boil to steam the edges clean, fixes it.",
-      "A heavy pot and constant stirring are what keep the butter from separating. Thin pots have hot spots.",
-      "Do NOT double the batch — make single batches."
+      {
+        "voice": "Kelly",
+        "text": "The peanut-butter color test works — set a jar of peanut butter next to the stove and cook till the candy matches it. No peanut butter goes IN the recipe."
+      },
+      {
+        "voice": "Kelly",
+        "text": "Sugar on the edge of the pot is the enemy — it crystallizes the whole batch. Pour the sugar into the center of the melted butter. A damp pastry brush on the edges, or covering the pot for a minute at the boil to steam the edges clean, fixes it."
+      },
+      {
+        "voice": "Kelly",
+        "text": "A heavy pot and steady medium heat are what keep the butter from separating. Thin pots have hot spots, and a sudden heat jump can split it."
+      },
+      {
+        "voice": "Kelly",
+        "text": "Do NOT double the batch — make single batches."
+      },
+      {
+        "voice": "Kelly",
+        "text": "Rescue if it splits: if butter starts pooling in the pot, pull it off the heat and whisk in 1 tablespoon of very hot water — careful, it'll hiss and spit. That can pull it back together glossy. Then back on low-medium and cook it back up to 285–290°F. Once it's poured, it can't be saved that way — blot the surface butter off with a paper towel instead."
+      }
     ],
     "image": "/images/ember-english-toffee.jpg",
     "finish": "Cool 1–2 hours until the chocolate sets, then break into pieces.",
