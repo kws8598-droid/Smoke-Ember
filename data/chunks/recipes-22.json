@@ -23113,15 +23113,15 @@
     "protein": "fish",
     "difficulty": "medium",
     "hours": {
-      "min": 1.25,
-      "max": 1.5
+      "min": 1.5,
+      "max": 2
     },
     "servings": "4 as appetizer, 2 as a meal",
-    "wood": "Oak or cherry",
-    "pitTemp": "450-500°F grill",
+    "wood": "Cherry or pecan for smoke, oak or cherry for char",
+    "pitTemp": "225°F light smoke, then 450-500°F grill",
     "finish": "Charred crispy tentacle tips, lemon and parsley over the top",
-    "summary": "Octopus simmered tender first, then charred hot over oak or cherry with olive oil, garlic, and smoked paprika. Lemon and parsley to finish, crusty bread to sop it up.",
-    "story": "Saw grilled octopus done Mediterranean style and had to try it our way. You don't know where you get octopus in Kentucky, but you can — frozen at the grocery or ordered at the seafood counter, and frozen actually helps tenderize it. The secret is the simmer first: tender in the pot, then char on the grill. Skip the simmer and it's rubber.",
+    "summary": "Octopus simmered tender first, light-smoked at 225°F over cherry or pecan, then charred hot with olive oil, garlic, and smoked paprika. Lemon and parsley to finish, crusty bread to sop it up.",
+    "story": "Saw grilled octopus done Mediterranean style and had to try it our way. You don't know where you get octopus in Kentucky, but you can — frozen at the grocery or ordered at the seafood counter, and frozen actually helps tenderize it. Kelly had Japanese smoked octopus once and it was the bomb, so this one gets a light smoke too. The order is the secret: simmer tender in the pot, light smoke, then char on the grill. Skip the simmer and it's rubber.",
     "ingredients": [
       {
         "group": "Octopus",
@@ -23157,6 +23157,10 @@
         "body": "Drain, cool 15 minutes, then pat dry real good. Wet octopus won't char."
       },
       {
+        "title": "Light smoke",
+        "body": "Smoke at 225°F over cherry or pecan, 20-30 minutes, just a light kiss of smoke like that Japanese smoked octopus. You're not cooking it through here, just laying smoke on it before the char."
+      },
+      {
         "title": "Season",
         "body": "Toss with the olive oil, garlic, smoked paprika, salt, and black pepper till coated all over."
       },
@@ -23173,6 +23177,10 @@
       {
         "voice": "Kelly",
         "text": "Don't skip the simmer or it's rubber. Tender in the pot, char on the grill."
+      },
+      {
+        "voice": "Kelly",
+        "text": "Light smoke only, 20-30 minutes at 225°F over cherry or pecan. Japanese smoked octopus was the bomb — that's the flavor we're chasing, not a heavy smoke."
       },
       {
         "voice": "Kelly",
