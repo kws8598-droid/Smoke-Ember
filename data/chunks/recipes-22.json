@@ -23105,5 +23105,88 @@
       }
     ],
     "image": "/images/ember-garlic-herb-beef-tenderloin.jpg"
+  },
+  {
+    "title": "Ember Grilled Octopus, Mediterranean Style",
+    "slug": "ember-grilled-octopus",
+    "region": "backyard",
+    "protein": "fish",
+    "difficulty": "medium",
+    "hours": {
+      "min": 1.25,
+      "max": 1.5
+    },
+    "servings": "4 as appetizer, 2 as a meal",
+    "wood": "Oak or cherry",
+    "pitTemp": "450-500°F grill",
+    "finish": "Charred crispy tentacle tips, lemon and parsley over the top",
+    "summary": "Octopus simmered tender first, then charred hot over oak or cherry with olive oil, garlic, and smoked paprika. Lemon and parsley to finish, crusty bread to sop it up.",
+    "story": "Saw grilled octopus done Mediterranean style and had to try it our way. You don't know where you get octopus in Kentucky, but you can — frozen at the grocery or ordered at the seafood counter, and frozen actually helps tenderize it. The secret is the simmer first: tender in the pot, then char on the grill. Skip the simmer and it's rubber.",
+    "ingredients": [
+      {
+        "group": "Octopus",
+        "items": [
+          "2-3 lb whole octopus, cleaned, frozen and thawed is fine",
+          "1 lemon, halved",
+          "2 bay leaves",
+          "1 Tbsp black peppercorns",
+          "Water to cover"
+        ]
+      },
+      {
+        "group": "Finish",
+        "items": [
+          "1/4 cup olive oil",
+          "2 cloves garlic, minced fine",
+          "1 tsp smoked paprika (pimentón if you have it)",
+          "1/2 tsp kosher salt",
+          "1/4 tsp black pepper",
+          "1 Tbsp lemon juice, plus wedges to serve",
+          "2 Tbsp chopped parsley or oregano",
+          "Crusty bread, for serving"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Simmer first",
+        "body": "Put the octopus in a big pot, cover with water, squeeze in the lemon halves and drop them in with the bay leaves and peppercorns. Bare simmer, not a hard boil, 45-60 minutes, till a knife slides into the thickest tentacle easy. That's the secret."
+      },
+      {
+        "title": "Drain and dry",
+        "body": "Drain, cool 15 minutes, then pat dry real good. Wet octopus won't char."
+      },
+      {
+        "title": "Season",
+        "body": "Toss with the olive oil, garlic, smoked paprika, salt, and black pepper till coated all over."
+      },
+      {
+        "title": "Grill hot",
+        "body": "Grill at 450-500°F over oak or cherry, 3-4 minutes a side, till the edges char and crisp and the tentacle tips curl. Char is flavor, don't be shy."
+      },
+      {
+        "title": "Finish and serve",
+        "body": "Off the grill, spoon lemon juice and parsley over the top with an extra drizzle of olive oil. Serve on a board with lemon wedges and crusty bread to sop it up."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Kelly",
+        "text": "Don't skip the simmer or it's rubber. Tender in the pot, char on the grill."
+      },
+      {
+        "voice": "Kelly",
+        "text": "Frozen is your friend — freezing helps tenderize octopus before you ever cook it."
+      },
+      {
+        "voice": "Kelly",
+        "text": "Pat it dry real good after the simmer or it steams instead of charring."
+      },
+      {
+        "voice": "Kelly",
+        "text": "Char is flavor, but watch the garlic — burnt garlic turns bitter fast at this heat."
+      }
+    ],
+    "image": "/images/ember-grilled-octopus.jpg"
   }
 ]
