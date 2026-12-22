@@ -4,6 +4,8 @@ import TonightPicker from "@/components/TonightPicker";
 import CookCalculator from "@/components/CookCalculator";
 import InstallBanner from "@/components/InstallBanner";
 import RecipeCard from "@/components/RecipeCard";
+import TonightPick from "@/components/TonightPick";
+import { HomeSearch, TrackedLink } from "@/components/Tracked";
 import ChristmasCountdown from "@/components/ChristmasCountdown";
 import CountdownIntroVideo from "@/components/CountdownIntroVideo";
 import SantaTestimonialVideo from "@/components/SantaTestimonialVideo";
@@ -85,7 +87,7 @@ export default function HomePage() {
             <div className="mt-4 rounded-3xl border border-ember/40 bg-ink px-2 py-4">
               <CountdownDailyVideo />
               <p className="mt-4 text-center">
-                <Link href="/christmas-countdown" className="inline-flex h-11 items-center rounded-full border border-ember/60 px-5 text-base font-semibold text-cream hover:bg-ember/20">Watch all the countdown videos →</Link>
+                <TrackedLink target="countdown_videos" href="/christmas-countdown" className="inline-flex h-11 items-center rounded-full border border-ember/60 px-5 text-base font-semibold text-cream hover:bg-ember/20">Watch all the countdown videos →</TrackedLink>
               </p>
             </div>
           </div>
@@ -96,20 +98,17 @@ export default function HomePage() {
             <h2 className="text-center font-display text-4xl font-bold text-ink sm:text-5xl">Smoke and Ember</h2>
             <p className="mt-2 text-center text-lg text-[#55663f]">Pull up a chair. {recipes.length} recipes, free.</p>
             <p className="mt-1 text-center text-base italic text-[#55663f]">Not everything here starts on the smoker — but you can smoke anything.</p>
-            <form action="/recipes" method="get" role="search" className="mt-5 flex gap-2">
-              <label htmlFor="home-search" className="sr-only">Search recipes</label>
-              <input id="home-search" name="q" type="search" placeholder="Search ribs, ham, beans…" className="h-14 min-w-0 flex-1 rounded-2xl border-2 border-[#d8c9a8] bg-white px-5 text-lg text-ink outline-none placeholder:text-ink/50 focus:border-[#6f7f5e]" />
-              <button type="submit" className="inline-flex h-14 shrink-0 items-center rounded-2xl border border-[#44543a] bg-[#5f6f50] px-5 text-lg font-semibold text-[#f3ead8] shadow-sm hover:bg-[#44543a]">Search</button>
-            </form>
+            <HomeSearch />
             <nav aria-label="Main sections" className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
               {simpleTiles.map((t) => (
-                <Link key={t.label} href={t.href} className="relative flex h-24 items-center justify-center overflow-hidden rounded-2xl shadow-sm sm:h-28">
+                <TrackedLink key={t.label} target={`tile_${t.label.toLowerCase().replace(/\s+/g, "_")}`} href={t.href} className="relative flex h-24 items-center justify-center overflow-hidden rounded-2xl shadow-sm sm:h-28">
                   <Image src={t.image} alt="" fill sizes="(max-width: 640px) 50vw, 320px" className="object-cover" />
                   <span aria-hidden className="absolute inset-0 bg-ink/45" />
                   <span className="relative px-2 text-center text-2xl font-extrabold text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.9)]">{t.label}</span>
-                </Link>
+                </TrackedLink>
               ))}
             </nav>
+            <TonightPick />
           </div>
         </div>
       {christmas.length > 0 && (
@@ -117,18 +116,18 @@ export default function HomePage() {
           <div className="relative mx-auto max-w-6xl px-4 py-8">
             <h3 className="font-display text-3xl italic text-cream">Christmas recipes</h3>
             <p className="mt-2 max-w-xl text-parchment/85">Holiday cooks for the table — prime rib, Christmas sweets, and everything in between, all with a little smoke on it.</p>
-            <div className="mt-4 grid gap-0 md:grid-cols-2">{christmas.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
-            <p className="mt-4"><Link href="/christmas" className="text-sm font-semibold text-ember hover:text-ember-hot">See all Christmas recipes →</Link></p>
+            <div className="mt-4 grid gap-0 md:grid-cols-2">{christmas.map((r) => r && <RecipeCard key={r.slug} recipe={r} section="christmas" />)}</div>
+            <p className="mt-4"><TrackedLink target="christmas_see_all" href="/christmas" className="text-sm font-semibold text-ember hover:text-ember-hot">See all Christmas recipes →</TrackedLink></p>
           </div>
         </section>
       )}
         <div className="relative bg-[#f3ead8]">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
             <h3 className="font-display text-3xl font-bold text-ink">Start here</h3>
-            <p className="mt-2"><Link href="/calculator" className="inline-flex h-11 items-center rounded-full border border-[#5a6a4c] bg-[#6f7f5e] px-5 text-sm font-semibold text-cream shadow-sm hover:bg-[#5f6f50]">Cook-Time Calculator — when to light the fire →</Link></p>
+            <p className="mt-2"><TrackedLink target="calculator" href="/calculator" className="inline-flex h-11 items-center rounded-full border border-[#5a6a4c] bg-[#6f7f5e] px-5 text-sm font-semibold text-cream shadow-sm hover:bg-[#5f6f50]">Cook-Time Calculator — when to light the fire →</TrackedLink></p>
             <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-4">
               {startHere.map((r) => (
-                <Link key={r.href} href={r.href} className="overflow-hidden rounded-2xl border border-[#d8c9a8] bg-white shadow-sm">
+                <TrackedLink key={r.href} target="start_here" href={r.href} className="overflow-hidden rounded-2xl border border-[#d8c9a8] bg-white shadow-sm">
                   <span className="relative block aspect-[3/2]">
                     <Image src={r.image} alt={r.title} fill sizes="(max-width: 640px) 50vw, 320px" className="object-cover" />
                   </span>
@@ -136,7 +135,7 @@ export default function HomePage() {
                     <span className="block text-base font-bold leading-snug text-ink sm:text-lg">{r.title}</span>
                     <span className="mt-1 block text-sm text-[#55663f]">{r.note}</span>
                   </span>
-                </Link>
+                </TrackedLink>
               ))}
             </div>
           </div>
@@ -148,9 +147,9 @@ export default function HomePage() {
               <p className="mt-3 font-display text-4xl italic leading-[1.05] text-ink sm:text-5xl">Pick how long you have.</p>
               <p className="mt-4 max-w-md text-lg text-ink/80">Smoke and Ember hands you a cook that actually fits tonight. {recipes.length} free barbecue recipes — pick one and cook it.</p>
               <div className="mt-6 flex flex-wrap items-center gap-4">
-                <Link href="/recipes" className="inline-flex h-11 items-center rounded-full border border-[#5a6a4c] bg-[#6f7f5e] font-semibold text-cream shadow-sm hover:bg-[#5f6f50] px-5 text-sm">See all recipes →</Link>
-                <Link href="/wisdom" className="text-sm font-semibold text-ink underline decoration-ember decoration-2 underline-offset-4">Cooking tips</Link>
-                <a href="#calculator" className="inline-flex h-11 items-center rounded-full border border-[#5a6a4c] bg-[#6f7f5e] font-semibold text-cream shadow-sm hover:bg-[#5f6f50] px-5 text-sm">Cook calculator</a>
+                <TrackedLink target="see_all_recipes" href="/recipes" className="inline-flex h-11 items-center rounded-full border border-[#5a6a4c] bg-[#6f7f5e] font-semibold text-cream shadow-sm hover:bg-[#5f6f50] px-5 text-sm">See all recipes →</TrackedLink>
+                <TrackedLink target="cooking_tips" href="/wisdom" className="text-sm font-semibold text-ink underline decoration-ember decoration-2 underline-offset-4">Cooking tips</TrackedLink>
+                <TrackedLink target="cook_calculator" href="#calculator" className="inline-flex h-11 items-center rounded-full border border-[#5a6a4c] bg-[#6f7f5e] font-semibold text-cream shadow-sm hover:bg-[#5f6f50] px-5 text-sm">Cook calculator</TrackedLink>
               </div>
             </div>
             <div className="rounded-[30px] bg-ink shadow-2xl">
@@ -167,7 +166,7 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-6xl px-4">
           <p className="text-xs uppercase tracking-[0.22em] text-ink/70">The cook that sorts you out</p>
           <h2 className="mt-2 font-display text-4xl italic text-ink">Featured pits</h2>
-          <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+          <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} section="featured" />)}</div>
         </div>
       </section>
       {/* Snowy Christmas backdrop: runs through Pull up a chair to the countdown catch-up. Sticky full-screen frame so the wide banner stays focused the whole way down instead of stretching/zooming over this tall section (Kelly Dec 16). No overflow-hidden on the wrapper — that breaks sticky. */}
@@ -191,12 +190,12 @@ export default function HomePage() {
       </section>
       <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="More in here">
         <nav aria-label="More" className="flex flex-wrap gap-x-5 gap-y-2 text-base font-semibold">
-          <Link href="/friends-and-family" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Friends &amp; Family</Link>
-          <Link href="/drinks" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Drinks</Link>
-          <a href="#calculator" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Cook calculator</a>
-          <a href="#top" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Tonight picker</a>
-          <Link href="/competitions" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Competitions</Link>
-          <Link href="/temp-chart" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Temperature chart</Link>
+          <TrackedLink target="more_friends_family" href="/friends-and-family" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Friends &amp; Family</TrackedLink>
+          <TrackedLink target="more_drinks" href="/drinks" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Drinks</TrackedLink>
+          <TrackedLink target="more_cook_calculator" href="#calculator" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Cook calculator</TrackedLink>
+          <TrackedLink target="more_tonight_picker" href="#top" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Tonight picker</TrackedLink>
+          <TrackedLink target="more_competitions" href="/competitions" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Competitions</TrackedLink>
+          <TrackedLink target="more_temp_chart" href="/temp-chart" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Temperature chart</TrackedLink>
         </nav>
       </section>
       <CookCalculator />
@@ -237,8 +236,8 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-cream/20" />
         </div>
         <div className="relative mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Wild game</p><h2 className="mt-2 font-display text-4xl italic text-ink">From the woods to the pit</h2></div><Link href="/wild-game" className="rounded-full bg-cream px-3 py-1 text-sm font-semibold text-ink hover:text-ember">All game →</Link></div>
-        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{gameCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Wild game</p><h2 className="mt-2 font-display text-4xl italic text-ink">From the woods to the pit</h2></div><TrackedLink target="all_game" href="/wild-game" className="rounded-full bg-cream px-3 py-1 text-sm font-semibold text-ink hover:text-ember">All game →</TrackedLink></div>
+        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{gameCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} section="wild_game" />)}</div>
         </div>
       </section>
       <section id="sides" className="relative scroll-mt-40 overflow-hidden py-6 text-ink">
@@ -247,32 +246,32 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-cream/20" />
         </div>
         <div className="relative mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div className="rounded-2xl bg-cream/85 px-4 py-3"><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Pitmaster sides</p><h2 className="mt-2 font-display text-4xl italic text-ink">The plate around the meat</h2></div><Link href="/recipes?protein=sides" className="rounded-full bg-cream px-3 py-1 text-sm font-semibold text-ink hover:text-ember">All sides →</Link></div>
-        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSides.length ? extraSides : sides().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        <div className="flex items-end justify-between gap-4"><div className="rounded-2xl bg-cream/85 px-4 py-3"><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Pitmaster sides</p><h2 className="mt-2 font-display text-4xl italic text-ink">The plate around the meat</h2></div><TrackedLink target="all_sides" href="/recipes?protein=sides" className="rounded-full bg-cream px-3 py-1 text-sm font-semibold text-ink hover:text-ember">All sides →</TrackedLink></div>
+        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSides.length ? extraSides : sides().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} section="sides" />)}</div>
         </div>
       </section>
       <section id="breads" className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
         <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Breads &amp; biscuits</p><h2 className="mt-2 font-display text-4xl italic text-ink">Bread for the table</h2></div><Link href="/breads" className="text-sm font-semibold text-[#55663f] hover:text-ember">All breads →</Link></div>
-        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{breadCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Breads &amp; biscuits</p><h2 className="mt-2 font-display text-4xl italic text-ink">Bread for the table</h2></div><TrackedLink target="all_breads" href="/breads" className="text-sm font-semibold text-[#55663f] hover:text-ember">All breads →</TrackedLink></div>
+        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{breadCards.map((r) => r && <RecipeCard key={r.slug} recipe={r} section="breads" />)}</div>
         </div>
       </section>
       <section id="desserts" className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
         <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Southern desserts</p><h2 className="mt-2 font-display text-4xl italic text-ink">Close the plate</h2></div><Link href="/desserts" className="text-sm font-semibold text-[#55663f] hover:text-ember">All desserts →</Link></div>
-        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSweet.length ? extraSweet : desserts().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Southern desserts</p><h2 className="mt-2 font-display text-4xl italic text-ink">Close the plate</h2></div><TrackedLink target="all_desserts" href="/desserts" className="text-sm font-semibold text-[#55663f] hover:text-ember">All desserts →</TrackedLink></div>
+        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraSweet.length ? extraSweet : desserts().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} section="desserts" />)}</div>
         </div>
       </section>
       <section id="drinks" className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
         <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Something to drink</p><h2 className="mt-2 font-display text-4xl italic text-ink">Drinks</h2></div><Link href="/drinks" className="text-sm font-semibold text-[#55663f] hover:text-ember">All drinks →</Link></div>
-        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{drinks.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">Something to drink</p><h2 className="mt-2 font-display text-4xl italic text-ink">Drinks</h2></div><TrackedLink target="all_drinks" href="/drinks" className="text-sm font-semibold text-[#55663f] hover:text-ember">All drinks →</TrackedLink></div>
+        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{drinks.map((r) => r && <RecipeCard key={r.slug} recipe={r} section="drinks" />)}</div>
         </div>
       </section>
       <section id="rubs" className="scroll-mt-40 bg-[#f3ead8] py-6 text-ink">
         <div className="mx-auto max-w-6xl px-4">
-        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">House bottles</p><h2 className="mt-2 font-display text-4xl italic text-ink">Rubs and sauces</h2></div><div className="flex gap-4"><Link href="/recipes?protein=rubs" className="text-sm font-semibold text-[#55663f] hover:text-ember">All rubs →</Link><Link href="/recipes?protein=sauces" className="text-sm font-semibold text-[#55663f] hover:text-ember">All sauces →</Link></div></div>
-        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraBottles.length ? extraBottles : pantry().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}</div>
+        <div className="flex items-end justify-between gap-4"><div><p className="text-xs uppercase tracking-[0.22em] text-ink/70">House bottles</p><h2 className="mt-2 font-display text-4xl italic text-ink">Rubs and sauces</h2></div><div className="flex gap-4"><TrackedLink target="all_rubs" href="/recipes?protein=rubs" className="text-sm font-semibold text-[#55663f] hover:text-ember">All rubs →</TrackedLink><TrackedLink target="all_sauces" href="/recipes?protein=sauces" className="text-sm font-semibold text-[#55663f] hover:text-ember">All sauces →</TrackedLink></div></div>
+        <div className="mt-3 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">{(extraBottles.length ? extraBottles : pantry().slice(0,6)).map((r) => r && <RecipeCard key={r.slug} recipe={r} section="rubs_sauces" />)}</div>
         </div>
       </section>
       <section className="scroll-mt-40 bg-[#e9d8b4] py-6 text-ink">
@@ -328,8 +327,8 @@ export default function HomePage() {
           <h2 className="mt-2 font-display text-3xl italic text-cream text-ink">Hungry for the next one?</h2>
           <p className="mx-auto mt-2 max-w-xl text-parchment/85">{recipes.length} free barbecue recipes in the book — pick another cook, or save one for later and come back to it.</p>
           <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-            <Link href="/recipes" className="inline-flex h-11 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-5 text-sm">Browse all recipes →</Link>
-            <Link href="/saved" className="inline-flex h-11 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-5 text-sm">My saved recipes</Link>
+            <TrackedLink target="browse_all_recipes" href="/recipes" className="inline-flex h-11 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-5 text-sm">Browse all recipes →</TrackedLink>
+            <TrackedLink target="saved_recipes" href="/saved" className="inline-flex h-11 items-center rounded-full border border-[#5f6f50] bg-[#f3ead8] font-semibold text-ink shadow-sm hover:bg-[#e9d8b4] px-5 text-sm">My saved recipes</TrackedLink>
           </div>
         </div>
         </div>

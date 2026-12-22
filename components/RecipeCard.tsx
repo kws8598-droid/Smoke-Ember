@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Recipe } from "@/lib/types";
 import { formatHours, img, regionLabel } from "@/lib/data";
 import { useLiveRecipe } from "@/components/LiveCatalog";
+import { trackClick } from "@/components/Tracked";
 
 const diffStyles: Record<string, string> = {
   easy: "bg-[#33502f]/90 text-[#c9e8c2]",
@@ -22,13 +23,13 @@ const rawSlugs = new Set([
   "kellys-stuffed-pork-loin-fatty",
 ]);
 
-export default function RecipeCard({ recipe, large = false }: { recipe: Recipe; large?: boolean }) {
+export default function RecipeCard({ recipe, large = false, section }: { recipe: Recipe; large?: boolean; section?: string }) {
   const live = useLiveRecipe(recipe);
   const href = live.protein === "desserts" ? `/desserts/${live.slug}` : `/recipes/${live.slug}`;
   const diff = (live.difficulty || "").toLowerCase();
   const badge = diffStyles[diff] || "bg-ash/90 text-parchment";
   return (
-    <Link href={href} className="group overflow-hidden rounded-2xl border border-[#d8c9a8] bg-[#f3ead8] shadow-[0_6px_24px_rgba(43,32,21,0.18)] transition duration-300 hover:-translate-y-1 hover:border-[#6f7f5e] hover:shadow-[0_10px_36px_rgba(111,127,94,0.35)]">
+    <Link href={href} onClick={() => section && trackClick(`recipe_card_${section}`, { slug: live.slug })} className="group overflow-hidden rounded-2xl border border-[#d8c9a8] bg-[#f3ead8] shadow-[0_6px_24px_rgba(43,32,21,0.18)] transition duration-300 hover:-translate-y-1 hover:border-[#6f7f5e] hover:shadow-[0_10px_36px_rgba(111,127,94,0.35)]">
       <div className={`relative overflow-hidden ${large ? "h-64" : "h-44"}`}>
         <Image src={img(live.image)} alt={live.title} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover transition duration-500 group-hover:scale-105" unoptimized={rawSlugs.has(live.slug)} />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/80 to-transparent" />

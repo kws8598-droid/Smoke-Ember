@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { trackClick } from "@/components/Tracked";
 const KEY = "ember-saved";
 export function getSaved(): string[] {
   if (typeof window === "undefined") return [];
@@ -12,6 +13,7 @@ export default function SaveButton({ slug }: { slug: string }) {
     const cur = getSaved();
     const next = cur.includes(slug) ? cur.filter((s) => s !== slug) : [...cur, slug];
     localStorage.setItem(KEY, JSON.stringify(next));
+    trackClick(on ? "unsave_click" : "save_click", { slug });
     setOn(!on);
   }
   return (

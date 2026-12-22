@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { trackClick } from "@/components/Tracked";
 
 export default function InstallBanner() {
   const [visible, setVisible] = useState(false);
@@ -27,7 +28,8 @@ export default function InstallBanner() {
 
   if (!visible) return null;
 
-  const dismiss = () => {
+  const dismiss = (silent = false) => {
+    if (!silent) trackClick("install_dismiss");
     try {
       localStorage.setItem("se-install-dismissed-at", String(Date.now()));
     } catch {}
@@ -35,12 +37,13 @@ export default function InstallBanner() {
   };
 
   const install = async () => {
+    trackClick("install_click");
     if (!deferred) return;
     deferred.prompt();
     await deferred.userChoice;
     setDeferred(null);
     setCanInstall(false);
-    dismiss();
+    dismiss(true);
   };
 
   const inFacebook = /FBAN|FBAV|FB_IAB/i.test(navigator.userAgent);
@@ -62,7 +65,7 @@ export default function InstallBanner() {
             </p>
           )}
         </div>
-        <button onClick={dismiss} aria-label="Dismiss" className="shrink-0 text-xl text-subtle hover:text-cream">
+        <button onClick={() => dismiss()} aria-label="Dismiss" className="shrink-0 text-xl text-subtle hover:text-cream">
           ×
         </button>
       </div>
