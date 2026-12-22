@@ -125,6 +125,7 @@ export default function HomePage() {
         <div className="relative bg-[#f3ead8]">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
             <h3 className="font-display text-3xl font-bold text-ink">Start here</h3>
+            <p className="mt-2"><Link href="/calculator" className="inline-flex h-11 items-center rounded-full border border-[#5a6a4c] bg-[#6f7f5e] px-5 text-sm font-semibold text-cream shadow-sm hover:bg-[#5f6f50]">Cook-Time Calculator — when to light the fire →</Link></p>
             <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-4">
               {startHere.map((r) => (
                 <Link key={r.href} href={r.href} className="overflow-hidden rounded-2xl border border-[#d8c9a8] bg-white shadow-sm">
