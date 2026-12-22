@@ -1,8 +1,8 @@
-// Christmas Countdown — today's video (Day 21, Dec 21). Smoked Leg of Lamb with Garlic, Rosemary, and Pesto.
+// Christmas Countdown — today's video (Day 22, Dec 22). Central Texas Brisket.
 // Tap-to-play only (no autoplay) so it costs nothing in bandwidth until a
 // visitor taps it. The video file is the compressed cut at
-// /images/christmas-countdown-dec21.mp4, vendored in at build time from
-// scripts/photos/christmas-countdown-dec21.mp4.b64. No download
+// /images/christmas-countdown-dec22.mp4, vendored in at build time from
+// scripts/photos/christmas-countdown-dec22.mp4.b64. No download
 // call-to-action here — a visitor on the app already has it.
 // This slot is replaced each day: the next day's run swaps this component
 // to point at the new day's video, so only the current day shows.
@@ -14,21 +14,21 @@ import Link from "next/link";
 export default function CountdownDailyVideo() {
   const [started, setStarted] = useState(false);
   return (
-    <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown, Day 21 video">
-      <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Day 21</p>
-      <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Day 21: Smoked Leg of Lamb with Garlic, Rosemary, and Pesto.</h2>
+    <section className="relative mx-auto max-w-6xl px-4 pt-6" aria-label="Christmas Countdown, Day 22 video">
+      <p className="text-xs uppercase tracking-[0.22em] text-subtle">Christmas Countdown — Day 22</p>
+      <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Day 22: Central Texas Brisket.</h2>
       <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">
-        250°F over cherry, garlic and rosemary, pulled pink at 130–135°F, pesto over the slices. Tap to watch.
+        Salt and pepper, 250–275°F over post oak, wrapped in pink paper at the stall, rested long. Tap to watch.
       </p>
       <p className="mt-3 max-w-3xl text-lg leading-8 text-parchment">
-        <Link href="/recipes/smoked-leg-of-lamb" className="font-semibold text-cream underline decoration-ember underline-offset-4 hover:text-ember">
-          Full recipe: Smoked Leg of Lamb with Garlic, Rosemary, and Pesto →
+        <Link href="/recipes/central-texas-brisket" className="font-semibold text-cream underline decoration-ember underline-offset-4 hover:text-ember">
+          Full recipe: Central Texas Brisket →
         </Link>
       </p>
       <div className="relative mx-auto mt-4 aspect-[720/1280] w-full max-w-md overflow-hidden rounded-2xl border border-ember/40">
         {started ? (
           <video
-            src="/images/christmas-countdown-dec21.mp4"
+            src="/images/christmas-countdown-dec22.mp4"
             controls
             autoPlay
             playsInline
@@ -40,11 +40,11 @@ export default function CountdownDailyVideo() {
             type="button"
             onClick={() => setStarted(true)}
             className="absolute inset-0 flex h-full w-full items-center justify-center"
-            aria-label="Play the Christmas Countdown Day 21 video"
+            aria-label="Play the Christmas Countdown Day 22 video"
           >
             <img
-              src="/images/christmas-countdown-dec21-poster.jpg"
-              alt="Santa and Mrs. Claus with the smoked leg of lamb — Christmas Countdown, Day 21"
+              src="/images/christmas-countdown-dec22-poster.jpg"
+              alt="Santa and Mrs. Claus with the Central Texas brisket — Christmas Countdown, Day 22"
               className="absolute inset-0 h-full w-full object-cover"
             />
             <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-ember text-3xl text-cream">
