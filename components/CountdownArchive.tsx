@@ -26,6 +26,13 @@ type ArchiveDay = {
 // swaps in the next day's video.
 const ARCHIVE: ArchiveDay[] = [
   {
+    day: 24,
+    title: "Smoked Turducken",
+    recipe: "/recipes/smoked-turducken",
+    video: "/images/christmas-countdown-dec24.mp4",
+    poster: "/images/christmas-countdown-dec24-poster.jpg",
+  },
+  {
     day: 23,
     title: "Ember Star-Studded Ham",
     recipe: "/recipes/ember-star-studded-ham",
