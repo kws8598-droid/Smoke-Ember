@@ -23561,5 +23561,107 @@
   "summary": "A skin-on pork picnic smoked low and slow until it pulls \u2014 scored skin, Heinz 57 binder, sweet rub, apple juice spritz, and a foil-pan wrap to finish tender.",
   "title": "Ember Smoked Pork Picnic Ham",
   "wood": "Hickory and apple"
+ },
+ {
+  "title": "Ember Toasted Coconut Pecan Cream Pie",
+  "slug": "ember-toasted-coconut-pecan-cream-pie",
+  "region": "backyard",
+  "protein": "desserts",
+  "difficulty": "easy",
+  "hours": {
+   "min": 5,
+   "max": 6
+  },
+  "servings": "One 9-inch pie, 8 slices",
+  "wood": "None \u2014 oven and fridge",
+  "pitTemp": "350\u00b0F oven for the crust, then chill",
+  "finish": "Chilled firm, whipped cream on top, toasted coconut and pecans sprinkled over",
+  "school": "Backyard",
+  "summary": "A cold, creamy coconut pie in a graham, pecan, and coconut crust \u2014 toasted coconut and pecans folded through the filling and sprinkled on top.",
+  "story": "This is the kind of pie that catches your eye on the table: white whipped cream, golden toasted coconut, and pecans all over the top. The crust gets baked just long enough to set, then the filling goes in cold and the fridge does the rest. Toast the coconut and pecans first \u2014 that golden, nutty flavor is the whole point, and raw coconut on top just ain't the same. Make it the night before and it slices clean.",
+  "ingredients": [
+   {
+    "group": "Crust",
+    "items": [
+     "1 1/2 cups graham cracker crumbs",
+     "1/3 cup finely chopped pecans",
+     "1/4 cup sweetened shredded coconut",
+     "1/4 cup packed light brown sugar",
+     "6 tablespoons unsalted butter, melted",
+     "1/4 teaspoon fine salt"
+    ]
+   },
+   {
+    "group": "Filling",
+    "items": [
+     "1 cup sweetened shredded coconut, toasted, divided",
+     "3/4 cup chopped pecans, toasted, divided",
+     "8 ounces cream cheese, softened",
+     "1/2 cup powdered sugar",
+     "1/4 cup packed light brown sugar",
+     "1 teaspoon vanilla extract",
+     "1/4 teaspoon fine salt",
+     "1 cup heavy whipping cream, cold",
+     "1/2 cup canned coconut cream, cold and well stirred (not cream of coconut)"
+    ]
+   },
+   {
+    "group": "Topping",
+    "items": [
+     "1 cup heavy whipping cream, cold",
+     "2 tablespoons powdered sugar",
+     "1/2 teaspoon vanilla extract"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Bake the crust",
+    "body": "Heat oven to 350\u00b0F. Stir the crust ingredients together and press firmly into the bottom and up the sides of a 9-inch pie plate. Bake 8 to 10 minutes, until fragrant. Cool completely."
+   },
+   {
+    "title": "Toast coconut and pecans",
+    "body": "Toast the coconut in a dry skillet over medium-low heat 3 to 5 minutes, stirring constantly, until golden. Toast the pecans 4 to 6 minutes, stirring often. Cool both. Set aside 1/4 cup coconut and 1/4 cup pecans for the top."
+   },
+   {
+    "title": "Beat the filling base",
+    "body": "Beat the cream cheese, powdered sugar, brown sugar, vanilla, and salt 2 to 3 minutes, until smooth."
+   },
+   {
+    "title": "Whip and fold",
+    "body": "In a separate cold bowl, whip 1 cup heavy cream and the coconut cream to stiff peaks. Fold into the cream-cheese mixture in 2 additions. Fold in the remaining 3/4 cup toasted coconut and 1/2 cup toasted pecans."
+   },
+   {
+    "title": "Fill and chill",
+    "body": "Spoon into the cooled crust and smooth the top. Chill at least 4 hours, or overnight for the firmest slice."
+   },
+   {
+    "title": "Top it",
+    "body": "Whip the topping cream, powdered sugar, and vanilla to medium peaks. Spread or pipe over the pie. Sprinkle with the reserved toasted coconut and pecans. Chill 30 minutes before slicing."
+   },
+   {
+    "title": "Slice and store",
+    "body": "Slice with a hot, dry knife, wiping between cuts. Store covered in the refrigerator up to 3 days."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Pit note",
+    "text": "Toast the coconut and pecans \u2014 that golden flavor is the whole point. Watch the coconut close, it goes from golden to burnt fast."
+   },
+   {
+    "voice": "Cook's honesty",
+    "text": "Canned coconut cream, not cream of coconut. Cream of coconut is sweetened syrup and will make the filling loose and too sweet."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Chill it overnight if you can. Four hours will slice, overnight slices clean."
+   },
+   {
+    "voice": "Bonus",
+    "text": "Want it sweeter, add 2 tablespoons powdered sugar to the filling. Less sweet, cut the brown sugar to 2 tablespoons. A tablespoon of bourbon in the filling or a thin caramel drizzle on each slice works too."
+   }
+  ],
+  "image": "/images/ember-toasted-coconut-pecan-cream-pie.jpg"
  }
 ]
