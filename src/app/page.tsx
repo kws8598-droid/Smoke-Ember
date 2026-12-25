@@ -6,7 +6,6 @@ import InstallBanner from "@/components/InstallBanner";
 import RecipeCard from "@/components/RecipeCard";
 import TonightPick from "@/components/TonightPick";
 import { HomeSearch, TrackedLink } from "@/components/Tracked";
-import ChristmasCountdown from "@/components/ChristmasCountdown";
 import CountdownIntroVideo from "@/components/CountdownIntroVideo";
 import SantaTestimonialVideo from "@/components/SantaTestimonialVideo";
 import CountdownDailyVideo from "@/components/CountdownDailyVideo";
@@ -78,12 +77,11 @@ export default function HomePage() {
           <h1 className="sr-only">Smoke and Ember — free barbecue recipes</h1>
           <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">&ldquo;For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo; — Luke 2:11</p>
         </div>
-        {/* Christmas countdown under the manger (Kelly, Dec 17): timer + daily video, then search/tiles, then Christmas recipes (Kelly, Dec 17 night). */}
+        {/* Christmas countdown under the manger (Kelly, Dec 17): daily video (countdown clock removed Dec 25, 2026 — counted to zero), then search/tiles, then Christmas recipes (Kelly, Dec 17 night). */}
         <div className="relative bg-ink">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
             <p className="text-xs uppercase tracking-[0.22em] text-ember">December at the pit</p>
             <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">A Smoke-Ember Christmas</h2>
-            <ChristmasCountdown />
             <div className="mt-4 rounded-3xl border border-ember/40 bg-ink px-2 py-4">
               <CountdownDailyVideo />
               <p className="mt-4 text-center">
