@@ -80,6 +80,7 @@ export default function Footer() {
             <Link href="/recipes" className="hover:text-cream">Recipes</Link>
             <Link href="/wisdom" className="hover:text-cream">Fire school</Link>
             <Link href="/guide" className="hover:text-cream">Guide</Link>
+            <Link href="/videos" className="hover:text-cream">Videos</Link>
             <Link href="/about" className="hover:text-cream">About</Link>
             <Link href="/contact" className="hover:text-cream">Contact</Link>
             <Link href="/privacy" className="hover:text-cream">Privacy</Link>
@@ -100,6 +101,7 @@ export default function Footer() {
           <VisitCounter />
         </div>
         <div className="mt-4 flex justify-center gap-4 text-sm text-subtle">
+          <Link href="/videos" className="hover:text-cream">Videos</Link>
           <Link href="/about" className="hover:text-cream">About</Link>
           <Link href="/contact" className="hover:text-cream">Contact</Link>
           <Link href="/privacy" className="hover:text-cream">Privacy</Link>
