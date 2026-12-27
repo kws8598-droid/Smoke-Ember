@@ -77,16 +77,13 @@ export default function HomePage() {
           <h1 className="sr-only">Smoke and Ember — free barbecue recipes</h1>
           <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">&ldquo;For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo; — Luke 2:11</p>
         </div>
-        {/* Christmas countdown under the manger (Kelly, Dec 17): daily video (countdown clock removed Dec 25, 2026 — counted to zero), then search/tiles, then Christmas recipes (Kelly, Dec 17 night). */}
+        {/* New Year hero under the manger (Kelly, Dec 27, 2026): Santa daily slot and countdown archive taken down, New Year commercial in the slot. Manger hero above stays. */}
         <div className="relative bg-ink">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
-            <p className="text-xs uppercase tracking-[0.22em] text-ember">December at the pit</p>
-            <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">A Smoke-Ember Christmas</h2>
+            <p className="text-xs uppercase tracking-[0.22em] text-ember">New Year at the pit</p>
+            <h2 className="mt-2 font-display text-4xl italic text-cream glow-ember">Out with the old. In with the smoke!</h2>
             <div className="mt-4 rounded-3xl border border-ember/40 bg-ink px-2 py-4">
               <CountdownDailyVideo />
-              <p className="mt-4 text-center">
-                <TrackedLink target="countdown_videos" href="/christmas-countdown" className="inline-flex h-11 items-center rounded-full border border-ember/60 px-5 text-base font-semibold text-cream hover:bg-ember/20">Watch all the countdown videos →</TrackedLink>
-              </p>
             </div>
           </div>
         </div>
