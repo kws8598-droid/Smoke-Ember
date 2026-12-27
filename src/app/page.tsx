@@ -44,6 +44,16 @@ const startHere = [
   { title: "Cherry Dr Pepper Ham", note: "Christmas ready", href: "/recipes/ember-cherry-dr-pepper-double-smoked-ham", image: "/images/ember-cherry-dr-pepper-double-smoked-ham.jpg" },
 ];
 
+// Weekend Challenge (Kelly, Dec 27, 2026): one cook a week, cook it and share
+// your results. To change next week's challenge, edit only this block.
+const weekendChallenge = {
+  week: "New Year's Week",
+  title: "Ember Smoked Ham Hock Black-Eyed Peas",
+  note: "Peas for luck on New Year's Day — simmered low with a smoked ham hock till creamy. Cornbread and greens alongside and that's the whole meal.",
+  href: "/recipes/ember-smoked-ham-hock-black-eyed-peas",
+  image: "/images/ember-smoked-ham-hock-black-eyed-peas.jpg",
+};
+
 export default function HomePage() {
   // No doubled cards (Kelly, Dec 17): a recipe shows once on the homepage,
   // first section wins — Start Here copies stay, later repeats drop out.
@@ -104,6 +114,29 @@ export default function HomePage() {
               ))}
             </nav>
             <TonightPick />
+            {/* Weekend Challenge: one clean section, one cook a week. */}
+            <section aria-label="Weekend Challenge" className="mt-6 overflow-hidden rounded-3xl border border-[#d8c9a8] bg-[#fffaf0] shadow-sm">
+              <div className="grid sm:grid-cols-2">
+                <TrackedLink target="weekend_challenge_photo" href={weekendChallenge.href} className="relative block aspect-[3/2] sm:aspect-auto sm:min-h-[280px]">
+                  <Image src={weekendChallenge.image} alt={weekendChallenge.title} fill sizes="(max-width: 640px) 100vw, 560px" className="object-cover" />
+                </TrackedLink>
+                <div className="p-5 sm:p-6">
+                  <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#55663f]">Weekend Challenge · {weekendChallenge.week}</p>
+                  <h3 className="mt-2 font-display text-3xl font-bold leading-tight text-ink">Cook this one with us</h3>
+                  <p className="mt-2 text-lg font-bold text-ink">{weekendChallenge.title}</p>
+                  <p className="mt-1 text-base leading-relaxed text-ink/75">{weekendChallenge.note}</p>
+                  <ol className="mt-4 space-y-1 text-base font-semibold text-ink">
+                    <li>1. Cook it this weekend.</li>
+                    <li>2. Snap a picture of your plate.</li>
+                    <li>3. Share it with us on Instagram or Facebook.</li>
+                  </ol>
+                  <p className="mt-4">
+                    <TrackedLink target="weekend_challenge_recipe" href={weekendChallenge.href} className="inline-flex h-12 items-center rounded-full border border-[#5a6a4c] bg-[#6f7f5e] px-6 text-base font-bold text-cream shadow-sm hover:bg-[#5f6f50]">Cook the challenge →</TrackedLink>
+                  </p>
+                  <p className="mt-3 text-sm italic text-[#55663f]">A new challenge every week — pull up a chair and come back for the next one.</p>
+                </div>
+              </div>
+            </section>
           </div>
         </div>
       {christmas.length > 0 && (
