@@ -11,6 +11,7 @@ import WakeLockButton from "@/components/WakeLockButton";
 import GroceryButton from "@/components/GroceryButton";
 import RecipeCard from "@/components/RecipeCard";
 import RecipeReviews from "@/components/RecipeReviews";
+import CookPhotos from "@/components/CookPhotos";
 import { difficultyLabel, formatHours, img, nextRecipe, regionLabel, related, serveWith } from "@/lib/data";
 import { useLiveCatalog } from "@/components/LiveCatalog";
 import type { Recipe } from "@/lib/types";
@@ -185,6 +186,7 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
           {r.videoCredit && <p className="mt-2 text-sm text-subtle">{r.videoCredit}</p>}
         </section>
       )}
+      <CookPhotos slug={r.slug} title={r.title} />
       <RecipeReviews slug={r.slug} title={r.title} />
       {more.length > 0 && (
         <section className="page-light mx-auto max-w-6xl px-4 pb-16 print:hidden">
