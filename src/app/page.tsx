@@ -6,8 +6,6 @@ import InstallBanner from "@/components/InstallBanner";
 import RecipeCard from "@/components/RecipeCard";
 import TonightPick from "@/components/TonightPick";
 import { HomeSearch, TrackedLink } from "@/components/Tracked";
-import CountdownIntroVideo from "@/components/CountdownIntroVideo";
-import SantaTestimonialVideo from "@/components/SantaTestimonialVideo";
 import CountdownDailyVideo from "@/components/CountdownDailyVideo";
 import { desserts, getRecipe, pantry, regionCopy, recipes, sides, wisdom } from "@/lib/data";
 
@@ -228,8 +226,7 @@ export default function HomePage() {
       </section>
       <CookCalculator />
       <InstallBanner />
-        <CountdownIntroVideo />
-        <SantaTestimonialVideo />
+        {/* Countdown intro + Santa testimonial moved to /videos Dec 27, 2026 (Kelly), saved for next year. */}
         </div>
       </div>
 
