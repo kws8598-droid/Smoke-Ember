@@ -91,6 +91,176 @@ export function related(recipe: Recipe, n = 3) {
   return recipes.filter((r) => r.slug !== recipe.slug && (r.region === recipe.region || r.protein === recipe.protein)).slice(0, n);
 }
 
+
+// ---- Forgiving search -------------------------------------------------
+// People type "rib", "chicken wing", "pea", "brisk", "deer", "bbq" or
+// misspell a word, and still expect to find the cook. So search matches
+// word by word (any order), allows partial words, plurals, synonyms
+// (chicken/poultry, deer/venison, gator/alligator...), ingredients and
+// protein, and small typos. Results come back ranked: title hits first,
+// then protein/ingredients, then summary/story mentions.
+const SEARCH_SYNONYMS: Record<string, string[]> = {
+  poultry: ["chicken", "turkey", "duck"],
+  deer: ["venison"], venison: ["deer"],
+  gator: ["alligator"], alligator: ["gator"],
+  hog: ["pork"], pig: ["pork"], swine: ["pork"], pork: ["hog"],
+  cow: ["beef"], beef: ["steak"],
+  butt: ["shoulder"], shoulder: ["butt", "picnic"],
+  bbq: ["barbecue", "barbeque"], barbecue: ["bbq"], barbeque: ["bbq", "barbecue"],
+  tater: ["potato"], taters: ["potato", "potatoes"], spud: ["potato"],
+  slaw: ["coleslaw"], coleslaw: ["slaw"],
+  mac: ["macaroni"], macaroni: ["mac"],
+  seafood: ["fish", "shrimp", "crab", "oyster", "catfish"],
+  seasoning: ["rub"], rub: ["seasoning"],
+  sauce: ["glaze"], glaze: ["sauce"],
+  brat: ["bratwurst", "sausage"],
+  jalapeno: ["jalapenos"], peppers: ["pepper"],
+  greens: ["collard", "turnip", "mustard"],
+  collard: ["greens"], collards: ["greens"],
+  beans: ["bean"], peas: ["pea"],
+  shrimp: ["prawn"], crab: ["crabmeat"],
+  lamb: ["mutton"], mutton: ["lamb"],
+  steak: ["beef"], burger: ["hamburger"], hamburger: ["burger"],
+  fries: ["french", "fries", "potato"],
+  spicy: ["hot", "cajun", "pepper"],
+  cajun: ["creole", "louisiana"], creole: ["cajun", "louisiana"],
+  texas: ["texan"], kansas: ["kc"], kc: ["kansas"],
+  breakfast: ["bacon", "sausage", "egg", "eggs", "biscuit", "biscuits"],
+  kid: ["kids", "children"], kids: ["kid"],
+};
+// One typed word that is really two: both parts must match (or the
+// compound itself, as in a title that says "Cornbread").
+const SEARCH_COMPOUNDS: Record<string, string[]> = {
+  blackeyed: ["black", "eyed"], blackeye: ["black", "eyed"],
+  cornbread: ["corn", "bread"],
+  hushpuppy: ["hush", "puppy"], hushpuppies: ["hush", "puppies"],
+  babyback: ["baby", "back"], hotdog: ["hot", "dog"],
+};
+const SEARCH_STOP = new Set(["the", "a", "an", "and", "with", "for", "of", "in", "on", "to", "recipe", "recipes", "ember", "smoke", "smoked", "style", "homemade"]);
+
+function searchNorm(s: string) {
+  return (s ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+}
+function searchStem(w: string) {
+  if (w.length > 4 && w.endsWith("ies")) return w.slice(0, -3) + "y";
+  if (w.length > 3 && w.endsWith("es") && !w.endsWith("ss")) return w.slice(0, -2);
+  if (w.length > 3 && w.endsWith("s") && !w.endsWith("ss")) return w.slice(0, -1);
+  return w;
+}
+function searchTokens(s: string) {
+  return searchNorm(s).split(" ").filter(Boolean);
+}
+function editDistance(a: string, b: string, cap: number) {
+  if (Math.abs(a.length - b.length) > cap) return cap + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      best = Math.min(best, cur[j]);
+    }
+    if (best > cap) return cap + 1;
+    prev = cur;
+  }
+  return prev[b.length];
+}
+// How well one query word matches one field word: 0 = no match.
+function wordMatch(q: string, w: string) {
+  if (q === "butt" && w.startsWith("butter")) return 0;
+  if (q === w) return 1;
+  if (searchStem(q) === searchStem(w)) return 0.95;
+  if (q.length >= 3 && w.startsWith(q)) return 0.8;
+  if (q.length >= 4 && w.includes(q)) return 0.55;
+  if (q.length >= 4 && q[0] === w[0]) {
+    const cap = q.length >= 7 ? 2 : 1;
+    const d = editDistance(q, w, cap);
+    if (d <= cap) return d === 1 ? 0.6 : 0.45;
+  }
+  return 0;
+}
+// Index: word -> best field weight it appears at. Title 10, slug 8,
+// protein/region 7, ingredients 5, summary 4, wood 3, story 1.5.
+const searchIndexCache = new WeakMap<Recipe, Map<string, number>>();
+function searchIndex(r: Recipe): Map<string, number> {
+  const hit = searchIndexCache.get(r);
+  if (hit) return hit;
+  const ingredientText = (r.ingredients ?? [])
+    .map((g) => (typeof g === "string" ? g : `${g.group ?? ""} ${(g.items ?? []).join(" ")}`))
+    .join(" ");
+  const fields: Array<[number, string]> = [
+    [10, r.title ?? ""],
+    [8, (r.slug ?? "").replace(/-/g, " ")],
+    [7, `${r.protein ?? ""} ${r.region ?? ""}`],
+    [5, ingredientText],
+    [4, r.summary ?? ""],
+    [3, r.wood ?? ""],
+    [1.5, r.story ?? ""],
+  ];
+  const index = new Map<string, number>();
+  for (const [weight, text] of fields) {
+    for (const w of searchTokens(text)) {
+      if ((index.get(w) ?? 0) < weight) index.set(w, weight);
+    }
+  }
+  searchIndexCache.set(r, index);
+  return index;
+}
+// Best score for one query word against a recipe. Synonym, substring and
+// typo matches only count in strong fields (title/slug/protein, plus
+// ingredients for typos) so "tater" does not drag in every recipe that
+// mentions potato in passing; exact and partial words count anywhere.
+function tokenScore(index: Map<string, number>, q: string) {
+  const variants = [q, ...(SEARCH_SYNONYMS[q] ?? []), ...(SEARCH_SYNONYMS[searchStem(q)] ?? [])];
+  let best = 0;
+  for (const [w, weight] of index) {
+    for (let v = 0; v < variants.length; v++) {
+      const m = wordMatch(variants[v], w);
+      if (m === 0) continue;
+      const isSynonym = v > 0;
+      const isFuzzyOrSubstring = m <= 0.6;
+      if (isSynonym && weight < 7) continue;
+      if (isFuzzyOrSubstring && weight < 5) continue;
+      const score = weight * m * (isSynonym ? 0.85 : 1);
+      if (score > best) best = score;
+    }
+  }
+  return best;
+}
+// Score a recipe against a query. Every query word (after dropping filler
+// like "smoked"/"recipe") must match somewhere — exactly, as a partial
+// word, as a synonym, or with a small typo — or the recipe is out.
+// Returns 0 for no match; higher is a better match.
+export function searchScore(r: Recipe, rawQ: string) {
+  let qtokens = searchTokens(rawQ).filter((t) => !SEARCH_STOP.has(t));
+  if (qtokens.length === 0) qtokens = searchTokens(rawQ);
+  if (qtokens.length === 0) return 0;
+  const index = searchIndex(r);
+  let total = 0;
+  for (const q of qtokens) {
+    let best = tokenScore(index, q);
+    const parts = SEARCH_COMPOUNDS[q];
+    if (parts) {
+      let partTotal = 0;
+      let allParts = true;
+      for (const part of parts) {
+        const ps = tokenScore(index, part);
+        if (ps === 0) { allParts = false; break; }
+        partTotal += ps;
+      }
+      if (allParts) best = Math.max(best, partTotal * 0.9);
+    }
+    if (best === 0) return 0;
+    total += best;
+  }
+  // Whole-phrase bonus, whole words only ("pea" must not bonus "Peach").
+  const phrase = ` ${searchNorm(rawQ)} `;
+  const title = ` ${searchNorm(r.title ?? "")} `;
+  if (phrase.trim() && title.includes(phrase)) total += 25;
+  if (phrase.trim() && title.startsWith(phrase)) total += 10;
+  return total;
+}
+
 export function filterRecipes(
   opts: { protein?: string; time?: string; q?: string; includeDesserts?: boolean },
   source: Recipe[] = recipes
@@ -111,12 +281,13 @@ export function filterRecipes(
   if (opts.time === "2h") list = list.filter((r) => r.hours.max <= 2.5);
   if (opts.time === "afternoon") list = list.filter((r) => r.hours.max > 2.5 && r.hours.max <= 8);
   if (opts.time === "all-day") list = list.filter((r) => r.hours.min >= 8 || r.hours.max > 8);
-  if (opts.q) {
-    const q = opts.q.toLowerCase();
-    list = list.filter((r) =>
-      (r.title ?? "").toLowerCase().includes(q) || (r.summary ?? "").toLowerCase().includes(q) || (r.story ?? "").toLowerCase().includes(q) ||
-      (r.region ?? "").includes(q) || (r.protein ?? "").includes(q) || (r.wood ?? "").toLowerCase().includes(q)
-    );
+  if (opts.q && opts.q.trim()) {
+    const q = opts.q;
+    list = list
+      .map((r) => ({ r, s: searchScore(r, q) }))
+      .filter((x) => x.s > 0)
+      .sort((a, b) => b.s - a.s || a.r.title.localeCompare(b.r.title))
+      .map((x) => x.r);
   }
   return list;
 }
@@ -127,20 +298,15 @@ export function img(path: string) {
   return path.startsWith("/") ? path : `/${path}`;
 }
 
-// Rank search results so an exact title match comes first: title starts
-// with the query, then title contains it, then everything else that
-// matched (summary, story, wood...), alphabetical inside each group.
+// Rank search results best-first using the forgiving search score:
+// title hits first, then protein/ingredients, then summary/story.
 export function rankByTitleMatch(list: Recipe[], q: string) {
-  const query = q.trim().toLowerCase();
+  const query = q.trim();
   if (!query) return list.slice().sort((a, b) => a.title.localeCompare(b.title));
-  const score = (r: Recipe) => {
-    const t = (r.title ?? "").toLowerCase();
-    if (t === query) return 4;
-    if (t.startsWith(query)) return 3;
-    if (t.includes(query)) return 2;
-    return 1;
-  };
-  return list.slice().sort((a, b) => score(b) - score(a) || a.title.localeCompare(b.title));
+  return list
+    .map((r) => ({ r, s: searchScore(r, query) }))
+    .sort((a, b) => b.s - a.s || a.r.title.localeCompare(b.r.title))
+    .map((x) => x.r);
 }
 
 // Next recipe in the book after this one (wraps back to the start).
