@@ -9,7 +9,27 @@ type CookPhoto = {
   created_at: string;
 };
 
-export default function CookPhotos({ slug, title }: { slug: string; title: string }) {
+export default function CookPhotos({
+  slug,
+  title,
+  heading = "Cooked this? Show us your plate",
+  intro,
+  emptyText = "{emptyText}",
+  addTitle = "Add your photo",
+  photoLabel = "Choose a photo of your plate",
+  thanksText = "{thanksText}",
+  embedded = false,
+}: {
+  slug: string;
+  title: string;
+  heading?: string;
+  intro?: string;
+  emptyText?: string;
+  addTitle?: string;
+  photoLabel?: string;
+  thanksText?: string;
+  embedded?: boolean;
+}) {
   const [photos, setPhotos] = useState<CookPhoto[]>([]);
   const [name, setName] = useState("");
   const [file, setFile] = useState<File | null>(null);
@@ -49,8 +69,9 @@ export default function CookPhotos({ slug, title }: { slug: string; title: strin
   }
 
   return (
-    <section className="page-light mx-auto max-w-6xl px-4 pb-16 print:hidden">
-      <h2 className="font-display text-3xl italic glow-ember">Cooked this? Show us your plate</h2>
+    <section className={embedded ? "mt-12 print:hidden" : "page-light mx-auto max-w-6xl px-4 pb-16 print:hidden"}>
+      <h2 className={embedded ? "font-display text-3xl italic text-ink" : "font-display text-3xl italic glow-ember"}>{heading}</h2>
+      {intro ? <p className={embedded ? "mt-2 max-w-xl font-medium text-ink/80" : "mt-2 text-sm text-subtle"}>{intro}</p> : null}
       {photos.length > 0 ? (
         <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-3">
           {photos.map((p) => (
@@ -71,12 +92,12 @@ export default function CookPhotos({ slug, title }: { slug: string; title: strin
         </div>
       ) : (
         <p className="mt-2 text-sm text-subtle">
-          No plates yet — be the first to show us how yours turned out.
+          {emptyText}
         </p>
       )}
 
       <div className="mt-8 rounded-2xl border border-white/10 bg-bark p-5">
-        <h3 className="text-lg text-cream">Add your photo</h3>
+        <h3 className="text-lg text-cream">{addTitle}</h3>
         <input
           value={name}
           onChange={(e) => setName(e.target.value)}
@@ -89,7 +110,7 @@ export default function CookPhotos({ slug, title }: { slug: string; title: strin
           type="file"
           accept="image/jpeg,image/png,image/webp"
           onChange={(e) => setFile(e.target.files?.[0] ?? null)}
-          aria-label="Choose a photo of your plate"
+          aria-label={photoLabel}
           className="mt-3 w-full rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-cream file:mr-3 file:rounded-full file:border-0 file:bg-ember file:px-4 file:py-2 file:font-semibold file:text-ink"
         />
         <button
@@ -103,7 +124,7 @@ export default function CookPhotos({ slug, title }: { slug: string; title: strin
         <p className="mt-3 text-sm text-subtle">Photos show here after approval. No spam, no junk.</p>
         {status === "sent" && (
           <p className="mt-2 text-sm text-parchment/90">
-            Thanks! Your plate will show here once it's approved.
+            {thanksText}
           </p>
         )}
         {status === "error" && (
