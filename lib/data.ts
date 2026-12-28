@@ -213,7 +213,9 @@ function searchIndex(r: Recipe): Map<string, number> {
 function tokenScore(index: Map<string, number>, q: string) {
   const variants = [q, ...(SEARCH_SYNONYMS[q] ?? []), ...(SEARCH_SYNONYMS[searchStem(q)] ?? [])];
   let best = 0;
-  for (const [w, weight] of index) {
+  // forEach, not for-of: the project compiles to ES5, where iterating a
+  // Map with for-of is a build error (TS2802).
+  index.forEach((weight, w) => {
     for (let v = 0; v < variants.length; v++) {
       const m = wordMatch(variants[v], w);
       if (m === 0) continue;
@@ -224,7 +226,7 @@ function tokenScore(index: Map<string, number>, q: string) {
       const score = weight * m * (isSynonym ? 0.85 : 1);
       if (score > best) best = score;
     }
-  }
+  });
   return best;
 }
 // Score a recipe against a query. Every query word (after dropping filler
