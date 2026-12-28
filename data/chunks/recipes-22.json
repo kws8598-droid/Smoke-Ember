@@ -24230,5 +24230,72 @@
    }
   ],
   "image": "/images/ember-smoked-snow-crab-legs.jpg"
+ },
+ {
+  "title": "Dad's Coconut Salad",
+  "slug": "dads-coconut-salad",
+  "region": "kentucky",
+  "protein": "sides",
+  "difficulty": "easy",
+  "hours": {
+   "min": 0.25,
+   "max": 1
+  },
+  "servings": "About 8 as a side",
+  "wood": "None — no cooking",
+  "pitTemp": "No cooking, chill in the refrigerator",
+  "finish": "Creamy, not dry — every marshmallow coated",
+  "school": "Holiday table",
+  "summary": "Crushed pineapple, mini marshmallows, coconut, and crushed nuts folded into plenty of Cool Whip — a creamy holiday side eaten right with the main meal.",
+  "story": "This one is a must-have at a holiday meal, and we don't eat it as a dessert — it goes on the plate with the main meal itself, though you can eat it as a dessert if you want to. She makes it for the residents at her work and they love it. That's all it is to it: mix it all together, and make it creamy, not dry.",
+  "ingredients": [
+   {
+    "group": "Salad",
+    "items": [
+     "12 ounces crushed pineapple (pineapple tidbits will work, but crushed is her pick), drained with a little of the juice left in",
+     "1 bag (10 ounces) mini marshmallows",
+     "Cool Whip, enough to make it creamy and not dry — add it a spoonful at a time",
+     "1 1/2 cups shredded coconut",
+     "1 1/2 cups crushed walnuts or pecans"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Drain the pineapple",
+    "body": "Drain the crushed pineapple, but leave a little of the juice in it. That little bit of juice helps it all mix together."
+   },
+   {
+    "title": "Everything in the bowl",
+    "body": "Put the pineapple, mini marshmallows, coconut, and crushed walnuts or pecans in a big bowl."
+   },
+   {
+    "title": "Make it creamy",
+    "body": "Add Cool Whip a spoonful at a time, enough to coat the marshmallows and make it creamy — not dry. Keep adding till every marshmallow is coated."
+   },
+   {
+    "title": "Mix and chill",
+    "body": "Mix it all together, cover, and chill in the refrigerator before serving."
+   },
+   {
+    "title": "Serve",
+    "body": "Serve it right with the main meal at a holiday table, or as a dessert if you want it that way."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Pit note",
+    "text": "Creamy is the whole point. If it looks dry, it needs more Cool Whip."
+   },
+   {
+    "voice": "Pit note",
+    "text": "You can add mandarin oranges to it if you want to — that's a tip, not part of the recipe."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Scale it up or down depending on how much salad you are making."
+   }
+  ],
+  "image": "/images/dads-coconut-salad.jpg"
  }
 ]
