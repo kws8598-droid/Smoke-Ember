@@ -18,6 +18,19 @@ set public = true,
 -- Anyone can see approved photos; nobody anonymous can see the queue.
 alter table public.cook_photos enable row level security;
 
+-- Clear whatever policies the table was created with, so only the
+-- approval-gated ones below apply.
+do $$
+declare p record;
+begin
+  for p in
+    select policyname from pg_policies
+    where schemaname = 'public' and tablename = 'cook_photos'
+  loop
+    execute format('drop policy if exists %I on public.cook_photos', p.policyname);
+  end loop;
+end $$;
+
 drop policy if exists "cook_photos_public_read_approved" on public.cook_photos;
 create policy "cook_photos_public_read_approved"
 on public.cook_photos
@@ -40,7 +53,8 @@ to authenticated
 using (lower(auth.jwt() ->> 'email') = 'kmkj05@yahoo.com')
 with check (lower(auth.jwt() ->> 'email') = 'kmkj05@yahoo.com');
 
-grant select, insert on public.cook_photos to anon, authenticated;
+grant select, insert on public.cook_photos to anon;
+grant select, insert, update, delete on public.cook_photos to authenticated;
 grant select, insert, update, delete on public.cook_photos to service_role;
 
 -- Storage: public read of the bucket, anonymous upload only (no overwrite,
