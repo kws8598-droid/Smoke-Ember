@@ -6,6 +6,7 @@ import BackButton from "@/components/BackButton";
 import { useLiveCatalog } from "@/components/LiveCatalog";
 import DeerForecast from "@/components/DeerForecast";
 import TrophyBucks from "@/components/TrophyBucks";
+import CookPhotos from "@/components/CookPhotos";
 
 const venisonSlugs = [
   "smoked-venison-backstrap",
@@ -126,6 +127,17 @@ export default function GamePage() {
           {small.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}
         </div>
         <TrophyBucks />
+        <CookPhotos
+          embedded
+          slug="wild-game-deer"
+          title="Deer"
+          heading="Show us your deer"
+          intro="Got a deer you are proud of? Add your photo here. Legal harvests only, in season and tagged. Clean photos only: the deer intact, you with your deer if you like — no blood, no gut piles, no field-dressing close-ups. Photos show here after approval, newest first."
+          emptyText="No deer photos yet — be the first to show us yours."
+          addTitle="Add your deer photo"
+          photoLabel="Choose a photo of your deer"
+          thanksText="Thanks! Your deer will show here once it's approved."
+        />
         <div className="mt-12 rounded-2xl border border-white/5 bg-bark p-5">
           <p className="text-[11px] uppercase tracking-[0.18em] text-ember">Still to come</p>
           <p className="mt-2 text-sm text-parchment/80">
