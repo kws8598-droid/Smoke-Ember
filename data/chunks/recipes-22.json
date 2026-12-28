@@ -24136,5 +24136,99 @@
    }
   ],
   "image": "/images/ember-creole-creamy-chicken.jpg"
+ },
+ {
+  "title": "Ember Smoked Snow Crab Legs",
+  "slug": "ember-smoked-snow-crab-legs",
+  "region": "southern",
+  "protein": "fish",
+  "difficulty": "easy",
+  "hours": {
+   "min": 0.75,
+   "max": 1
+  },
+  "servings": "2 servings as a meal, 4 as an appetizer",
+  "wood": "Apple or pecan chips, one small handful",
+  "pitTemp": "225°F, indirect, offset firebox to the side",
+  "finish": "Steaming hot through, butter bubbling in the shells, meat opaque white and pulling clean",
+  "school": "Southern",
+  "summary": "Snow crab clusters warmed through in light smoke with Cajun garlic butter in the split shells, warm dipping butter alongside.",
+  "story": "Most snow crab legs you buy are already cooked and frozen — you're warming them through and laying a little smoke and garlic butter on them, not cooking them from raw. Split the thick shells so the butter gets to the meat, keep the smoke light because crab is sweet and takes it fast, and don't overdo the time or the meat goes rubbery and sticks to the shell. Amounts are a starting pick — taste the butter on a piece of bread and fix the heat before it goes on.",
+  "ingredients": [
+   {
+    "group": "Crab",
+    "items": [
+     "2 pounds snow crab leg clusters (about 2 clusters), thawed",
+     "1 lemon, half sliced, half cut in wedges for serving"
+    ]
+   },
+   {
+    "group": "Garlic butter (half for basting, half for dipping)",
+    "items": [
+     "1 stick (1/2 cup) unsalted butter",
+     "4 garlic cloves, minced fine",
+     "1 teaspoon Cajun seasoning (Tony Chachere's or Slap Ya Mama), plus more to taste",
+     "1/2 teaspoon smoked paprika",
+     "1/4 teaspoon black pepper",
+     "1 tablespoon lemon juice",
+     "1 teaspoon Crystal or Tabasco hot sauce, optional",
+     "2 tablespoons chopped parsley, divided"
+    ]
+   },
+   {
+    "group": "To serve",
+    "items": [
+     "Warm melted butter from above, in a small bowl",
+     "Lemon wedges",
+     "Crusty bread or corn on the cob, optional",
+     "Crab crackers and picks, plenty of napkins"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Thaw right",
+    "body": "Thaw clusters overnight in the refrigerator on a pan to catch drips, or 30 to 45 minutes in cold water in the sealed bag. Drain well and pat dry. Sweet and like the ocean is right; sour or ammonia means don't use them."
+   },
+   {
+    "title": "Split the shells",
+    "body": "Optional but worth it: with kitchen shears, cut along the top of the thick leg sections so butter and smoke can get to the meat and folks can pull it out easy. Leave clusters whole so they don't fall through the grate."
+   },
+   {
+    "title": "Make the garlic butter",
+    "body": "Melt butter in a small pan over low heat. Garlic in, 1 minute — fragrant, not brown. Off the heat stir in Cajun seasoning, smoked paprika, black pepper, lemon juice, and hot sauce if using. Taste on bread and fix the heat now. Half into a small bowl for dipping, kept warm; the rest is for basting."
+   },
+   {
+    "title": "Set up the smoker",
+    "body": "225°F, indirect, offset firebox to the side — no coals under the crab. One small handful of dry apple or pecan chips, no reloading. Seafood takes smoke fast and crab is sweet; a little goes a long way."
+   },
+   {
+    "title": "Smoke",
+    "body": "Clusters shell-side down on a wire rack or foil pan with holes poked so smoke gets around, lemon slices tucked underneath. Brush generously with basting butter, getting it into the split shells. Lid closed, smoke 30 to 40 minutes, brushing once more halfway. Done when steaming hot through, butter bubbling in the shells, meat opaque white and pulling clean — about 145°F in the thickest part."
+   },
+   {
+    "title": "Serve hot",
+    "body": "Pile on a platter, spoon pan butter over the top, scatter parsley, lemon wedges alongside, warm dipping butter in the middle. Eat right away while they're hot."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Pit note",
+    "text": "Already-cooked crab only needs heating through. Past 45 minutes at 225°F the meat shrinks, toughens, and sticks — set a timer."
+   },
+   {
+    "voice": "Pit note",
+    "text": "No smoker: 375°F oven on a rack over a pan, 18 to 22 minutes, same butter and split shells. Or steam 6 to 8 minutes over seasoned water."
+   },
+   {
+    "voice": "Pit note",
+    "text": "The crab and Cajun seasoning both bring salt. Taste the butter before adding any extra."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Leftovers: pick the meat out and refrigerate up to 2 days — good cold in a salad or folded into scrambled eggs. Don't reheat whole legs twice, and don't leave cooked legs out over 2 hours."
+   }
+  ],
+  "image": "/images/ember-smoked-snow-crab-legs.jpg"
  }
 ]
