@@ -14,10 +14,10 @@ export default function CookPhotos({
   title,
   heading = "Cooked this? Show us your plate",
   intro,
-  emptyText = "{emptyText}",
+  emptyText = "No plates yet — be the first to show us how yours turned out.",
   addTitle = "Add your photo",
   photoLabel = "Choose a photo of your plate",
-  thanksText = "{thanksText}",
+  thanksText = "Thanks! Your plate will show here once it's approved.",
   embedded = false,
 }: {
   slug: string;
