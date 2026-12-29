@@ -78,14 +78,14 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-ink/45" />
       </div>
       <section className="relative">
-        {/* Manger hero (Kelly, Dec 16): verse only across the bottom of the picture, no headline over the scene. Verse is real text, not baked in, so a phone crop can't cut it. */}
+        {/* Country New Year hero (Kelly, Dec 29, 2026): manger saved for Christmas, not back on now. Country New Year table picture for a couple of days / a little while. */}
         <div className="relative aspect-[4/3] w-full overflow-hidden sm:aspect-auto sm:h-[82vh] sm:min-h-[560px]">
-          <Image src="/images/manger-hero.jpg" alt="Baby Jesus in the manger with Mary and Joseph, the three kings bearing gifts, and the Christmas star over Bethlehem" fill priority sizes="100vw" className="object-cover object-[68%_center] sm:object-center" />
+          <Image src="/images/hero-new-year-country.jpg" alt="Country New Year table with smoked ham, black-eyed peas, greens and cornbread, offset smoker and string lights behind" fill priority sizes="100vw" className="object-cover object-center" />
           <div aria-hidden className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-ink/75 via-ink/25 to-transparent" />
           <h1 className="sr-only">Smoke and Ember — free barbecue recipes</h1>
-          <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">&ldquo;For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo; — Luke 2:11</p>
+          <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">Pull up a chair. Happy New Year.</p>
         </div>
-        {/* New Year hero under the manger (Kelly, Dec 27, 2026): Santa daily slot and countdown archive taken down, New Year commercial in the slot. Manger hero above stays. */}
+        {/* New Year video under the hero (Kelly, Dec 27, 2026): Kristy's New Year video in the slot. */}
         <div className="relative bg-ink">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
             <p className="text-xs uppercase tracking-[0.22em] text-ember">New Year at the pit</p>
