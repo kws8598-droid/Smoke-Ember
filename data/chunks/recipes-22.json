@@ -24683,5 +24683,105 @@
       }
     ],
     "image": "/images/ember-honey-garlic-wings.jpg"
+  },
+  {
+    "title": "Ember Barbecue Stir Fry",
+    "slug": "ember-barbecue-stir-fry",
+    "region": "backyard",
+    "protein": "pork",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.5,
+      "max": 0.75
+    },
+    "servings": "Serves 4 over rice",
+    "wood": "None \u2014 cast iron (meat already smoked)",
+    "pitTemp": "Hot cast iron or wok",
+    "finish": "Glossy sweet-smoky sauce, green onion and sesame on top, over rice",
+    "school": "Backyard",
+    "summary": "Leftover smoked pork stir-fried hot with peppers, onion, and cabbage in a sweet-smoky barbecue-soy sauce, over rice.",
+    "story": "Barbecue meets stir fry \u2014 smoked meat, hot cast iron, peppers and onions, sweet-smoky sauce over rice. Best leftover saver there is, and Kelly's right: it'd go awesome with the Ember Redneck Egg Rolls on the side. Smoked pork leads here, but brisket or chicken work the same way. Amounts are starting picks, taste and adjust.",
+    "ingredients": [
+      {
+        "group": "Meat",
+        "items": [
+          "1 1/2 pounds leftover smoked pork, sliced bite-size (brisket or smoked chicken work too, or fresh pork loin strips)",
+          "1 tablespoon oil"
+        ]
+      },
+      {
+        "group": "Vegetables",
+        "items": [
+          "1 bell pepper, sliced",
+          "1 onion, sliced",
+          "2 cups cabbage or snap peas",
+          "2 carrots, matchstick cut",
+          "3 garlic cloves, minced",
+          "1 teaspoon grated ginger"
+        ]
+      },
+      {
+        "group": "Sauce",
+        "items": [
+          "1/3 cup Smoke-Ember barbecue sauce",
+          "2 tablespoons soy sauce",
+          "1 tablespoon honey or brown sugar",
+          "1 tablespoon rice vinegar",
+          "1 teaspoon sesame oil",
+          "1/2 teaspoon smoked paprika",
+          "Red pepper flakes to taste"
+        ]
+      },
+      {
+        "group": "To serve",
+        "items": [
+          "Cooked rice, lead pick \u2014 it soaks up the sauce",
+          "Or lo mein noodles, the thick Chinese takeout kind (plain spaghetti works in a pinch)",
+          "Sliced green onion",
+          "Sesame seeds"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Whisk the sauce",
+        "body": "Whisk barbecue sauce, soy sauce, honey or brown sugar, rice vinegar, sesame oil, smoked paprika, and red pepper flakes. Set by the stove \u2014 stir fry moves fast."
+      },
+      {
+        "title": "Sear the meat",
+        "body": "Hot cast iron or wok, oil in. Sear smoked pork 2-3 minutes till edges crisp a little. Take it out and set aside so it don't dry out."
+      },
+      {
+        "title": "Stir fry the vegetables",
+        "body": "Pepper, onion, cabbage or snap peas, and carrots in the hot skillet 3-4 minutes, crisp-tender, still got some bite. Garlic and ginger in last 30 seconds."
+      },
+      {
+        "title": "Bring it together",
+        "body": "Meat back in, sauce over everything. Toss 1-2 minutes till glossy and clinging, not soupy."
+      },
+      {
+        "title": "Serve",
+        "body": "Over rice first pick, or toss with cooked lo mein noodles. Green onion and sesame seeds on top. Serve with Ember Redneck Egg Rolls if you want the full plate."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Pit note",
+        "text": "Any smoked meat works \u2014 pork leads, brisket and chicken are right behind it. Fresh pork loin strips work if there's no leftovers."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Noodles, if you go that way: lo mein, the thick takeout kind. Spaghetti in a pinch. Rice is easier and soaks up sauce better."
+      },
+      {
+        "voice": "Cook's honesty",
+        "text": "Sweet against heat is a starting pick. More honey for sweeter, more red pepper flakes for spicy. Cabbage or snap peas, your call."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Pairing: Ember Redneck Egg Rolls on the side \u2014 Kelly called it, and he's right."
+      }
+    ],
+    "image": "/images/ember-barbecue-stir-fry.jpg"
   }
 ]
