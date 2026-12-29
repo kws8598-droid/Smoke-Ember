@@ -85,6 +85,15 @@ export default function HomePage() {
           <h1 className="sr-only">Smoke and Ember — free barbecue recipes</h1>
           <p className="absolute inset-x-0 bottom-0 px-4 pb-4 text-center font-display text-[15px] italic leading-snug text-cream [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:px-8 sm:pb-6 sm:text-2xl">Pull up a chair. Happy New Year.</p>
         </div>
+        {/* Ask Smoke-Ember front and center (Kelly, Dec 29, 2026) */}
+        <div className="relative bg-[#f3ead8] px-4 pt-5">
+          <Link href="/ask" className="mx-auto block max-w-6xl rounded-3xl border-2 border-[#55663f] bg-[#fffaf0] p-5 text-center shadow-md sm:p-7">
+            <span className="block font-display text-4xl font-extrabold text-ink sm:text-5xl">Ask Smoke-Ember</span>
+            <span className="mt-2 block text-xl text-[#55663f]">How long? What temp? What wood? Tap here and ask.</span>
+            <span className="mx-auto mt-4 block max-w-xl rounded-2xl border border-[#d8c9a8] bg-white px-4 py-4 text-left text-xl text-ink/60">How long for ribs?</span>
+            <span className="mt-4 inline-block rounded-2xl bg-[#55663f] px-8 py-4 text-2xl font-extrabold text-white">Ask now →</span>
+          </Link>
+        </div>
         {/* New Year video under the hero (Kelly, Dec 27, 2026): Kristy's New Year video in the slot. */}
         <div className="relative bg-ink">
           <div className="relative mx-auto max-w-6xl px-4 py-6">
