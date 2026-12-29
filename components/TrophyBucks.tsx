@@ -78,16 +78,24 @@ export default function TrophyBucks() {
               key={b.image}
               className="overflow-hidden rounded-2xl border border-white/10 bg-bark"
             >
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src={b.image}
-                  alt={`Trophy buck taken by ${b.hunter}`}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover"
-                  loading="lazy"
-                />
-              </div>
+              <a
+                href={b.image}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Open ${b.hunter}'s trophy buck photo bigger`}
+                className="block"
+              >
+                <div className="relative aspect-[3/4] bg-black/40">
+                  <Image
+                    src={b.image}
+                    alt={`Trophy buck taken by ${b.hunter}`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-contain"
+                    loading="lazy"
+                  />
+                </div>
+              </a>
               <figcaption className="p-4">
                 <p className="font-display text-xl italic text-cream">{b.hunter}</p>
                 <p className="mt-1 text-sm text-parchment/80">
@@ -96,6 +104,9 @@ export default function TrophyBucks() {
                 {b.note ? (
                   <p className="mt-2 text-sm text-parchment/80">{b.note}</p>
                 ) : null}
+                <p className="mt-2 text-sm font-semibold text-cream/90">
+                  Tap photo to see it bigger
+                </p>
               </figcaption>
             </figure>
           ))}
