@@ -24783,5 +24783,269 @@
       }
     ],
     "image": "/images/ember-barbecue-stir-fry.jpg"
+  },
+  {
+    "title": "Ember Sticky Hawaiian Pineapple Ribs",
+    "slug": "ember-sticky-hawaiian-pineapple-ribs",
+    "region": "backyard",
+    "protein": "pork",
+    "difficulty": "easy",
+    "hours": {
+      "min": 4,
+      "max": 6
+    },
+    "servings": "Serves 3-4",
+    "wood": "Apple or pecan",
+    "pitTemp": "250-275\u00b0F indirect",
+    "finish": "Sticky pineapple glaze set on the pit, grilled pineapple chunks and green onion on top",
+    "school": "Backyard",
+    "summary": "Soy-marinated ribs smoked indirect, finished with a sticky pineapple and brown sugar glaze and grilled pineapple chunks.",
+    "story": "Hawaiian style, Smoke-Ember way: soy marinade first, sticky glaze at the end. Pineapple, brown sugar, and smoke \u2014 sweet, salty, and glossy. Huli huli chicken's already in the app; these are the ribs. Amounts are starting picks, taste and adjust.",
+    "ingredients": [
+      {
+        "group": "Ribs",
+        "items": [
+          "1 rack spare ribs (fall-off-the-bone) or baby backs (a little bite), membrane off"
+        ]
+      },
+      {
+        "group": "Soy marinade",
+        "items": [
+          "1/2 cup soy sauce",
+          "1/4 cup pineapple juice",
+          "2 tablespoons brown sugar",
+          "2 garlic cloves, minced",
+          "1 teaspoon grated ginger"
+        ]
+      },
+      {
+        "group": "Rub (light \u2014 marinade already salty)",
+        "items": [
+          "2 tablespoons brown sugar",
+          "1 teaspoon kosher salt (cut back, soy did the work)",
+          "1 teaspoon garlic powder",
+          "1 teaspoon onion powder",
+          "1 teaspoon smoked paprika",
+          "1/2 teaspoon ground ginger",
+          "1/4 teaspoon black pepper"
+        ]
+      },
+      {
+        "group": "Sticky pineapple glaze",
+        "items": [
+          "1 cup pineapple juice",
+          "1/2 cup packed brown sugar",
+          "1/4 cup soy sauce",
+          "1/4 cup ketchup",
+          "2 tablespoons honey",
+          "1 tablespoon rice vinegar",
+          "2 garlic cloves, minced",
+          "1 teaspoon grated ginger",
+          "1 cup pineapple chunks, grilled or smoked alongside the last 30 minutes",
+          "Sliced green onion, for the top"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Marinate first",
+        "body": "Stir soy sauce, pineapple juice, brown sugar, garlic, and ginger. Coat the ribs and fridge 4 hours to overnight. Kelly's call: soy marinade first, glaze at the end."
+      },
+      {
+        "title": "Pat dry and rub light",
+        "body": "Pull ribs from marinade, pat dry so bark can set. Season with the rub \u2014 go light on salt, the soy already seasoned them."
+      },
+      {
+        "title": "Smoke indirect",
+        "body": "Offset or kettle indirect at 250-275\u00b0F, fire to the side, no coals under the ribs. Apple or pecan wood. Unwrapped is the lead way \u2014 wrapping steams the bark off. Spare ribs go fall-off-the-bone, baby backs keep a little bite."
+      },
+      {
+        "title": "Make the glaze",
+        "body": "Simmer pineapple juice, brown sugar, soy sauce, ketchup, honey, rice vinegar, garlic, and ginger 8-10 minutes till thick and glossy."
+      },
+      {
+        "title": "Glaze at the end",
+        "body": "Last 45 minutes, glaze every 15 minutes and let it set on the pit. Watch it \u2014 sugar burns fast. Smoke or grill the pineapple chunks alongside the last 30 minutes."
+      },
+      {
+        "title": "Serve",
+        "body": "Rest 10 minutes, slice between the bones, top with grilled pineapple chunks and green onion. Rice and slaw on the side."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Pit note",
+        "text": "Fresh pineapple in a long marinade turns meat mushy \u2014 the enzyme eats it. Juice in the marinade and glaze is fine; chunks go on at the end."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Glaze late and watch it. Brown sugar and honey go from glossy to burnt in a blink over direct heat."
+      },
+      {
+        "voice": "Cook's honesty",
+        "text": "Amounts are starting picks. Sweeter: more honey. Saltier: more soy in the glaze. Taste and adjust."
+      }
+    ],
+    "image": "/images/ember-sticky-hawaiian-pineapple-ribs.jpg"
+  },
+  {
+    "title": "Ember Caribbean Jerk Ribs",
+    "slug": "ember-caribbean-jerk-ribs",
+    "region": "backyard",
+    "protein": "pork",
+    "difficulty": "easy",
+    "hours": {
+      "min": 4,
+      "max": 6
+    },
+    "servings": "Serves 3-4",
+    "wood": "Apple or pecan (pimento wood is traditional, hard to get)",
+    "pitTemp": "250-275\u00b0F indirect",
+    "finish": "Dark jerk bark, thin honey-lime glaze, lime wedges",
+    "school": "Backyard",
+    "summary": "Ribs coated in a real jerk paste \u2014 allspice, thyme, Scotch bonnet, lime \u2014 smoked indirect with a thin honey-lime glaze.",
+    "story": "Jamaican jerk chicken's already in the app; these are the ribs. Allspice is the jerk flavor, Scotch bonnet brings the heat, lime keeps it bright. Not everybody's taste \u2014 but the folks who love jerk really love it. Amounts are starting picks, taste and adjust.",
+    "ingredients": [
+      {
+        "group": "Ribs",
+        "items": [
+          "1 rack spare ribs (fall-off-the-bone) or baby backs (a little bite), membrane off"
+        ]
+      },
+      {
+        "group": "Jerk paste",
+        "items": [
+          "4 green onions, chopped",
+          "1 small onion, chopped",
+          "4 garlic cloves",
+          "1 tablespoon fresh ginger, grated",
+          "1-2 Scotch bonnet or habanero peppers, seeded for less heat (wear gloves)",
+          "2 tablespoons soy sauce",
+          "2 tablespoons brown sugar",
+          "1 tablespoon oil",
+          "2 teaspoons ground allspice (pimento \u2014 the jerk flavor)",
+          "1 teaspoon dried thyme",
+          "1 teaspoon cinnamon",
+          "1/2 teaspoon nutmeg",
+          "1 teaspoon kosher salt",
+          "1 teaspoon black pepper",
+          "Juice of 1 lime",
+          "1/4 cup orange juice"
+        ]
+      },
+      {
+        "group": "Finish",
+        "items": [
+          "1/4 cup barbecue sauce",
+          "1 tablespoon honey",
+          "Squeeze of lime",
+          "Lime wedges, for serving"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Blend the paste",
+        "body": "Blend green onions, onion, garlic, ginger, peppers, soy sauce, brown sugar, oil, allspice, thyme, cinnamon, nutmeg, salt, pepper, lime juice, and orange juice into a thick paste."
+      },
+      {
+        "title": "Coat and fridge",
+        "body": "Coat the ribs all over with jerk paste. Fridge 4 hours to overnight so the flavor gets in."
+      },
+      {
+        "title": "Smoke indirect",
+        "body": "Offset or kettle indirect at 250-275\u00b0F, fire to the side, no coals under the ribs. Apple or pecan wood \u2014 pimento wood is traditional in Jamaica but hard to get here. Unwrapped is the lead way; wrapping steams the bark off. Spare ribs fall-off-the-bone, baby backs a little bite."
+      },
+      {
+        "title": "Glaze thin at the end",
+        "body": "Last 20 minutes, brush on barbecue sauce thinned with honey and a squeeze of lime. Thin coat \u2014 jerk bark should still show through."
+      },
+      {
+        "title": "Serve",
+        "body": "Rest 10 minutes, slice between the bones. Lime wedges, slaw, and rice and peas on the side."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Heat warning",
+        "text": "Scotch bonnet is HOT. Seed it for less heat, or swap in a jalapeno for a tamer rack. Wear gloves handling the peppers."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Allspice is not optional \u2014 it's the flavor that makes it jerk instead of just spicy."
+      },
+      {
+        "voice": "Cook's honesty",
+        "text": "Amounts are starting picks. Heat, sweetness, and lime are yours to move."
+      }
+    ],
+    "image": "/images/ember-caribbean-jerk-ribs.jpg"
+  },
+  {
+    "title": "Ember Mango Chili Sauce",
+    "slug": "ember-mango-chili-sauce",
+    "region": "backyard",
+    "protein": "sauces",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.25,
+      "max": 0.5
+    },
+    "servings": "About 2 cups",
+    "wood": "Pantry",
+    "pitTemp": "Simmer",
+    "finish": "Glossy sweet chili sauce, smooth or chunky",
+    "school": "Backyard",
+    "summary": "Sweet, spicy, tangy mango chili sauce \u2014 the milder cousin of the Mango Habanero, made for wings, shrimp, egg rolls, and pork.",
+    "story": "Mango Habanero Sauce is already in the app for the heat seekers. This one's the sweet chili version \u2014 ripe mango, red chilies, garlic, and vinegar, glossy and spoonable. Amounts are starting picks, taste and adjust.",
+    "ingredients": [
+      {
+        "group": "Sauce",
+        "items": [
+          "2 ripe mangoes, diced (about 2 cups), or 2 cups frozen mango, thawed",
+          "1/2 cup sugar",
+          "1/2 cup rice vinegar",
+          "1/2 cup water",
+          "2-3 red Fresno or jalapeno chilies, minced (seeds in for more heat)",
+          "3 garlic cloves, minced",
+          "1 teaspoon grated ginger",
+          "1 teaspoon kosher salt",
+          "1 tablespoon cornstarch mixed with 2 tablespoons water"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Simmer",
+        "body": "Mango, sugar, rice vinegar, water, chilies, garlic, ginger, and salt in a saucepan. Simmer 10 minutes till mango is soft."
+      },
+      {
+        "title": "Blend your way",
+        "body": "Blend smooth, or pulse and leave it chunky \u2014 your call."
+      },
+      {
+        "title": "Thicken glossy",
+        "body": "Back on the heat, stir in the cornstarch slurry, simmer 1 minute till glossy and spoonable."
+      },
+      {
+        "title": "Cool and jar",
+        "body": "Cool, jar it, fridge. Keeps about 2 weeks."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Pit note",
+        "text": "Wings, shrimp, egg rolls, pork \u2014 if it takes a sweet chili sauce, this works."
+      },
+      {
+        "voice": "Cook's honesty",
+        "text": "Heat is a starting pick. Seeds in for hotter, one chili for mild. Want real fire, the Ember Mango Habanero Sauce is already in the app."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Ripe mango matters. Hard, pale mango makes a flat sauce \u2014 frozen ripe mango beats it."
+      }
+    ],
+    "image": "/images/ember-mango-chili-sauce.jpg"
   }
 ]
