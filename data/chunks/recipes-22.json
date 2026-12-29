@@ -25705,5 +25705,175 @@
    }
   ],
   "image": "/images/ember-grilled-romaine-salad.jpg"
+ },
+ {
+  "title": "Ember Smoked Lasagna",
+  "slug": "ember-smoked-lasagna",
+  "region": "backyard",
+  "protein": "beef",
+  "difficulty": "medium",
+  "hours": {
+   "min": 1.5,
+   "max": 2
+  },
+  "servings": "Serves 8",
+  "wood": "Apple or pecan, light",
+  "pitTemp": "250-275\u00b0F indirect, no coals under the pan",
+  "finish": "Bubbly center at 165\u00b0F, browned cheese, rested 20 minutes",
+  "school": "Backyard",
+  "summary": "Lasagna built with whatever smoked meat you have handy \u2014 brisket, pulled pork, or chicken \u2014 layered with ricotta and mozzarella and finished in the smoke.",
+  "story": "Kelly's call: probably use brisket, or pork, whatever you got handy \u2014 chicken works too. Leftover smoked meat is the lead here, ground beef and sausage if you're starting fresh. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Meat sauce",
+    "items": [
+     "3 cups chopped leftover smoked brisket, pulled pork, or smoked chicken (or 1 lb ground beef plus 1 lb Italian sausage, browned and drained)",
+     "1 onion, diced",
+     "3 garlic cloves, minced",
+     "28 oz can crushed tomatoes",
+     "15 oz can tomato sauce",
+     "1 tablespoon Italian seasoning",
+     "1 teaspoon dried basil",
+     "Salt and black pepper to taste",
+     "Pinch of sugar"
+    ]
+   },
+   {
+    "group": "Cheese",
+    "items": [
+     "15 oz ricotta cheese",
+     "1 egg",
+     "1/2 cup grated parmesan, plus more for the top",
+     "2 tablespoons chopped parsley",
+     "3 cups shredded mozzarella"
+    ]
+   },
+   {
+    "group": "Noodles",
+    "items": [
+     "12 lasagna noodles, cooked just shy of done (or oven-ready noodles)"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Make the sauce",
+    "body": "Soften onion and garlic, stir in the smoked meat (or browned beef and sausage), tomatoes, tomato sauce, and seasonings. Simmer 15-20 minutes. Taste and adjust salt, pepper, and sugar."
+   },
+   {
+    "title": "Mix the ricotta",
+    "body": "Ricotta, egg, parmesan, and parsley stirred together."
+   },
+   {
+    "title": "Layer it",
+    "body": "In a cast iron pan or foil pan: sauce, noodles, ricotta, mozzarella. Repeat three times, finish with sauce, mozzarella, and parmesan on top."
+   },
+   {
+    "title": "Smoke it",
+    "body": "Indirect on the offset at 250-275\u00b0F, no coals under the pan, light apple or pecan. Uncovered the first hour to take smoke, cover if the top gets dark. 1.5-2 hours total, bubbly in the center at 165\u00b0F."
+   },
+   {
+    "title": "Rest and slice",
+    "body": "Rest 20 minutes before slicing or it runs. It cuts clean after the rest."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Whatever's handy",
+    "text": "Brisket is Kelly's first pick, pulled pork and smoked chicken right behind it. This is a leftover-cleanout lasagna."
+   },
+   {
+    "voice": "Light smoke",
+    "text": "Cheese and tomato take smoke fast. Light apple or pecan, not a heavy hand."
+   },
+   {
+    "voice": "Spicy option",
+    "text": "Hot Italian sausage in the fresh-meat version, or red pepper flakes in the sauce."
+   }
+  ],
+  "image": "/images/ember-smoked-lasagna.jpg"
+ },
+ {
+  "title": "Ember Smoked Chicken Parmesan",
+  "slug": "ember-smoked-chicken-parmesan",
+  "region": "backyard",
+  "protein": "poultry",
+  "difficulty": "medium",
+  "hours": {
+   "min": 1,
+   "max": 1.5
+  },
+  "servings": "Serves 4",
+  "wood": "Apple wood if you can",
+  "pitTemp": "275\u00b0F indirect, finish hot",
+  "finish": "165\u00b0F, marinara and cheese bubbly and browned",
+  "school": "Backyard",
+  "summary": "Breaded chicken breasts smoked over apple wood, topped with marinara, mozzarella, and a little smoked gouda or smoked provolone.",
+  "story": "Kelly: smoke your chicken with apple wood if you can, and add in a little smoked gouda with the mozzarella, or smoked provolone. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Chicken",
+    "items": [
+     "4 chicken breasts, pounded even",
+     "Thin coat of Heinz 57 as binder (or beaten egg)",
+     "1 1/2 cups Italian breadcrumbs",
+     "1/2 cup grated parmesan",
+     "1 teaspoon garlic powder",
+     "Salt and black pepper to taste"
+    ]
+   },
+   {
+    "group": "Topping",
+    "items": [
+     "2 cups marinara sauce",
+     "2 cups shredded mozzarella",
+     "1/2 cup shredded smoked gouda (or smoked provolone slices)",
+     "Extra parmesan and basil for the top"
+    ]
+   },
+   {
+    "group": "To serve",
+    "items": [
+     "Cooked pasta, or sub rolls"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Bread the chicken",
+    "body": "Pound breasts even, thin Heinz 57 binder or egg, press into breadcrumbs mixed with parmesan, garlic, salt, and pepper."
+   },
+   {
+    "title": "Smoke over apple",
+    "body": "Indirect at 275\u00b0F, no coals under the chicken, apple wood if you can. Smoke till about 150\u00b0F inside."
+   },
+   {
+    "title": "Sauce and cheese",
+    "body": "Spoon marinara over each breast, mozzarella plus a little smoked gouda \u2014 or smoked provolone \u2014 and parmesan on top."
+   },
+   {
+    "title": "Finish hot",
+    "body": "Finish hot till 165\u00b0F and the cheese is bubbly and browned. Rest a few minutes."
+   },
+   {
+    "title": "Serve",
+    "body": "Over pasta with extra marinara, or on a sub roll."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Apple wood",
+    "text": "Kelly's pick for chicken \u2014 light and sweet, doesn't fight the marinara."
+   },
+   {
+    "voice": "Smoked cheese",
+    "text": "A little smoked gouda mixed with the mozzarella, or smoked provolone instead. Don't overdo it, it's a background note."
+   },
+   {
+    "voice": "Crisp crumb",
+    "text": "For a crisper crust, quick sear in cast iron before the smoke, or finish hotter at the end."
+   }
+  ],
+  "image": "/images/ember-smoked-chicken-parmesan.jpg"
  }
 ]
