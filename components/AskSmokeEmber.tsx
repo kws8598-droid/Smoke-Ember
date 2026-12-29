@@ -24,7 +24,7 @@ export default function AskSmokeEmber(){
  const talk=()=>{const SR=(window as any).SpeechRecognition||(window as any).webkitSpeechRecognition; if(!SR){alert("Talk button is not supported on this browser. Type it instead.");return;} const rec=new SR(); rec.lang="en-US"; rec.onresult=(e:any)=>{const text=e.results[0][0].transcript; setQ(text); setAsked(text);}; rec.start();};
  return <div className="mx-auto max-w-3xl px-4 py-8">
   <h1 className="text-center font-display text-5xl font-bold text-ink">Ask Smoke-Ember</h1>
-  <p className="mt-2 text-center text-xl text-[#55663f]">Ask about a cook. Answers come from {recipes.length||594} written recipes — temp, time, wood, and the recipe.</p>
+  <p className="mt-2 text-center text-xl text-[#55663f]">Ask about a cook. Answers come from {recipes.length?`${recipes.length} `:""} written recipes — temp, time, wood, and the recipe.</p>
   <div className="mt-6 rounded-3xl border border-[#d8c9a8] bg-[#fffaf0] p-4 shadow-sm sm:p-6">
    <label className="text-lg font-bold text-ink" htmlFor="ask">What are you cooking?</label>
    <textarea id="ask" value={q} onChange={e=>setQ(e.target.value)} rows={3} placeholder="How long for ribs?" className="mt-2 w-full rounded-2xl border border-[#d8c9a8] bg-white p-4 text-xl text-ink"/>
