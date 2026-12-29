@@ -25875,5 +25875,351 @@
    }
   ],
   "image": "/images/ember-smoked-chicken-parmesan.jpg"
+ },
+ {
+  "title": "Ember Smoked Sausage Balls",
+  "slug": "ember-smoked-sausage-balls",
+  "region": "backyard",
+  "protein": "sausage",
+  "difficulty": "easy",
+  "hours": {
+   "min": 0.75,
+   "max": 1
+  },
+  "servings": "Makes about 24 balls",
+  "wood": "Hickory or pecan",
+  "pitTemp": "275\u00b0F indirect",
+  "finish": "165\u00b0F inside, browned",
+  "school": "Backyard",
+  "summary": "Hot sausage, Bisquick, and sharp cheddar balls smoked till browned. Party food that disappears fast.",
+  "story": "New Year and Super Bowl protein pile. Hot sausage is the lead, mild works too. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Balls",
+    "items": [
+     "1 pound hot breakfast sausage (mild option)",
+     "2 cups Bisquick",
+     "8 ounces sharp cheddar, shredded",
+     "2 tablespoons milk, only if dry"
+    ]
+   },
+   {
+    "group": "Serve",
+    "items": [
+     "Honey mustard or barbecue sauce"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Mix and roll",
+    "body": "Mix sausage, Bisquick, and cheddar. Add milk only if dry. Roll 1-inch balls."
+   },
+   {
+    "title": "Smoke",
+    "body": "Indirect offset at 275\u00b0F, no coals under, hickory or pecan, 45 to 60 minutes."
+   },
+   {
+    "title": "Serve",
+    "body": "Till browned and 165\u00b0F inside. Serve warm with honey mustard or barbecue sauce."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Heat pick",
+    "text": "Hot sausage lead, mild option for a mixed crowd."
+   }
+  ],
+  "image": "/images/ember-smoked-sausage-balls.jpg"
+ },
+ {
+  "title": "Ember Shotgun Shells",
+  "slug": "ember-shotgun-shells",
+  "region": "backyard",
+  "protein": "pork",
+  "difficulty": "easy",
+  "hours": {
+   "min": 1.5,
+   "max": 2
+  },
+  "servings": "Serves 6",
+  "wood": "Apple or pecan",
+  "pitTemp": "250\u00b0F indirect",
+  "finish": "Bacon set, sauce tacky, rest 10 minutes",
+  "school": "Backyard",
+  "summary": "Manicotti stuffed with pork and cheese, wrapped in bacon, smoked and glazed.",
+  "story": "Party protein, make ahead and let the shells soften in the fridge. Pork lead, beef or Italian sausage option. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Shells",
+    "items": [
+     "12 manicotti shells",
+     "1 pound ground pork (or Italian sausage, or beef)",
+     "8 ounces cream cheese, softened",
+     "1 cup shredded cheddar or pepper jack",
+     "1 tablespoon sweet rub"
+    ]
+   },
+   {
+    "group": "Wrap",
+    "items": [
+     "12 slices thin bacon",
+     "Extra sweet rub for the bacon",
+     "Thin barbecue sauce for glazing"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Stuff",
+    "body": "Mix meat, cream cheese, shredded cheese, and rub. Stuff shells raw."
+   },
+   {
+    "title": "Wrap and chill",
+    "body": "Wrap each in thin bacon, light rub on bacon. Fridge at least 4 hours, overnight better, so shells soften."
+   },
+   {
+    "title": "Smoke",
+    "body": "Indirect offset at 250\u00b0F, no coals under, apple or pecan, about 1 1/2 hours."
+   },
+   {
+    "title": "Glaze and rest",
+    "body": "Brush thin barbecue sauce last 15 minutes. Rest 10 minutes."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Chill matters",
+    "text": "Skipping the fridge rest leaves hard pasta. Overnight is better."
+   }
+  ],
+  "image": "/images/ember-shotgun-shells.jpg"
+ },
+ {
+  "title": "Ember Smoked Buffalo Chicken Dip",
+  "slug": "ember-smoked-buffalo-chicken-dip",
+  "region": "backyard",
+  "protein": "poultry",
+  "difficulty": "easy",
+  "hours": {
+   "min": 0.75,
+   "max": 1
+  },
+  "servings": "Serves 8",
+  "wood": "Apple wood",
+  "pitTemp": "250\u00b0F indirect",
+  "finish": "Bubbly edges, stir halfway",
+  "school": "Backyard",
+  "summary": "Shredded smoked chicken, Frank's, ranch, and cheese smoked in cast iron.",
+  "story": "Super Bowl dip with real smoke in it. Ranch lead, blue cheese option. Heat is your call. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Dip",
+    "items": [
+     "3 cups shredded smoked chicken",
+     "8 ounces cream cheese",
+     "1/2 cup Frank's RedHot",
+     "1/2 cup ranch (or blue cheese dressing)",
+     "1 cup shredded cheddar",
+     "1/2 cup shredded mozzarella"
+    ]
+   },
+   {
+    "group": "Serve",
+    "items": [
+     "Green onion, sliced",
+     "Tortilla chips, celery, crackers"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Mix",
+    "body": "Stir chicken, cream cheese, Frank's, ranch, and cheeses in a cast iron skillet."
+   },
+   {
+    "title": "Smoke",
+    "body": "Indirect offset at 250\u00b0F, apple wood, 45 to 60 minutes. Stir once halfway."
+   },
+   {
+    "title": "Serve",
+    "body": "Bubbly edges, green onion on top, chips and celery beside it."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Heat pick",
+    "text": "More Frank's for hot, less and more ranch for mild."
+   }
+  ],
+  "image": "/images/ember-smoked-buffalo-chicken-dip.jpg"
+ },
+ {
+  "title": "Ember Bacon-Wrapped Shrimp",
+  "slug": "ember-bacon-wrapped-shrimp",
+  "region": "backyard",
+  "protein": "fish",
+  "difficulty": "easy",
+  "hours": {
+   "min": 0.5,
+   "max": 0.75
+  },
+  "servings": "Serves 4",
+  "wood": "Apple or pecan, light",
+  "pitTemp": "275\u00b0F indirect",
+  "finish": "Shrimp pink, bacon set",
+  "school": "Backyard",
+  "summary": "Large shrimp wrapped in bacon, light smoke, honey barbecue glaze at the end.",
+  "story": "Plain lead. A little cheese or jalapeno inside is an option. Do not overcook shrimp. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Shrimp",
+    "items": [
+     "1 pound large shrimp, peeled and deveined",
+     "8 slices bacon, cut in half",
+     "1 tablespoon sweet rub",
+     "Toothpicks"
+    ]
+   },
+   {
+    "group": "Glaze",
+    "items": [
+     "1/4 cup barbecue sauce",
+     "1 tablespoon honey"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Wrap",
+    "body": "Season shrimp, wrap each in half slice bacon, toothpick to hold."
+   },
+   {
+    "title": "Smoke",
+    "body": "Indirect offset at 275\u00b0F, no coals under, apple or pecan light, 25 to 35 minutes."
+   },
+   {
+    "title": "Glaze",
+    "body": "Brush honey barbecue glaze last 10 minutes. Shrimp pink and bacon set, pull them."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Don't overcook",
+    "text": "Shrimp go rubbery fast. Pink and just firm is done."
+   }
+  ],
+  "image": "/images/ember-bacon-wrapped-shrimp.jpg"
+ },
+ {
+  "title": "Ember Pulled Pork Sliders",
+  "slug": "ember-pulled-pork-sliders",
+  "region": "backyard",
+  "protein": "pork",
+  "difficulty": "easy",
+  "hours": {
+   "min": 0.25,
+   "max": 0.5
+  },
+  "servings": "Makes 12 sliders",
+  "wood": "Smoke is already in the pork",
+  "pitTemp": "Warm covered",
+  "finish": "Pork hot, buns toasted",
+  "school": "Backyard",
+  "summary": "Leftover pulled pork piled on slider buns with slaw, pickles, and sauce.",
+  "story": "The leftover use-up recipe. Slaw lead, no-slaw option. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Sliders",
+    "items": [
+     "2 pounds leftover pulled pork",
+     "1/4 cup apple juice, or barbecue sauce thinned",
+     "12 slider buns",
+     "Coleslaw",
+     "Pickles",
+     "Barbecue sauce"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Warm the pork",
+    "body": "Covered pan with apple juice or thinned sauce, warm till hot, not dried out."
+   },
+   {
+    "title": "Toast buns",
+    "body": "Toast slider buns lightly."
+   },
+   {
+    "title": "Build",
+    "body": "Pile pork, slaw, pickle, sauce. Toothpick to hold."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Keep it moist",
+    "text": "Covered warming keeps leftover pork from drying. Sauce after, not drowned."
+   }
+  ],
+  "image": "/images/ember-pulled-pork-sliders.jpg"
+ },
+ {
+  "title": "Ember Brisket Nachos",
+  "slug": "ember-brisket-nachos",
+  "region": "backyard",
+  "protein": "beef",
+  "difficulty": "easy",
+  "hours": {
+   "min": 0.25,
+   "max": 0.5
+  },
+  "servings": "Serves 6",
+  "wood": "Pecan, light",
+  "pitTemp": "275\u00b0F indirect",
+  "finish": "Cheese melted, 15 to 20 minutes",
+  "school": "Backyard",
+  "summary": "Leftover brisket chopped over chips with cheese, jalapenos, and sauce drizzled after.",
+  "story": "Brisket lead, pulled pork or chicken option. Sauce and sour cream after, not before. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Nachos",
+    "items": [
+     "1 pound leftover brisket, chopped",
+     "1 large bag tortilla chips",
+     "2 cups shredded cheddar or pepper jack",
+     "1/4 cup diced onion",
+     "Pickled jalapenos"
+    ]
+   },
+   {
+    "group": "Finish",
+    "items": [
+     "1/2 cup barbecue sauce, drizzled thin",
+     "Sour cream",
+     "Green onion, sliced"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Build",
+    "body": "Chips on sheet pan or cast iron, brisket, cheese, onion, jalapenos."
+   },
+   {
+    "title": "Smoke",
+    "body": "Indirect offset at 275\u00b0F, light pecan, 15 to 20 minutes till cheese melts."
+   },
+   {
+    "title": "Finish",
+    "body": "Barbecue sauce drizzle, sour cream, and green onion after it comes off."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Sauce last",
+    "text": "Sauce before makes chips soggy. Drizzle thin at the end."
+   }
+  ],
+  "image": "/images/ember-brisket-nachos.jpg"
  }
 ]
