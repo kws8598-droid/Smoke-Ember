@@ -24392,5 +24392,130 @@
    }
   ],
   "image": "/images/ember-lincoln-county-tennessee-chicken.jpg"
+ },
+ {
+  "title": "Ember Gingerbread Layer Cake with Cranberry",
+  "slug": "ember-gingerbread-layer-cake",
+  "region": "southern",
+  "protein": "desserts",
+  "difficulty": "medium",
+  "hours": {
+   "min": 2,
+   "max": 3
+  },
+  "servings": "One 9-inch two-layer cake, about 12 slices",
+  "wood": "None \u2014 oven",
+  "pitTemp": "350\u00b0F oven",
+  "finish": "Chilled at least 1 hour, cranberries and rosemary on top",
+  "school": "Southern",
+  "summary": "Deep molasses gingerbread layers, not too sweet, filled with tart cranberry and a creamy mascarpone frosting.",
+  "story": "Deep molasses gingerbread layers, not too sweet, filled with tart cranberry and a creamy mascarpone frosting. Christmas table cake, old-timey spice with a bright bite so it don't eat heavy after a big meal. Amounts are starting picks, taste and adjust.",
+  "ingredients": [
+   {
+    "group": "Cake",
+    "items": [
+     "3 cups all-purpose flour",
+     "1 tablespoon ground ginger",
+     "2 teaspoons cinnamon",
+     "1/2 teaspoon ground cloves",
+     "1/2 teaspoon nutmeg",
+     "1 teaspoon baking soda",
+     "1/2 teaspoon fine salt",
+     "3/4 cup unsalted butter, soft",
+     "1 cup packed dark brown sugar",
+     "3 large eggs, room temp",
+     "3/4 cup molasses (not blackstrap unless you want it strong)",
+     "1 cup buttermilk",
+     "2 teaspoons vanilla",
+     "1/2 cup hot water"
+    ]
+   },
+   {
+    "group": "Filling",
+    "items": [
+     "1 1/2 cups cranberry jam or whole-berry cranberry sauce, store-bought fine"
+    ]
+   },
+   {
+    "group": "Frosting",
+    "items": [
+     "8 ounces mascarpone, cold",
+     "8 ounces cream cheese, soft",
+     "1/2 cup unsalted butter, soft",
+     "2 1/2 cups powdered sugar",
+     "1 teaspoon vanilla",
+     "Pinch salt",
+     "1 to 2 tablespoons heavy cream if needed"
+    ]
+   },
+   {
+    "group": "Top (optional)",
+    "items": [
+     "Fresh cranberries and rosemary sprigs, sugared if you want",
+     "1/4 cup granulated sugar for sugaring"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Heat the oven",
+    "body": "Heat oven 350\u00b0F. Grease and line two 9-inch round pans."
+   },
+   {
+    "title": "Mix the dry",
+    "body": "Whisk flour, ginger, cinnamon, cloves, nutmeg, soda, and salt."
+   },
+   {
+    "title": "Beat butter and sugar",
+    "body": "Beat butter and brown sugar fluffy. Beat eggs one at a time. Beat in molasses and vanilla."
+   },
+   {
+    "title": "Make the batter",
+    "body": "Add dry in three parts, buttermilk in between. Stir hot water in last. Batter will be thin."
+   },
+   {
+    "title": "Bake",
+    "body": "Divide pans. Bake 28-34 minutes, toothpick clean. Cool 10 minutes in pans, then out on rack till fully cool. Level tops if domed."
+   },
+   {
+    "title": "Make the frosting",
+    "body": "Beat cream cheese and butter smooth. Beat powdered sugar, vanilla, and salt. Fold mascarpone in gentle, don't overbeat or it breaks. Cream only if too stiff."
+   },
+   {
+    "title": "Fill the layers",
+    "body": "Put first layer down, thin frosting dam around edge, spread cranberry inside. Second layer on top."
+   },
+   {
+    "title": "Frost it",
+    "body": "Frost outside thin first (crumb coat), chill 20 minutes, then final coat."
+   },
+   {
+    "title": "Top and chill",
+    "body": "Top with cranberries and rosemary. Chill at least 1 hour before slicing so layers set."
+   }
+  ],
+  "proTips": [
+   {
+    "voice": "Pit note",
+    "text": "Mascarpone breaks if warm or overbeaten. Keep it cold, fold last."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Cranberry tart is the point. Don't sweeten it extra."
+   },
+   {
+    "voice": "Pit note",
+    "text": "Cake keeps 3 days fridge, covered. Bring slice to room temp 20 minutes before eating."
+   },
+   {
+    "voice": "Cook's honesty",
+    "text": "No mascarpone: all cream cheese works, tangier and sweeter. Starting pick, your call."
+   },
+   {
+    "voice": "Bonus",
+    "text": "Open picks: cranberry jam vs whole-berry sauce vs homemade; mascarpone frosting vs plain cream cheese; two layers vs three thin layers; sugared cranberries and rosemary on top or plain; regular molasses vs blackstrap strong. Amounts are starting picks."
+   }
+  ],
+  "image": "/images/ember-gingerbread-layer-cake.jpg"
  }
 ]
