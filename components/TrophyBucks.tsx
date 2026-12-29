@@ -38,6 +38,13 @@ const trophyBucks: TrophyBuck[] = [
     date: "Trophy buck",
     note: "Manny with his buck.",
   },
+  {
+    image: "/images/trophy-buck-abby.jpg",
+    hunter: "Abby",
+    place: "Kentucky",
+    date: "Trophy buck",
+    note: "Abby's first deer.",
+  },
 ];
 
 export default function TrophyBucks() {
