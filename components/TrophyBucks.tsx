@@ -16,7 +16,22 @@ type TrophyBuck = {
 // 82), put it in public/images/trophy-bucks/<slug>.jpg, then add one entry
 // below with the hunter's first name, where and when it was taken, and an
 // optional short line about the buck.
-const trophyBucks: TrophyBuck[] = [];
+const trophyBucks: TrophyBuck[] = [
+  {
+    image: "/images/trophy-buck-kelly.jpg",
+    hunter: "Kelly",
+    place: "Kentucky",
+    date: "Trophy buck",
+    note: "Wide rack, tall tines.",
+  },
+  {
+    image: "/images/trophy-buck-kristy.jpg",
+    hunter: "Kristy",
+    place: "Kentucky",
+    date: "Trophy buck",
+    note: "Kristy with her buck.",
+  },
+];
 
 export default function TrophyBucks() {
   return (
