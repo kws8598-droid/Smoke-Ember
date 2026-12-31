@@ -26577,5 +26577,326 @@
       }
     ],
     "image": "/images/ember-bourbon-ale-8.jpg"
+  },
+  {
+    "title": "Ember Manhattan",
+    "slug": "ember-manhattan",
+    "region": "kentucky",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "servings": "Serves 1",
+    "wood": "None",
+    "pitTemp": "No pit — bar",
+    "finish": "Stirred cold, cherry in",
+    "school": "Bourbon Country",
+    "summary": "Bourbon, sweet vermouth, and bitters stirred cold with a cherry — smooth and strong.",
+    "story": "A Manhattan is bourbon dressed up. Amounts are starting picks — taste and adjust. Adults only.",
+    "ingredients": [
+      {
+        "group": "The drink (adults only)",
+        "items": [
+          "2 oz (4 tablespoons) bourbon",
+          "1 oz (2 tablespoons) sweet vermouth",
+          "2 dashes Angostura bitters",
+          "Ice for stirring",
+          "1 brandied or maraschino cherry",
+          "Orange peel, optional"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Stir",
+        "body": "Put bourbon, vermouth, and bitters in a mixing glass with ice. Stir 30 seconds till cold — do not shake."
+      },
+      {
+        "title": "Serve",
+        "body": "Strain into a chilled coupe or a rocks glass over fresh ice. Cherry in, orange peel twist if you want it."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Bottle pick",
+        "text": "Wild Turkey bold stands up to vermouth, Four Roses is smoother — starting picks, your taste wins."
+      },
+      {
+        "voice": "Ratio pick",
+        "text": "2 to 1 is the lead. Drier is 2 1/2 oz bourbon to 3/4 oz vermouth."
+      }
+    ],
+    "image": "/images/ember-manhattan.jpg"
+  },
+  {
+    "title": "Ember Seelbach",
+    "slug": "ember-seelbach",
+    "region": "kentucky",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "servings": "Serves 1",
+    "wood": "None",
+    "pitTemp": "No pit — bar",
+    "finish": "Bubbly, orange twist on top",
+    "school": "Bourbon Country",
+    "summary": "Bourbon and orange liqueur under Champagne bubbles — a Louisville original.",
+    "story": "The Seelbach comes from Louisville's Seelbach Hotel, early 1900s — bourbon under Champagne bubbles. Amounts are starting picks. Adults only.",
+    "ingredients": [
+      {
+        "group": "The drink (adults only)",
+        "items": [
+          "1 oz (2 tablespoons) bourbon",
+          "1/2 oz (1 tablespoon) orange liqueur (Cointreau or triple sec)",
+          "7 dashes Angostura bitters",
+          "7 dashes Peychaud's bitters",
+          "4 to 5 oz cold Champagne or dry sparkling wine, about 1/2 to 5/8 cup",
+          "Orange peel twist"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Build",
+        "body": "Put bourbon, orange liqueur, and both bitters in a Champagne flute."
+      },
+      {
+        "title": "Top",
+        "body": "Pour cold Champagne slow over the top. One gentle stir. Orange twist over the top."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Bottle pick",
+        "text": "Four Roses smooth is the starting pick."
+      },
+      {
+        "voice": "Bitters pick",
+        "text": "7 dashes each is the classic heavy hand. Cut to 3 each if it's too much. Bourbon 1 oz lead, 1 1/2 oz stronger."
+      }
+    ],
+    "image": "/images/ember-seelbach.jpg"
+  },
+  {
+    "title": "Ember Gold Rush",
+    "slug": "ember-gold-rush",
+    "region": "kentucky",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "servings": "Serves 1",
+    "wood": "None",
+    "pitTemp": "No pit — bar",
+    "finish": "Shaken cold over a big cube",
+    "school": "Bourbon Country",
+    "summary": "Bourbon, lemon, and honey syrup shaken cold over a big cube.",
+    "story": "Honey does the sweetening here, lemon keeps it bright. Amounts are starting picks. Adults only.",
+    "ingredients": [
+      {
+        "group": "The drink (adults only)",
+        "items": [
+          "2 oz (4 tablespoons) bourbon",
+          "3/4 oz (1 1/2 tablespoons) fresh lemon juice, about 1/2 a lemon",
+          "3/4 oz (1 1/2 tablespoons) honey syrup (3 parts honey to 1 part warm water, stirred till dissolved)",
+          "Ice for shaking, plus 1 big cube in the glass",
+          "Lemon peel or wheel, optional"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Shake",
+        "body": "Put bourbon, lemon, and honey syrup in a shaker with ice. Shake hard 15 seconds."
+      },
+      {
+        "title": "Serve",
+        "body": "Strain over a big cube in a rocks glass. Lemon peel if you want it."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Bottle pick",
+        "text": "Maker's Mark wheated sweet with honey — starting pick."
+      },
+      {
+        "voice": "Sweet pick",
+        "text": "Honey syrup 3 to 1 is rich, 1 to 1 is lighter. Syrup 3/4 oz lead, 1/2 oz tarter."
+      }
+    ],
+    "image": "/images/ember-gold-rush.jpg"
+  },
+  {
+    "title": "Ember Bourbon Smash",
+    "slug": "ember-bourbon-smash",
+    "region": "kentucky",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "servings": "Serves 1",
+    "wood": "None",
+    "pitTemp": "No pit — bar",
+    "finish": "Frosty, ice domed, mint on top",
+    "school": "Bourbon Country",
+    "summary": "Bourbon, muddled lemon, and mint over crushed ice — a porch classic.",
+    "story": "A smash is muddled fruit and mint under crushed ice. Amounts are starting picks. Adults only.",
+    "ingredients": [
+      {
+        "group": "The drink (adults only)",
+        "items": [
+          "2 oz (4 tablespoons) bourbon",
+          "1/2 a lemon, cut in 4 wedges (or 3/4 oz / 1 1/2 tablespoons lemon juice)",
+          "3/4 oz (1 1/2 tablespoons) simple syrup",
+          "6 to 8 fresh mint leaves, plus a mint sprig for the top",
+          "Crushed ice, packed, about 1 1/2 cups"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Muddle",
+        "body": "Put lemon wedges and syrup in a sturdy glass, muddle to juice them. Add mint, press gentle 5 or 6 times — do not shred."
+      },
+      {
+        "title": "Frost it",
+        "body": "Add bourbon, fill with crushed ice, stir till frosty."
+      },
+      {
+        "title": "Dome it",
+        "body": "Pack more crushed ice in a dome on top, mint sprig in the top."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Bottle pick",
+        "text": "Four Roses or Maker's Mark — starting picks, your taste wins."
+      },
+      {
+        "voice": "Syrup pick",
+        "text": "3/4 oz syrup is the lead, 1/2 oz tarter. Lemon wedges muddled or juice only, your call."
+      }
+    ],
+    "image": "/images/ember-bourbon-smash.jpg"
+  },
+  {
+    "title": "Ember Smoked Swedish Meatballs",
+    "slug": "ember-smoked-swedish-meatballs",
+    "region": "backyard",
+    "protein": "beef",
+    "difficulty": "easy",
+    "hours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "servings": "Serves 6",
+    "wood": "Apple or pecan, light",
+    "pitTemp": "250°F indirect",
+    "finish": "160°F inside, finished in cream gravy",
+    "school": "Backyard comfort",
+    "summary": "Small beef-and-pork meatballs kissed with light smoke, then finished in a creamy brown gravy with lingonberry or cranberry on the side — comfort food, Smoke-Ember way.",
+    "story": "Swedish meatballs are small, tender, and warm with allspice. A light kiss of smoke, then cream gravy does the rest. Amounts are starting picks — taste and adjust.",
+    "ingredients": [
+      {
+        "group": "Meatballs",
+        "items": [
+          "1 lb ground beef (80/20)",
+          "1/2 lb ground pork",
+          "1/2 cup plain breadcrumbs or panko",
+          "1/3 cup whole milk",
+          "1 large egg",
+          "1/2 small yellow onion, grated fine, about 1/4 cup",
+          "1 teaspoon kosher salt",
+          "1/2 teaspoon black pepper",
+          "1/4 teaspoon ground allspice",
+          "1/8 teaspoon ground nutmeg",
+          "1 teaspoon Worcestershire sauce",
+          "1 tablespoon butter, for browning, optional"
+        ]
+      },
+      {
+        "group": "Cream gravy",
+        "items": [
+          "3 tablespoons butter",
+          "3 tablespoons all-purpose flour",
+          "2 cups beef broth",
+          "1/2 cup heavy cream",
+          "1 teaspoon Worcestershire sauce",
+          "1 teaspoon Dijon mustard, optional",
+          "1/2 teaspoon kosher salt, to taste",
+          "1/4 teaspoon black pepper"
+        ]
+      },
+      {
+        "group": "To serve",
+        "items": [
+          "Buttered egg noodles or mashed potatoes",
+          "Lingonberry jam, or whole-berry cranberry sauce as the easy swap",
+          "Chopped parsley"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Soak the crumbs",
+        "body": "Stir breadcrumbs and milk together, rest 5 minutes till paste-like. This keeps them tender."
+      },
+      {
+        "title": "Mix gentle",
+        "body": "Add beef, pork, egg, onion, salt, pepper, allspice, nutmeg, and Worcestershire. Mix with your hands just till combined — overmixing makes them tough."
+      },
+      {
+        "title": "Roll small",
+        "body": "1 tablespoon scoops, about 1-inch balls, roughly 36 meatballs. Chill 20 to 30 minutes on a tray so they hold on the pit."
+      },
+      {
+        "title": "Smoke light",
+        "body": "Indirect at 250°F, apple or pecan wood, one palm-sized chunk — light smoke, these are small. On a rack or in cast iron so they don't fall through. 45 to 60 minutes, till 160°F inside and lightly browned. Cold meat on the pit."
+      },
+      {
+        "title": "Make the gravy",
+        "body": "Melt butter in a skillet, whisk in flour 1 to 2 minutes till pale gold. Slowly whisk in beef broth, simmer 3 to 5 minutes till it coats a spoon. Stir in cream, Worcestershire, Dijon if using, salt, and pepper."
+      },
+      {
+        "title": "Finish together",
+        "body": "Add the smoked meatballs to the gravy, simmer low 5 to 10 minutes so they soak it up. Don't boil hard or the cream can break."
+      },
+      {
+        "title": "Serve",
+        "body": "Over buttered egg noodles or mashed potatoes, extra gravy spooned over, jam on the side, parsley on top."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Meat pick",
+        "text": "Beef and pork is classic tender. All-beef is firmer. Veal is traditional but pricey and hard to find."
+      },
+      {
+        "voice": "Smoke pick",
+        "text": "Apple or pecan light is the lead, hickory is stronger. Small meatballs take smoke fast — easy to overdo."
+      },
+      {
+        "voice": "Gravy pick",
+        "text": "Cream 1/2 cup is rich, 1/4 cup lighter. Dijon in or out, your call."
+      },
+      {
+        "voice": "Jam pick",
+        "text": "Lingonberry is true Swedish, cranberry sauce is what everybody can find."
+      },
+      {
+        "voice": "Make-ahead",
+        "text": "Meatballs smoke and freeze plain. Make the gravy fresh when serving. Rest 5 minutes in the gravy off the heat — it thickens a touch."
+      }
+    ],
+    "image": "/images/ember-smoked-swedish-meatballs.jpg"
   }
 ]
