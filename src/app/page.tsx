@@ -33,6 +33,7 @@ const simpleTiles = [
   { label: "Rubs", href: "/recipes?protein=rubs", image: "/images/ember-house-rub.jpg" },
   { label: "Sauces", href: "/recipes?protein=sauces", image: "/images/kc-sauce.jpg" },
   { label: "Tips", href: "/wisdom", image: "/images/ember-pulled-pork.jpg" },
+  { label: "Bourbon", href: "/bourbon", image: "/images/ember-old-fashioned.jpg" },
   { label: "My Cooks", href: "/cooks", image: "/images/cherry-dr-pepper-turkey.jpg" },
 ];
 const startHere = [
@@ -227,6 +228,7 @@ export default function HomePage() {
         <nav aria-label="More" className="flex flex-wrap gap-x-5 gap-y-2 text-base font-semibold">
           <TrackedLink target="more_friends_family" href="/friends-and-family" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Friends &amp; Family</TrackedLink>
           <TrackedLink target="more_drinks" href="/drinks" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Drinks</TrackedLink>
+          <TrackedLink target="more_bourbon" href="/bourbon" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Bourbon Country</TrackedLink>
           <TrackedLink target="more_cook_calculator" href="#calculator" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Cook calculator</TrackedLink>
           <TrackedLink target="more_tonight_picker" href="#top" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Tonight picker</TrackedLink>
           <TrackedLink target="more_competitions" href="/competitions" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Competitions</TrackedLink>
