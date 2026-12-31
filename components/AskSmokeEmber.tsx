@@ -13,13 +13,57 @@ const RULES: {k:string[]; title:string; body:string}[] = [
  {k:["wood","chips","chunks"],title:"Wood — Smoke-Ember way",body:"Oak or hickory for beef and pork, apple or pecan for chicken. Poultry wood palm-sized, chips one small handful dry, no reloading, no soaked chips."},
 ];
 const CHIPS=["How long for ribs?","Should I wrap?","Brisket temp and time","Chicken wood and temp","What binder?"];
+// ask-ranking-start
+const STOP=new Set(["how","long","what","when","where","why","should","would","could","does","did","temp","temperature","time","cook","cooking","cooked","smoke","smoked","smoking","the","for","and","with","without","wood","pit","grill","recipe","best","way","make","making","need","want","about","many","much","hours","hour","degrees","internal","done","finish","please","tell","give","show","your","you","can","get","use","using","at","on","in","to","of","a","an","is","it","do","i"]);
+const DERIVATIVE=["jerky","nachos","hash","injection","spritz","beans","brine","mop","salad","soup","dip","pizza","chili","sliders","sandwich","philly","pot pie","dumplings","enchiladas","meatloaf","stuffing","leftover","glaze","sauce","rub","marinade","baked potatoes","pumpkins"];
+function askWords(query:string){return query.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>1&&!STOP.has(w));}
+function canonicalBoost(slug:string,words:string[]){
+ const only=(allowed:string[])=>words.length>0&&words.every(w=>allowed.includes(w));
+ if(only(["brisket"])) return slug==="central-texas-brisket"?60:slug==="poor-mans-brisket"?20:0;
+ if(only(["rib","ribs","baby","back","spare","spareribs"])){
+  if(words.includes("spare")||words.includes("spareribs")) return slug==="dry-rub-spare-ribs"?60:slug==="kc-spare-ribs"?40:slug==="smoked-baby-back-ribs"?15:0;
+  return slug==="smoked-baby-back-ribs"?60:slug==="dry-rub-spare-ribs"?45:slug==="kc-spare-ribs"?35:0;
+ }
+ if(only(["chicken"])) return slug==="alabama-white-chicken"?60:slug==="smoked-barbecue-chicken"?45:slug==="competition-chicken"?30:0;
+ if(only(["pulled","pork"])) return slug==="ember-pulled-pork"?60:slug==="championship-pulled-pork"?45:slug==="carolina-pulled-pork"?35:0;
+ if(only(["ham"])) return slug==="holiday-smoked-ham"?55:slug==="smoked-christmas-ham"?45:slug==="brunos-double-smoked-ham"?35:0;
+ if(only(["turkey"])) return slug==="smoked-turkey"?55:slug==="ember-smoked-turkey-breast"?35:0;
+ if(only(["pork","loin"])) return slug==="smoked-pork-loin"?55:0;
+ if(only(["salmon"])) return slug==="cedar-plank-salmon"?55:0;
+ return 0;
+}
+function hasWord(text:string,w:string){const stem=w.endsWith("s")?w.slice(0,-1):w;return text.split(/[^a-z0-9]+/).some(t=>t===w||t===stem||t===stem+"s");}
+function scoreRecipes(recipes:R[],query:string){
+ const words=askWords(query); if(!words.length) return [];
+ if(words.every(w=>["wrap","wrapping","foil","paper","binder","mustard","heinz","rest","resting"].includes(w))) return [];
+ const phrase=words.join(" ");
+ return recipes.map(r=>{
+  let s=canonicalBoost(r.slug,words); const boost=s; let matched=boost>0;
+  const t=r.title.toLowerCase(); const slug=r.slug.replace(/-/g," ");
+  if((" "+t.replace(/[^a-z0-9]+/g," ")+" ").includes(" "+phrase+" ")||(" "+slug+" ").includes(" "+phrase+" ")) s+=15;
+  words.forEach(w=>{
+   if(hasWord(t,w)){s+=10;matched=true;}
+   if(hasWord(slug,w)){s+=8;matched=true;}
+   if(r.protein===w) s+=3;
+   if(hasWord((r.summary||"").toLowerCase(),w)) s+=1;
+  });
+  // Plain-meat questions should not land on a derivative/component recipe
+  // (jerky, nachos, injection, sauce...) unless that word was asked for.
+  DERIVATIVE.forEach(d=>{
+   const component=["sauce","rub","glaze","brine","mop","injection","spritz","marinade"].includes(d);
+   const hit=component?(slug.endsWith(" "+d)||t.endsWith(d)):(t.includes(d)||slug.includes(d));
+   if(hit&&!phrase.includes(d)) s-=45;
+  });
+  return {r,s:matched?s:0};
+ }).filter(x=>x.s>0).sort((a,b)=>b.s-a.s||a.r.title.localeCompare(b.r.title)).slice(0,5).map(x=>x.r);
+}
+// ask-ranking-end
 export default function AskSmokeEmber(){
  const [recipes,setRecipes]=useState<R[]>([]); const [q,setQ]=useState(""); const [asked,setAsked]=useState("");
  useEffect(()=>{fetch("/api/catalog").then(r=>r.json()).then(d=>setRecipes(d.recipes||[])).catch(()=>{});},[]);
  const query=(asked||"").toLowerCase();
  const rule=RULES.find(r=>r.k.some(k=>query.includes(k)));
- const words=query.replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>2&&!["how","long","what","temp","temperature","time","cook","smoke","smoked","the","for","and"].includes(w));
- const scored=recipes.map(r=>{let s=0;const t=r.title.toLowerCase();words.forEach(w=>{if(t.includes(w))s+=5;if(r.slug.includes(w))s+=4;if(r.protein.includes(w))s+=2;if((r.summary||"").toLowerCase().includes(w))s+=1;});return{r,s};}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,5).map(x=>x.r);
+ const scored=scoreRecipes(recipes,query);
  const top=scored[0];
  const talk=()=>{const SR=(window as any).SpeechRecognition||(window as any).webkitSpeechRecognition; if(!SR){alert("Talk button is not supported on this browser. Type it instead.");return;} const rec=new SR(); rec.lang="en-US"; rec.onresult=(e:any)=>{const text=e.results[0][0].transcript; setQ(text); setAsked(text);}; rec.start();};
  return <div className="mx-auto max-w-3xl px-4 py-8">
