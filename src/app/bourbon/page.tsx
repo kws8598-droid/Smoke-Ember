@@ -28,6 +28,9 @@ export default function BourbonPage() {
         <p className="text-xs font-semibold uppercase tracking-[0.22em] text-subtle">Lawrenceburg, Kentucky</p>
         <h1 className="mt-2 font-display text-5xl italic">Bourbon Country</h1>
         <p className="mt-3 max-w-xl text-parchment/80">We live in bourbon country, so bourbon gets its own page — the classic drinks, porch mixes, bourbon on the pit, and the sweets. Pull up a chair.</p>
+        <div className="relative mt-6 aspect-[3/2] overflow-hidden rounded-3xl border border-ember/30 shadow-md">
+          <Image src="/images/bourbon-country-header.jpg" alt="Bourbon bottles and glasses on a rustic Kentucky table" fill priority sizes="(max-width: 1152px) 100vw, 1152px" className="object-cover" />
+        </div>
         <p className="mt-4 text-sm font-semibold text-subtle">{total} bourbon recipes</p>
         <div className="mt-6 rounded-2xl border border-ember/30 bg-bark p-5 sm:p-6">
           <h2 className="font-display text-2xl italic text-cream">Which bottle for what</h2>
