@@ -21,17 +21,17 @@ export default function BourbonPage() {
     <main className="page-light relative">
       <div aria-hidden className="pointer-events-none fixed inset-0">
         <Image src="/images/homepage-wood-bg.jpg" alt="" fill sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-cream/25" />
+        <div className="absolute inset-0 bg-black/45" />
       </div>
       <div className="relative mx-auto max-w-6xl px-4 py-12">
         <BackButton fallback="/" />
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-subtle">Lawrenceburg, Kentucky</p>
-        <h1 className="mt-2 font-display text-5xl italic">Bourbon Country</h1>
-        <p className="mt-3 max-w-xl text-parchment/80">We live in bourbon country, so bourbon gets its own page — the classic drinks, porch mixes, bourbon on the pit, and the sweets. Pull up a chair.</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">Lawrenceburg, Kentucky</p>
+        <h1 className="mt-2 font-display text-5xl italic text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">Bourbon Country</h1>
+        <p className="mt-3 max-w-xl text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">We live in bourbon country, so bourbon gets its own page — the classic drinks, porch mixes, bourbon on the pit, and the sweets. Pull up a chair.</p>
         <div className="relative mt-6 aspect-[3/2] overflow-hidden rounded-3xl border border-ember/30 shadow-md">
           <Image src="/images/bourbon-country-header.jpg" alt="Bourbon bottles and glasses on a rustic Kentucky table" fill priority sizes="(max-width: 1152px) 100vw, 1152px" className="object-cover" />
         </div>
-        <p className="mt-4 text-sm font-semibold text-subtle">{total} bourbon recipes</p>
+        <p className="mt-4 text-sm font-semibold text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">{total} bourbon recipes</p>
         <div className="mt-6 rounded-2xl border border-ember/30 bg-bark p-5 sm:p-6">
           <h2 className="font-display text-2xl italic text-cream">Which bottle for what</h2>
           <ul className="mt-2 max-w-2xl list-disc space-y-1 pl-5 text-parchment/85">
@@ -46,8 +46,8 @@ export default function BourbonPage() {
           if (items.length === 0) return null;
           return (
             <section key={section.title} className="mt-10">
-              <h2 className="font-display text-4xl italic">{section.title}</h2>
-              <p className="mt-1 text-parchment/80">{section.note}</p>
+              <h2 className="font-display text-4xl italic text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">{section.title}</h2>
+              <p className="mt-1 text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">{section.note}</p>
               <div className="mt-4 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">
                 {items.map((r) => r && <RecipeCard key={r.slug} recipe={r} />)}
               </div>
