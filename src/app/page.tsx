@@ -211,11 +211,11 @@ export default function HomePage() {
           <div className="mt-3 grid gap-0 md:grid-cols-2">{cards.map((r) => r && <RecipeCard key={r.slug} recipe={r} section="featured" />)}</div>
         </div>
       </section>
-      {/* Snowy Christmas backdrop: runs through Pull up a chair to the countdown catch-up. Sticky full-screen frame so the wide banner stays focused the whole way down instead of stretching/zooming over this tall section (Kelly Dec 16). No overflow-hidden on the wrapper — that breaks sticky. */}
+      {/* Country barbecue backdrop (Kelly Jan 1, 2027): existing offset-smoker-at-dusk picture behind Pull up a chair, replacing the snowy Christmas banner. Sticky full-screen frame so the wide picture stays focused the whole way down instead of stretching/zooming over this tall section. No overflow-hidden on the wrapper — that breaks sticky. Christmas banner file kept in repo for next season. */}
       <div className="relative">
         <div aria-hidden className="pointer-events-none absolute inset-0">
           <div className="sticky top-0 h-[100svh] overflow-hidden">
-            <Image src="/images/christmas-banner.jpg" alt="" fill sizes="100vw" className="object-cover object-center" />
+            <Image src="/images/pull-up-chair-country.jpg" alt="" fill sizes="100vw" className="object-cover object-center" />
             <div className="absolute inset-0 bg-gradient-to-b from-ink/45 via-ink/25 to-ink/55" />
             <div className="absolute inset-0 bg-gradient-to-r from-ink/40 via-transparent to-transparent" />
           </div>
