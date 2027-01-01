@@ -3,7 +3,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Recipe } from "@/lib/types";
 
 type Segment = { title: string; body: string; speak: string };
-type Rec = { start: () => void; stop: () => void; continuous: boolean; interimResults: boolean; lang: string; onresult: ((e: any) => void) | null; onend: (() => void) | null; onerror: (() => void) | null };
+type RecEvent = { results?: ArrayLike<ArrayLike<{ transcript?: string }>> };
+type Rec = { start: () => void; stop: () => void; continuous: boolean; interimResults: boolean; lang: string; onresult: ((e: RecEvent) => void) | null; onend: (() => void) | null; onerror: (() => void) | null };
+type RecCtor = new () => Rec;
 
 function clean(s: string) {
   return s.replace(/°F/g, " degrees").replace(/\bBBQ\b/g, "barbecue").replace(/\s+/g, " ").trim();
@@ -28,6 +30,8 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
   const idxRef = useRef(0);
   const openRef = useRef(false);
   const lockRef = useRef<{ release: () => Promise<void> } | null>(null);
+  const startRecRef = useRef<(() => void) | null>(null);
+  const closeRef = useRef<(() => void) | null>(null);
 
   const segments = useMemo<Segment[]>(() => {
     const segs: Segment[] = [{
@@ -67,11 +71,12 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
 
   const startRec = useCallback(() => {
     if (!openRef.current || recRef.current) return;
-    const Ctor = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+    const w = window as unknown as { SpeechRecognition?: RecCtor; webkitSpeechRecognition?: RecCtor };
+    const Ctor = w.SpeechRecognition || w.webkitSpeechRecognition;
     if (!Ctor) return;
     const rec: Rec = new Ctor();
     rec.continuous = false; rec.interimResults = false; rec.lang = "en-US";
-    rec.onresult = (e: any) => {
+    rec.onresult = (e: RecEvent) => {
       const said = String(e.results?.[0]?.[0]?.transcript ?? "").toLowerCase();
       if (/\b(next|continue|go on)\b/.test(said)) go(idxRef.current + 1);
       else if (/\b(back|previous)\b/.test(said)) go(idxRef.current - 1);
@@ -85,7 +90,6 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
     recRef.current = rec;
     try { rec.start(); setListening(true); } catch { recRef.current = null; }
   }, [go, recipe, speak]);
-  const startRecRef = useRef(startRec);
   startRecRef.current = startRec;
 
   const close = useCallback(() => {
@@ -95,7 +99,6 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
     setSpeaking(false);
     lockRef.current?.release().catch(() => {}); lockRef.current = null;
   }, [stopRec]);
-  const closeRef = useRef(close);
   closeRef.current = close;
 
   async function start() {
