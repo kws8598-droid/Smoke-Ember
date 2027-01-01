@@ -27192,5 +27192,96 @@
       }
     ],
     "image": "/images/ember-cajun-dirty-cabbage.jpg"
+  },
+  {
+    "title": "Ember Dr Pepper Baked Beans",
+    "slug": "ember-dr-pepper-baked-beans",
+    "region": "backyard",
+    "protein": "pork",
+    "difficulty": "easy",
+    "hours": {
+      "min": 2,
+      "max": 2.5
+    },
+    "servings": "8-10",
+    "wood": "Hickory or apple",
+    "pitTemp": "250-275°F",
+    "finish": "Thick, glossy sauce clinging to the beans, bacon crisp on top",
+    "school": null,
+    "summary": "Sweet and spicy baked beans with bacon, jalapeños, and a Dr Pepper glaze cooked down right in the pot — made for brisket, ribs, and pulled pork plates.",
+    "story": "Our own Smoke and Ember version, written down plain. Sweet from the Dr Pepper and brown sugar, spicy from jalapeños cooked with the onion — that sweet-heat balance is the whole point. Amounts are starting picks — taste and adjust.",
+    "ingredients": [
+      {
+        "group": "Beans and bacon",
+        "items": [
+          "8 slices thick-cut bacon (about 8 oz), cut in 1/2-inch pieces",
+          "1 medium yellow onion, diced (about 1 1/2 cups)",
+          "2 jalapeños, diced (seeds in for more heat, out for milder)",
+          "2 cloves garlic, minced",
+          "3 cans (15 oz each) pinto beans, drained and rinsed",
+          "1 can (15 oz) navy beans, drained and rinsed"
+        ]
+      },
+      {
+        "group": "Dr Pepper sauce",
+        "items": [
+          "1 1/2 cups Dr Pepper (12 oz can), regular, not diet",
+          "1/3 cup packed brown sugar",
+          "1/4 cup ketchup",
+          "2 Tbsp yellow mustard",
+          "2 Tbsp apple cider vinegar",
+          "1 Tbsp Worcestershire sauce",
+          "1 tsp smoked paprika",
+          "1/2 tsp black pepper",
+          "1/4 tsp cayenne pepper, optional for extra heat",
+          "1/2 tsp kosher salt, plus more to taste at the end"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Render the bacon",
+        "body": "In a Dutch oven or deep cast-iron skillet over medium heat, cook bacon 8-10 minutes until crisp. Lift bacon out to a plate; leave about 2 Tbsp drippings in the pot."
+      },
+      {
+        "title": "Soften the vegetables",
+        "body": "Cook onion and jalapeños in the drippings 5-6 minutes until soft. Stir in garlic for 30 seconds."
+      },
+      {
+        "title": "Cook down the soda",
+        "body": "Pour in Dr Pepper, brown sugar, ketchup, mustard, vinegar, Worcestershire, paprika, black pepper, cayenne if using, and salt. Simmer 8-10 minutes, stirring now and then, until it thickens a little and looks glossy. Taste — it should be sweet with heat and tang behind it."
+      },
+      {
+        "title": "Beans in",
+        "body": "Stir in pinto and navy beans and half the bacon. Bring back to a gentle simmer."
+      },
+      {
+        "title": "Smoke them",
+        "body": "Set the pot uncovered on the pit at 250-275°F with hickory or apple wood. Cook 2 to 2 1/2 hours, stirring every 30-40 minutes, until the sauce is thick and clings to the beans and the top has darkened. If it gets too thick, stir in a splash of Dr Pepper or water, 1/4 cup at a time. Oven works at 325°F about 1 1/2 hours."
+      },
+      {
+        "title": "Finish and rest",
+        "body": "Scatter the rest of the crisp bacon over the top. Rest 10-15 minutes off the heat — they thicken as they sit. Taste for salt and vinegar before serving."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Pit note",
+        "text": "Regular Dr Pepper only; diet soda cooks down bitter and thin."
+      },
+      {
+        "voice": "Sweet and spicy",
+        "text": "Jalapeño seeds in for more heat, out for milder. Cherry Dr Pepper is the sweeter option — cut brown sugar to 1/4 cup if using it."
+      },
+      {
+        "voice": "Pit note",
+        "text": "For a meatier pot, stir in 1 cup chopped leftover brisket, pulled pork, or ham when the beans go in. Too sweet? A teaspoon more vinegar at the end fixes it faster than more salt."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Leftovers keep 4 days in the fridge and reheat covered at 300°F until bubbling."
+      }
+    ],
+    "image": "/images/ember-dr-pepper-baked-beans.jpg"
   }
 ]
