@@ -235,6 +235,7 @@ export default function HomePage() {
           <TrackedLink target="more_friends_family" href="/friends-and-family" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Friends &amp; Family</TrackedLink>
           <TrackedLink target="more_drinks" href="/drinks" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Drinks</TrackedLink>
           <TrackedLink target="more_bourbon" href="/bourbon" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Bourbon Country</TrackedLink>
+          <TrackedLink target="more_gear_news" href="/gear" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Gear &amp; News — charcoal, smokers, tools</TrackedLink>
           <TrackedLink target="more_cook_calculator" href="#calculator" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Cook calculator</TrackedLink>
           <TrackedLink target="more_tonight_picker" href="#top" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Tonight picker</TrackedLink>
           <TrackedLink target="more_competitions" href="/competitions" className="text-cream underline decoration-ember decoration-2 underline-offset-4 hover:text-ember-hot">Competitions</TrackedLink>
