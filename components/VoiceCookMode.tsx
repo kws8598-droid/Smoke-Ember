@@ -7,8 +7,8 @@ type RecEvent = { results?: ArrayLike<ArrayLike<{ transcript?: string }>> };
 type Rec = { start: () => void; stop: () => void; continuous: boolean; interimResults: boolean; lang: string; onresult: ((e: RecEvent) => void) | null; onend: (() => void) | null; onerror: (() => void) | null };
 type RecCtor = new () => Rec;
 
-function clean(s: string) {
-  return s.replace(/°F/g, " degrees").replace(/\bBBQ\b/g, "barbecue").replace(/\s+/g, " ").trim();
+function clean(s?: string | null) {
+  return (s ?? "").replace(/°F/g, " degrees").replace(/\bBBQ\b/g, "barbecue").replace(/\s+/g, " ").trim();
 }
 function durationMinutes(text: string): number | null {
   const m = text.match(/(\d+(?:\.\d+)?)\s*(?:-|–|to)?\s*(\d+(?:\.\d+)?)?\s*(hours?|hrs?|minutes?|mins?|seconds?|secs?)\b/i);
@@ -36,8 +36,8 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
   const segments = useMemo<Segment[]>(() => {
     const segs: Segment[] = [{
       title: recipe.title,
-      body: `Pit: ${recipe.pitTemp}. Wood: ${recipe.wood}. Done: ${recipe.finish}. Serves ${recipe.servings}.`,
-      speak: `${recipe.title}. Pit ${clean(recipe.pitTemp)}. Wood ${clean(recipe.wood)}. Done when ${clean(recipe.finish)}. Say next, or tap Next.`,
+      body: `Pit: ${recipe.pitTemp ?? "see steps"}. Wood: ${recipe.wood ?? "your choice"}. Done: ${recipe.finish ?? "see steps"}. Serves ${recipe.servings}.`,
+      speak: `${recipe.title}. ${recipe.pitTemp ? `Pit ${clean(recipe.pitTemp)}.` : ""} ${recipe.wood ? `Wood ${clean(recipe.wood)}.` : ""} ${recipe.finish ? `Done when ${clean(recipe.finish)}.` : ""} Say next, or tap Next.`,
     }];
     (recipe.ingredients ?? []).forEach((g) => {
       segs.push({ title: `Ingredients — ${g.group}`, body: g.items.join("\n"), speak: `Ingredients, ${g.group}. ${g.items.map(clean).join(". ")}.` });
@@ -45,7 +45,7 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
     (recipe.steps ?? []).forEach((s, i) => {
       segs.push({ title: `Step ${i + 1}: ${s.title}`, body: s.body, speak: `Step ${i + 1}. ${clean(s.title)}. ${clean(s.body)}` });
     });
-    segs.push({ title: "That's the cook", body: `Done: ${recipe.finish}. Resting is still cooking — don't rush the rest.`, speak: `That's the cook. Done when ${clean(recipe.finish)}. Resting is still cooking. Don't rush the rest.` });
+    segs.push({ title: "That's the cook", body: `Done: ${recipe.finish ?? "see steps"}. Resting is still cooking — don't rush the rest.`, speak: `That's the cook. ${recipe.finish ? `Done when ${clean(recipe.finish)}.` : ""} Resting is still cooking. Don't rush the rest.` });
     return segs;
   }, [recipe]);
 
@@ -81,7 +81,7 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
       if (/\b(next|continue|go on)\b/.test(said)) go(idxRef.current + 1);
       else if (/\b(back|previous)\b/.test(said)) go(idxRef.current - 1);
       else if (/\b(repeat|again)\b/.test(said)) go(idxRef.current);
-      else if (/temp/.test(said)) speak(`Pit ${recipe.pitTemp}. Done when ${recipe.finish}.`);
+      else if (/temp/.test(said)) speak(`Pit ${recipe.pitTemp ?? "see the steps"}. Done when ${recipe.finish ?? "the steps say so"}.`);
       else if (/how long|time/.test(said)) speak(`This cook runs about ${recipe.hours.min} to ${recipe.hours.max} hours.`);
       else if (/stop|close|done listening/.test(said)) closeRef.current?.();
     };
@@ -147,7 +147,7 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
         <button type="button" onClick={() => go(idx + 1)} disabled={idx === segments.length - 1} className="rounded-xl bg-ember px-3 py-4 text-lg font-bold text-ink disabled:opacity-40">Next →</button>
       </div>
       <div className="mt-2 grid grid-cols-3 gap-2">
-        <button type="button" onClick={() => speak(`Pit ${recipe.pitTemp}. Done when ${recipe.finish}.`)} className="rounded-xl border border-white/15 px-3 py-3 text-parchment">What temp?</button>
+        <button type="button" onClick={() => speak(`Pit ${recipe.pitTemp ?? "see the steps"}. Done when ${recipe.finish ?? "the steps say so"}.`)} className="rounded-xl border border-white/15 px-3 py-3 text-parchment">What temp?</button>
         <button type="button" onClick={() => speak(`About ${recipe.hours.min} to ${recipe.hours.max} hours.`)} className="rounded-xl border border-white/15 px-3 py-3 text-parchment">How long?</button>
         {mins ? (
           <button type="button" onClick={() => { setTimerLeft(Math.round(mins * 60)); speak(`Timer set for ${mins} minutes.`); }} className="rounded-xl border border-ember px-3 py-3 font-semibold text-ember-hot">⏱ Timer {mins} min</button>
