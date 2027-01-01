@@ -16,7 +16,9 @@ const quotes = [
   { text: "Bark is a crust you earn.", slug: "building-bark" },
 ];
 const house = ["ember-house-rub", "ember-molasses-sauce", "ember-finishing-glaze", "honey-mustard-onion-sauce", "memphis-wet-sauce", "raspberry-chipotle-sauce"];
-const drinksSlugs = ["ember-santas-slush", "white-christmas-punch", "youre-a-mean-one-punch", "grinchmas-floats", "ember-cranberry-punch", "christmas-eve-crockpot-hot-chocolate", "mexican-hot-chocolate", "hot-maple-toddy", "hot-apple-toddy", "ember-spiced-apple-punch", "thanksgiving-punch", "sherbet-punch", "ember-halloween-punch", "halloween-smoked-cider", "southern-sweet-tea", "peach-sweet-tea", "blackberry-sweet-tea", "raspberry-sweet-tea", "cranberry-orange-sweet-tea", "real-lemonade", "watermelon-lemonade", "strawberry-lemonade", "blueberry-lemonade"];
+const drinksSlugs = ["southern-sweet-tea", "peach-sweet-tea", "blackberry-sweet-tea", "raspberry-sweet-tea", "cranberry-orange-sweet-tea", "real-lemonade", "watermelon-lemonade", "strawberry-lemonade", "blueberry-lemonade", "mexican-hot-chocolate", "hot-maple-toddy", "hot-apple-toddy", "ember-spiced-apple-punch", "thanksgiving-punch", "sherbet-punch", "ember-santas-slush", "white-christmas-punch", "youre-a-mean-one-punch", "grinchmas-floats", "ember-cranberry-punch", "christmas-eve-crockpot-hot-chocolate", "ember-halloween-punch", "halloween-smoked-cider"];
+// Christmas tucked away Jan 1, 2027 (Kelly): section + tile hidden, recipes and /christmas stay live. Flip SHOW_CHRISTMAS to true next season.
+const SHOW_CHRISTMAS = false;
 const christmasSlugs = ["ember-prime-rib-roast", "ember-cherry-dr-pepper-double-smoked-ham", "ember-star-studded-ham", "ember-pulled-pork", "cherry-dr-pepper-turkey", "southern-oyster-dressing", "central-texas-brisket", "jane-anns-oyster-casserole", "lebkuchen", "alabama-white-chicken", "eggnog-pie", "christmas-snack-mix", "white-christmas-punch", "youre-a-mean-one-punch", "grinchmas-floats", "smoked-baby-back-ribs", "ember-christmas-jelly-nougat", "bienenstich", "vanillekipferl", "cedar-plank-salmon", "black-forest-cheesecake", "little-debbie-christmas-tree-cheesecake", "ember-christmas-tree-sugar-cookies", "ember-christmas-cutout-cookies", "smoked-pork-loin", "ember-cranberry-brie-pull-apart-bread", "ember-honey-baked-ham", "ember-chocolate-turtles", "ember-kentucky-bourbon-balls", "juanitas-glazed-ham", "ember-cranberry-punch", "ember-santas-slush", "starlight-double-delight-cake", "ember-christmas-sugar-cookie-rolls", "ember-standing-rib-roast", "ember-crown-roast-of-pork", "ember-christmas-stollen", "ember-sugar-cookie-pull-apart-bread", "smoked-prime-rib", "ember-4-cheese-skillet-mac"];
 const gameSlugs = ["smoked-venison-backstrap", "bacon-wrapped-venison-bites", "smoked-alligator-tail", "smoked-duck", "smoked-venison-jerky", "deer-camp-sweet-heat-chili"];
 const breadSlugs = ["ember-parker-house-rolls", "ember-sweet-potato-rolls", "ember-classic-yeast-dinner-rolls", "ember-potato-rolls", "ember-honey-butter-rolls", "ember-buttermilk-biscuits", "ember-cathead-biscuits", "skillet-cornbread", "hush-puppies"];
@@ -24,7 +26,6 @@ const breadSlugs = ["ember-parker-house-rolls", "ember-sweet-potato-rolls", "emb
 
 const simpleTiles = [
   { label: "Recipes", href: "/recipes", image: "/images/brisket.jpg" },
-  { label: "Christmas", href: "/christmas", image: "/images/ember-honey-baked-ham.jpg" },
   { label: "Desserts", href: "/desserts", image: "/images/black-forest-cheesecake.jpg" },
   { label: "Wild Game", href: "/wild-game", image: "/images/jacobs-deer-roast.jpg" },
   { label: "Breads", href: "/breads", image: "/images/ember-buttermilk-biscuits.jpg" },
@@ -64,7 +65,7 @@ export default function HomePage() {
       return true;
     });
   const cards = dedupe(featured.map((s) => getRecipe(s)));
-  const christmas = dedupe(christmasSlugs.map((s) => getRecipe(s))).slice(0, 10);
+  const christmas = SHOW_CHRISTMAS ? dedupe(christmasSlugs.map((s) => getRecipe(s))).slice(0, 10) : [];
   const gameCards = dedupe(gameSlugs.map((s) => getRecipe(s))).slice(0, 4);
   const extraSides = dedupe(["cast-iron-green-beans", "mustard-potato-salad", "potlikker-collards", "memphis-bbq-spaghetti", "hush-puppies", "alabama-cheese-grits"].map((s) => getRecipe(s))).slice(0, 4);
   const breadCards = dedupe(breadSlugs.map((s) => getRecipe(s))).slice(0, 4);
