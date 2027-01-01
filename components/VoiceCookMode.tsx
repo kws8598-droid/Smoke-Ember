@@ -49,7 +49,7 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
     return segs;
   }, [recipe]);
 
-  const stopRec = useCallback(() => { try { recRef.current?.stop(); } catch {} setListening(false); }, []);
+  const stopRec = useCallback(() => { try { recRef.current?.stop(); } catch { /* ignore */ } setListening(false); }, []);
 
   const speak = useCallback((text: string) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
@@ -106,7 +106,7 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
     try {
       const nav = navigator as Navigator & { wakeLock?: { request: (t: "screen") => Promise<{ release: () => Promise<void> }> } };
       lockRef.current = (await nav.wakeLock?.request("screen")) ?? null;
-    } catch {}
+    } catch { /* ignore */ }
     speak(segments[0].speak);
   }
 
@@ -155,7 +155,7 @@ export default function VoiceCookMode({ recipe }: { recipe: Recipe }) {
           <button type="button" onClick={() => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); setSpeaking(false); startRec(); }} className="rounded-xl border border-white/15 px-3 py-3 text-parchment">🎙 Listen</button>
         )}
       </div>
-      <p className="mt-3 text-sm text-subtle">Reads only what's written in this recipe. Voice listening works best in Chrome on Android; buttons always work.</p>
+      <p className="mt-3 text-sm text-subtle">Reads only what is written in this recipe. Voice listening works best in Chrome on Android; buttons always work.</p>
     </div>
   );
 }
