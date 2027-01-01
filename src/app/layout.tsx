@@ -9,13 +9,14 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://smoke-ember.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://smoke-and-ember.com"),
   title: { default: "Smoke and Ember", template: "%s · Smoke and Ember" },
   description: "Pull up a chair. Regional BBQ, pitmaster sides, and the tricks the fire actually teaches.",
   applicationName: "Smoke and Ember",
   manifest: "/manifest.webmanifest",
   openGraph: {
     type: "website",
+    url: "https://smoke-and-ember.com",
     siteName: "Smoke and Ember",
     title: "Smoke and Ember",
     description: "Pull up a chair. Regional BBQ, pitmaster sides, and the tricks the fire actually teaches.",

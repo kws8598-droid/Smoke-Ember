@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import TonightPicker from "@/components/TonightPicker";
@@ -52,6 +53,11 @@ const weekendChallenge = {
   note: "Peas for luck on New Year's Day — simmered low with a smoked ham hock till creamy. Cornbread and greens alongside and that's the whole meal.",
   href: "/recipes/ember-smoked-ham-hock-black-eyed-peas",
   image: "/images/ember-smoked-ham-hock-black-eyed-peas.jpg",
+};
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: { url: "/" },
 };
 
 export default function HomePage() {

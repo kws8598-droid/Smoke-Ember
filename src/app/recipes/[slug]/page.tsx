@@ -15,10 +15,13 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!r) return { title: "Recipe" };
   const description = r.summary || r.story;
   const image = r.image || "/og.jpg";
+  const canonical = r.protein === "desserts" ? `/desserts/${r.slug}` : `/recipes/${r.slug}`;
   return {
     title: r.title,
     description,
+    alternates: { canonical },
     openGraph: {
+      url: canonical,
       title: r.title,
       description,
       type: "article",
