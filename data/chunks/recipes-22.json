@@ -26898,5 +26898,216 @@
       }
     ],
     "image": "/images/ember-smoked-swedish-meatballs.jpg"
+  },
+  {
+    "title": "Ember Boulevardier",
+    "slug": "ember-boulevardier",
+    "region": "kentucky",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "servings": "Serves 1",
+    "wood": "None",
+    "pitTemp": "No pit — bar",
+    "finish": "Stirred cold over a big cube, orange twist",
+    "school": "Bourbon Country",
+    "summary": "Bourbon, Campari, and sweet vermouth stirred cold — bitter, red, strong. A Negroni's bourbon cousin.",
+    "story": "Bourbon stands in for gin and holds its own against the Campari bite. Amounts are starting picks — taste and adjust. Adults only.",
+    "ingredients": [
+      {
+        "group": "The drink (adults only)",
+        "items": [
+          "1 1/2 oz (3 tablespoons) bourbon",
+          "1 oz (2 tablespoons) Campari",
+          "1 oz (2 tablespoons) sweet vermouth",
+          "Ice for stirring, plus 1 big cube in the glass",
+          "Orange peel twist"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Stir",
+        "body": "Put bourbon, Campari, and vermouth in a mixing glass with ice. Stir 30 seconds till cold — do not shake."
+      },
+      {
+        "title": "Serve",
+        "body": "Strain over a big cube in a rocks glass. Twist the orange peel over the top and drop it in."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Bottle pick",
+        "text": "Wild Turkey bold stands up to Campari bitterness, Four Roses is smoother — starting picks, your taste wins."
+      },
+      {
+        "voice": "Strength pick",
+        "text": "Bourbon 1 1/2 oz is the lead, 2 oz is stronger and more bourbon-forward. Equal parts 1/1/1 is the other classic. Big cube or up in a coupe, your call."
+      }
+    ],
+    "image": "/images/ember-boulevardier.jpg"
+  },
+  {
+    "title": "Ember Paper Plane",
+    "slug": "ember-paper-plane",
+    "region": "kentucky",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "servings": "Serves 1",
+    "wood": "None",
+    "pitTemp": "No pit — bar",
+    "finish": "Shaken frosty, strained into a coupe",
+    "school": "Bourbon Country",
+    "summary": "Bourbon, Aperol, amaro, and lemon in equal parts — bright, tart, easy drinking.",
+    "story": "Four equal pours, nothing to memorize. Amounts are starting picks — taste and adjust. Adults only.",
+    "ingredients": [
+      {
+        "group": "The drink (adults only)",
+        "items": [
+          "3/4 oz (1 1/2 tablespoons) bourbon",
+          "3/4 oz (1 1/2 tablespoons) Aperol",
+          "3/4 oz (1 1/2 tablespoons) amaro (Amaro Nonino classic, Averna swap)",
+          "3/4 oz (1 1/2 tablespoons) fresh lemon juice, about 1/2 a lemon",
+          "Ice for shaking",
+          "Lemon peel twist, optional"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Shake",
+        "body": "Put bourbon, Aperol, amaro, and lemon in a shaker with ice. Shake hard 15 seconds till frosty."
+      },
+      {
+        "title": "Serve",
+        "body": "Strain into a chilled coupe. Lemon twist if you want it."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Bottle pick",
+        "text": "Four Roses smooth or Maker's Mark wheated — starting picks."
+      },
+      {
+        "voice": "Amaro pick",
+        "text": "Nonino is the classic and lighter, Averna is easier to find and darker. Equal parts is the lead, bourbon bumped to 1 oz is stronger. Coupe or rocks over ice, your call."
+      }
+    ],
+    "image": "/images/ember-paper-plane.jpg"
+  },
+  {
+    "title": "Ember Brown Derby",
+    "slug": "ember-brown-derby",
+    "region": "kentucky",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "servings": "Serves 1",
+    "wood": "None",
+    "pitTemp": "No pit — bar",
+    "finish": "Shaken cold, grapefruit twist on top",
+    "school": "Bourbon Country",
+    "summary": "Bourbon, fresh grapefruit, and honey — tart, golden, Derby-named. A good Derby Day partner to the Mint Julep.",
+    "story": "Named for the Brown Derby, built for Derby Day. Amounts are starting picks — taste and adjust. Adults only.",
+    "ingredients": [
+      {
+        "group": "The drink (adults only)",
+        "items": [
+          "2 oz (4 tablespoons) bourbon",
+          "1 oz (2 tablespoons) fresh grapefruit juice, about 1/4 of a big grapefruit",
+          "1/2 oz (1 tablespoon) honey syrup (3 parts honey to 1 part warm water, stirred till dissolved)",
+          "Ice for shaking",
+          "Grapefruit peel twist"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Shake",
+        "body": "Put bourbon, grapefruit juice, and honey syrup in a shaker with ice. Shake hard 15 seconds."
+      },
+      {
+        "title": "Serve",
+        "body": "Strain into a chilled coupe. Grapefruit twist over the top."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Bottle pick",
+        "text": "Maker's Mark wheated sweet with honey, Four Roses smooth — starting picks."
+      },
+      {
+        "voice": "Sweet pick",
+        "text": "Honey syrup 1/2 oz is the lead, 3/4 oz sweeter. Grapefruit 1 oz lead, 1 1/2 oz tarter. Pink or red grapefruit is sweeter than white."
+      }
+    ],
+    "image": "/images/ember-brown-derby.jpg"
+  },
+  {
+    "title": "Ember New York Sour",
+    "slug": "ember-new-york-sour",
+    "region": "kentucky",
+    "protein": "sides",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "servings": "Serves 1",
+    "wood": "None",
+    "pitTemp": "No pit — bar",
+    "finish": "Golden sour, red wine layered on top",
+    "school": "Bourbon Country",
+    "summary": "A bourbon sour with a red wine layer floated on top — golden under, ruby over.",
+    "story": "The wine float is the whole show — pour it slow and it layers. Amounts are starting picks — taste and adjust. Adults only.",
+    "ingredients": [
+      {
+        "group": "The drink (adults only)",
+        "items": [
+          "2 oz (4 tablespoons) bourbon",
+          "3/4 oz (1 1/2 tablespoons) fresh lemon juice, about 1/2 a lemon",
+          "3/4 oz (1 1/2 tablespoons) simple syrup",
+          "1 egg white, optional for foam",
+          "1/2 oz (1 tablespoon) dry red wine, for the float",
+          "Ice for shaking, plus fresh ice in the glass",
+          "Lemon slice for the top"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Shake",
+        "body": "Put bourbon, lemon, syrup, and egg white if using in a shaker. With egg white, dry shake 15 seconds first, then add ice and shake 15 more. No egg white, just shake with ice 15 seconds."
+      },
+      {
+        "title": "Serve",
+        "body": "Strain over fresh ice in a rocks glass."
+      },
+      {
+        "title": "Float",
+        "body": "Float the red wine slow over the back of a spoon so it layers on top. Lemon slice on the rim."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Bottle pick",
+        "text": "Maker's Mark wheated sweet is the lead, same as the Ember Bourbon Sour. Wild Turkey is bolder."
+      },
+      {
+        "voice": "Layer pick",
+        "text": "Wine float 1/2 oz is the lead, 3/4 oz makes a thicker layer. Syrup 3/4 oz lead, 1/2 oz tarter. Egg white in for foam or out, your call."
+      }
+    ],
+    "image": "/images/ember-new-york-sour.jpg"
   }
 ]

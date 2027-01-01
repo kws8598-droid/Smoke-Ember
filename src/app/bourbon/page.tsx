@@ -8,7 +8,7 @@ import { useLiveCatalog } from "@/components/LiveCatalog";
 // Bourbon Country (Kelly, Dec 31, 2026): we live in bourbon country.
 // Curated list — new bourbon recipes get added here by slug.
 const sections: { title: string; note: string; slugs: string[] }[] = [
-  { title: "The Classics", note: "Old Fashioned, Mint Julep, and friends. Adults only, amounts are starting picks — taste and adjust.", slugs: ["ember-old-fashioned", "ember-mint-julep", "ember-manhattan", "ember-seelbach", "ember-gold-rush", "ember-bourbon-smash", "ember-bourbon-sour", "ember-kentucky-mule", "hot-maple-toddy"] },
+  { title: "The Classics", note: "Old Fashioned, Mint Julep, and friends. Adults only, amounts are starting picks — taste and adjust.", slugs: ["ember-old-fashioned", "ember-mint-julep", "ember-manhattan", "ember-seelbach", "ember-gold-rush", "ember-bourbon-smash", "ember-boulevardier", "ember-paper-plane", "ember-brown-derby", "ember-new-york-sour", "ember-bourbon-sour", "ember-kentucky-mule", "hot-maple-toddy"] },
   { title: "Porch Mixes", note: "Easy pours for the porch.", slugs: ["ember-bourbon-ale-8", "thanksgiving-punch"] },
   { title: "On the Pit", note: "Bourbon in the glaze, the sauce, and the cook.", slugs: ["ember-peach-bourbon-ham-glaze", "ember-spicy-bourbon-brown-sugar-smokies", "holiday-smoked-ham", "smoked-venison-backstrap", "halloween-pumpkin-spice-sauce"] },
   { title: "Sweet Shop", note: "Bourbon sweets, Derby and all year.", slugs: ["ember-kentucky-bourbon-balls", "bourbon-bread-pudding", "kentucky-chocolate-pecan-pie", "kerns-derby-pie"] },
