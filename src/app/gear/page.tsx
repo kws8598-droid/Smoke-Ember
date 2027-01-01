@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import BackButton from "@/components/BackButton";
 
@@ -44,7 +45,7 @@ function Section({
 }: {
   id: string;
   title: string;
-  children: React.ReactNode;
+  children: ReactNode;
 }) {
   return (
     <section id={id} className="mt-10 scroll-mt-24 rounded-2xl border border-ember/30 bg-bark p-5 sm:p-6">
