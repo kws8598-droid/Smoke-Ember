@@ -27283,5 +27283,172 @@
       }
     ],
     "image": "/images/ember-dr-pepper-baked-beans.jpg"
+  },
+  {
+    "title": "Ember Worcestershire Powder",
+    "slug": "ember-worcestershire-powder",
+    "region": "backyard",
+    "protein": "rubs",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.1,
+      "max": 0.1
+    },
+    "servings": "About 3/4 cup",
+    "wood": "None — pantry mix",
+    "pitTemp": "No pit — 5-minute mix",
+    "finish": "Even color, no clumps, tangy and savory",
+    "school": null,
+    "summary": "The tangy, savory Worcestershire flavor in dry form — shake it on steaks, burgers, and brisket, or stir it into beans and gravy without wetting the bark.",
+    "story": "Our own Smoke and Ember version, written down plain. Powdered vinegar and tamarind powder give it that Worcestershire tang. Amounts are starting picks — taste and adjust.",
+    "ingredients": [
+      {
+        "group": "The mix",
+        "items": [
+          "3 Tbsp powdered vinegar (white vinegar powder)",
+          "1 Tbsp tamarind powder",
+          "2 Tbsp brown sugar, packed, rubbed fine so it doesn't clump",
+          "2 Tbsp garlic powder",
+          "1 1/2 Tbsp onion powder",
+          "2 tsp fine sea salt, or less to taste",
+          "2 tsp ground black pepper, coarse if you have it",
+          "2 tsp mustard powder",
+          "1 tsp smoked paprika",
+          "1/2 tsp ground allspice",
+          "1/4 tsp ground cloves"
+        ]
+      },
+      {
+        "group": "Optional umami boost — pick one or none",
+        "items": [
+          "1 tsp mushroom powder, or",
+          "1/2 tsp anchovy powder if you can find it — that's the real Worcestershire backbone"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Break up the sugar",
+        "body": "Rub the brown sugar through a fine strainer or mash out every lump with a fork. Lumps now are clumps in the jar later."
+      },
+      {
+        "title": "Whisk it all",
+        "body": "Combine everything in a bowl and whisk a full minute. The vinegar powder, tamarind, and mustard want to sit in pockets — keep going until the color is even."
+      },
+      {
+        "title": "Jar it",
+        "body": "Funnel into a clean, bone-dry jar or shaker. Label it with the name and date. Keep it away from stove steam."
+      },
+      {
+        "title": "Use it",
+        "body": "Steaks and burgers: 1 to 2 tsp per pound, 15-30 minutes before cooking. Brisket or chuck: dust over your regular salt-and-pepper rub. Beans, gravy, meatloaf: start with 1 Tbsp per pot or pound, taste, add more. As a sauce stand-in: whisk 1 tsp powder into 1 Tbsp warm water and let it sit 5 minutes."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Pit note",
+        "text": "Powdered vinegar and tamarind are the trick — they make it taste like Worcestershire instead of just seasoned salt."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Brown sugar and vinegar powder clump in humidity. A food-safe silica packet in the jar, or a half batch, fixes it."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Sugar in the mix means watch high-heat searing — add it after the flip if the crust darkens too fast. Keeps about 3 months at full punch."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Too tangy? Cut vinegar powder to 2 Tbsp next batch. Too sweet? Brown sugar down to 1 Tbsp. Write what you changed on the jar."
+      }
+    ],
+    "image": "/images/ember-worcestershire-powder.jpg"
+  },
+  {
+    "title": "Ember Blackberry Dr Pepper Chicken",
+    "slug": "ember-blackberry-dr-pepper-chicken",
+    "region": "backyard",
+    "protein": "poultry",
+    "difficulty": "easy",
+    "hours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "servings": "4-6",
+    "wood": "Apple, cherry, or pecan — palm-sized piece",
+    "pitTemp": "300-325°F",
+    "finish": "Thighs 175°F+, skin crisp, glaze tacky not burnt",
+    "school": null,
+    "summary": "Sweet and spicy chicken thighs with a Blackberry Dr Pepper glaze, jalapeño heat, and whole blackberries to finish — made to sit beside Dr Pepper baked beans.",
+    "story": "Our own Smoke and Ember version, written down plain. Blackberry Dr Pepper is a permanent flavor now, and the jalapeño keeps the sweetness honest. Amounts are starting picks — taste and adjust.",
+    "ingredients": [
+      {
+        "group": "Chicken",
+        "items": [
+          "3 lb bone-in skin-on chicken thighs (about 8)",
+          "1 Tbsp Heinz 57, thin, as binder",
+          "2 Tbsp sweet barbecue rub, low salt",
+          "1 tsp kosher salt if rub is unsalted",
+          "1/2 tsp black pepper",
+          "1 tsp smoked paprika",
+          "1/2 tsp garlic powder"
+        ]
+      },
+      {
+        "group": "Blackberry Dr Pepper glaze",
+        "items": [
+          "12 oz Blackberry Dr Pepper, regular, not diet",
+          "1/2 cup blackberry preserves",
+          "1/4 cup brown sugar",
+          "2 Tbsp ketchup or barbecue sauce",
+          "1 Tbsp apple cider vinegar",
+          "1 Tbsp butter",
+          "1-2 jalapeños, sliced in rings",
+          "1/2 cup fresh or frozen blackberries, whole, for finish",
+          "Pinch of salt, squeeze of lemon optional"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Season cold chicken",
+        "body": "Trim excess skin and fat, pat dry, and rest uncovered in the fridge 1-4 hours if you have time — dry skin crisps. Thin Heinz 57 binder, rub all sides and a little under the skin."
+      },
+      {
+        "title": "On the pit",
+        "body": "Pit at 300-325°F, indirect, with a palm-sized piece of apple, cherry, or pecan. Chicken skin up, cold meat on the pit. Do not flip early; let the skin set 35-45 minutes."
+      },
+      {
+        "title": "Make the glaze",
+        "body": "Simmer Blackberry Dr Pepper, preserves, brown sugar, ketchup, and vinegar 10-12 minutes until syrupy and coating a spoon. Off the heat, stir in butter and jalapeño. Reserve 1/3 cup clean glaze for serving before the brush touches the chicken."
+      },
+      {
+        "title": "Glaze late",
+        "body": "When thighs reach about 160°F, brush on a thin coat, cook 10 minutes, brush again. Sugar burns — glaze late only and watch it."
+      },
+      {
+        "title": "Rest and finish",
+        "body": "Pull thighs at 175°F or better, skin crisp and glaze tacky. Rest 10 minutes. Spoon reserved glaze over, scatter whole blackberries and jalapeño rings."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Pit note",
+        "text": "Regular soda only; diet cooks down thin and bitter. No Blackberry Dr Pepper? Regular Dr Pepper plus extra preserves works."
+      },
+      {
+        "voice": "Sweet and spicy",
+        "text": "Jalapeño rings on top for heat you can pick off, diced in the glaze for heat through every bite."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Too sweet, add vinegar or lemon. Too thin, simmer longer. Too thick, splash of soda."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Serve with Ember Dr Pepper Baked Beans — sweet and spicy plate, beans and chicken talking to each other."
+      }
+    ],
+    "image": "/images/ember-blackberry-dr-pepper-chicken.jpg"
   }
 ]
