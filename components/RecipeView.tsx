@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import CookTimer from "@/components/CookTimer";
+import VoiceCookMode from "@/components/VoiceCookMode";
 import SaveButton from "@/components/SaveButton";
 import ShareButton from "@/components/ShareButton";
 import PrintButton from "@/components/PrintButton";
@@ -108,6 +109,7 @@ export default function RecipeView({ recipe }: { recipe: Recipe }) {
             ))}
           </div>
           <p className="mt-3 text-sm text-subtle">Serves {r.servings}.</p>
+          <div className="mt-5"><VoiceCookMode recipe={r} /></div>
           <h2 className="mt-12 font-display text-3xl italic glow-ember">Ingredients</h2>
           <p className="mt-1 text-sm text-subtle">Check them off as you go.</p>
           <div className="mt-3 print:hidden">
