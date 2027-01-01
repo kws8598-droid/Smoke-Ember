@@ -10,7 +10,8 @@ import type { Milestone } from "@/lib/types";
 
 type Note = { t: number; text: string };
 type TempEntry = { t: number; label: string; value: string };
-type Cooker = { id: string; name: string; hotZones: string; coldZones: string; quirks: string };
+type Cooker = { id: string; name: string; hotZones: string; coldZones: string; quirks: string; kind?: string; fuel?: string; wood?: string; size?: string };
+type ShelfItem = { id: string; name: string; kind: string; notes: string; low: boolean };
 type Cook = {
   id: string;
   name: string;
@@ -25,10 +26,17 @@ type Cook = {
   temps: TempEntry[];
   wraps: Note[];
   done: string[];
+  rating?: number;
+  changed?: string;
+  nextTime?: string;
+  whoAte?: string;
+  photo?: string;
+  cookDate?: string;
 };
 
 const COOKERS_KEY = "ember-cookers";
 const LOG_KEY = "ember-cook-log";
+const SHELF_KEY = "ember-shelf";
 
 function load<T>(key: string, fallback: T): T {
   try {
@@ -81,6 +89,10 @@ function CookersTab() {
   const [hot, setHot] = useState("");
   const [cold, setCold] = useState("");
   const [quirks, setQuirks] = useState("");
+  const [kind, setKind] = useState("");
+  const [fuel, setFuel] = useState("");
+  const [cwood, setCwood] = useState("");
+  const [size, setSize] = useState("");
   useEffect(() => setCookers(load<Cooker[]>(COOKERS_KEY, [])), []);
   const persist = (next: Cooker[]) => {
     setCookers(next);
@@ -91,15 +103,15 @@ function CookersTab() {
     setName("");
     setHot("");
     setCold("");
-    setQuirks("");
+    setQuirks(""); setKind(""); setFuel(""); setCwood(""); setSize("");
   }
   function submit() {
     const n = name.trim();
     if (!n) return;
     if (editing) {
-      persist(cookers.map((c) => (c.id === editing ? { ...c, name: n, hotZones: hot.trim(), coldZones: cold.trim(), quirks: quirks.trim() } : c)));
+      persist(cookers.map((c) => (c.id === editing ? { ...c, name: n, hotZones: hot.trim(), coldZones: cold.trim(), quirks: quirks.trim(), kind: kind.trim(), fuel: fuel.trim(), wood: cwood.trim(), size: size.trim() } : c)));
     } else {
-      persist([...cookers, { id: uid(), name: n, hotZones: hot.trim(), coldZones: cold.trim(), quirks: quirks.trim() }]);
+      persist([...cookers, { id: uid(), name: n, hotZones: hot.trim(), coldZones: cold.trim(), quirks: quirks.trim(), kind: kind.trim(), fuel: fuel.trim(), wood: cwood.trim(), size: size.trim() }]);
     }
     reset();
   }
@@ -108,7 +120,7 @@ function CookersTab() {
     setName(c.name);
     setHot(c.hotZones);
     setCold(c.coldZones);
-    setQuirks(c.quirks);
+    setQuirks(c.quirks); setKind(c.kind ?? ""); setFuel(c.fuel ?? ""); setCwood(c.wood ?? ""); setSize(c.size ?? "");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
   return (
@@ -122,6 +134,12 @@ function CookersTab() {
           <div>
             <label className={labelCls}>Cooker name</label>
             <input value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. My Weber kettle" className={inputCls} />
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div><label className={labelCls}>Type</label><input value={kind} onChange={(e) => setKind(e.target.value)} placeholder="e.g. Offset, kettle, pellet" className={inputCls} /></div>
+            <div><label className={labelCls}>Size</label><input value={size} onChange={(e) => setSize(e.target.value)} placeholder="e.g. 22 inch" className={inputCls} /></div>
+            <div><label className={labelCls}>Fuel</label><input value={fuel} onChange={(e) => setFuel(e.target.value)} placeholder="e.g. B&B Char Logs" className={inputCls} /></div>
+            <div><label className={labelCls}>Wood it likes</label><input value={cwood} onChange={(e) => setCwood(e.target.value)} placeholder="e.g. Hickory, post oak" className={inputCls} /></div>
           </div>
           <div>
             <label className={labelCls}>Hot zones</label>
@@ -157,6 +175,7 @@ function CookersTab() {
                 </button>
               </div>
             </div>
+            {[c.kind, c.size, c.fuel, c.wood].filter(Boolean).length > 0 && <p className="mt-2 text-sm text-parchment/80">{[c.kind, c.size, c.fuel, c.wood].filter(Boolean).join(" · ")}</p>}
             {c.hotZones && <p className="mt-2 text-sm"><span className="text-ember-hot">Hot zones:</span> <span className="text-parchment/90">{c.hotZones}</span></p>}
             {c.coldZones && <p className="mt-1 text-sm"><span className="text-ember-hot">Cold zones:</span> <span className="text-parchment/90">{c.coldZones}</span></p>}
             {c.quirks && <p className="mt-1 text-sm text-parchment/80">{c.quirks}</p>}
@@ -470,6 +489,7 @@ function CooksTab() {
                           ))}
                         </div>
                       )}
+                      <CookExtras cook={c} onUpdate={updateCook} />
                       <button onClick={() => deleteCook(c.id)} className="mt-4 text-sm text-subtle hover:text-cream">Delete this log</button>
                     </div>
                   )}
@@ -483,10 +503,148 @@ function CooksTab() {
   );
 }
 
+
+/* ---------- notebook extras: photo/rating/notes, shelf, backup, share card ---------- */
+
+function CookExtras({ cook, onUpdate }: { cook: Cook; onUpdate: (c: Cook) => void }) {
+  const set = (patch: Partial<Cook>) => onUpdate({ ...cook, ...patch });
+  function onPhoto(file: File | undefined) {
+    if (!file) return;
+    const img = new window.Image();
+    const url = URL.createObjectURL(file);
+    img.onload = () => {
+      const scale = Math.min(1, 900 / Math.max(img.width, img.height));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(img.width * scale); canvas.height = Math.round(img.height * scale);
+      canvas.getContext("2d")?.drawImage(img, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url);
+      set({ photo: canvas.toDataURL("image/jpeg", 0.72) });
+    };
+    img.src = url;
+  }
+  async function shareCard() {
+    const canvas = document.createElement("canvas"); canvas.width = 1080; canvas.height = 1350;
+    const x = canvas.getContext("2d"); if (!x) return;
+    x.fillStyle = "#f3ead8"; x.fillRect(0, 0, 1080, 1350);
+    x.fillStyle = "#2b2118"; x.textAlign = "center";
+    x.font = "600 44px Georgia, serif"; x.fillText("Smoke and Ember Barbecue", 540, 90);
+    let y = 170;
+    if (cook.photo) {
+      await new Promise<void>((resolve) => { const i = new window.Image(); i.onload = () => { x.drawImage(i, 90, y, 900, 620); resolve(); }; i.onerror = () => resolve(); i.src = cook.photo as string; });
+      y += 680;
+    }
+    x.font = "italic 700 72px Georgia, serif"; x.fillText(cook.name.slice(0, 28), 540, y); y += 70;
+    x.font = "40px Georgia, serif";
+    const date = cook.cookDate || new Date(cook.startedAt).toLocaleDateString();
+    x.fillText(date + (cook.rating ? "  ·  " + "★".repeat(cook.rating) : ""), 540, y); y += 64;
+    if (cook.nextTime) { x.font = "italic 38px Georgia, serif"; x.fillText(("Next time: " + cook.nextTime).slice(0, 52), 540, y); y += 60; }
+    x.font = "600 40px Georgia, serif"; x.fillText("smoke-and-ember.com · Pull up a chair", 540, 1280);
+    canvas.toBlob(async (blob) => {
+      if (!blob) return;
+      const file = new File([blob], "smoke-and-ember-cook-card.png", { type: "image/png" });
+      const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean };
+      if (nav.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file], title: cook.name }); return; } catch {} }
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file.name; a.click();
+    }, "image/png");
+  }
+  return (
+    <div className="mt-4 space-y-3 border-t border-white/10 pt-4">
+      {cook.photo && <img src={cook.photo} alt={cook.name} className="max-h-72 w-full rounded-xl object-cover" />}
+      <div className="flex flex-wrap items-center gap-3">
+        <label className={btnGhost + " cursor-pointer"}>📷 {cook.photo ? "Change photo" : "Add photo"}
+          <input type="file" accept="image/*" className="hidden" onChange={(e) => onPhoto(e.target.files?.[0])} />
+        </label>
+        <span aria-label="Rating">{[1,2,3,4,5].map((n) => (
+          <button key={n} onClick={() => set({ rating: n })} className="text-2xl" aria-label={`${n} stars`}>{(cook.rating ?? 0) >= n ? "★" : "☆"}</button>
+        ))}</span>
+        <input type="date" value={cook.cookDate ?? ""} onChange={(e) => set({ cookDate: e.target.value })} className="rounded-xl border border-white/15 bg-ink px-3 py-2 text-cream" aria-label="Cook date" />
+      </div>
+      <div><label className={labelCls}>What I changed</label>
+        <textarea value={cook.changed ?? ""} onChange={(e) => set({ changed: e.target.value })} rows={2} className={inputCls} placeholder="e.g. Less salt, Heinz 57 binder" /></div>
+      <div><label className={labelCls}>Next time</label>
+        <textarea value={cook.nextTime ?? ""} onChange={(e) => set({ nextTime: e.target.value })} rows={2} className={inputCls} placeholder="e.g. Start an hour earlier, wrap in paper" /></div>
+      <div><label className={labelCls}>Who ate it</label>
+        <input value={cook.whoAte ?? ""} onChange={(e) => set({ whoAte: e.target.value })} className={inputCls} placeholder="e.g. Family Sunday" /></div>
+      <button onClick={shareCard} className={btnPrimary}>Share cook card</button>
+      <p className="text-xs text-subtle">Photo and notes stay private on this device unless you share the card.</p>
+    </div>
+  );
+}
+
+function ShelfTab() {
+  const [items, setItems] = useState<ShelfItem[]>([]);
+  const [name, setName] = useState(""); const [kind, setKind] = useState("Rub"); const [notes, setNotes] = useState("");
+  useEffect(() => setItems(load<ShelfItem[]>(SHELF_KEY, [])), []);
+  const persist = (next: ShelfItem[]) => { setItems(next); save(SHELF_KEY, next); };
+  return (
+    <div>
+      <div className="rounded-2xl border border-white/10 bg-bark p-5">
+        <h2 className="font-display text-2xl text-cream">My shelf</h2>
+        <p className="mt-1 text-sm text-parchment/80">Rubs, sauces, charcoal and wood you have on hand — so you don&apos;t buy doubles.</p>
+        <div className="mt-4 grid gap-3 sm:grid-cols-3">
+          <input value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Heath Riles Competition Rub" className={inputCls} aria-label="Shelf item name" />
+          <select value={kind} onChange={(e) => setKind(e.target.value)} className={inputCls} aria-label="Shelf item type">
+            {["Rub","Sauce","Charcoal","Wood","Injection","Other"].map((k) => <option key={k}>{k}</option>)}
+          </select>
+          <input value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="Notes (optional)" className={inputCls} aria-label="Shelf item notes" />
+        </div>
+        <button className={btnPrimary + " mt-3"} onClick={() => { if (!name.trim()) return; persist([{ id: uid(), name: name.trim(), kind, notes: notes.trim(), low: false }, ...items]); setName(""); setNotes(""); }}>Add to shelf</button>
+      </div>
+      <div className="mt-6 space-y-3">
+        {items.length === 0 && <p className="text-subtle">Shelf is empty. Add what you cook with.</p>}
+        {items.map((i) => (
+          <div key={i.id} className="flex items-center gap-3 rounded-2xl border border-white/10 bg-bark p-4">
+            <div className="min-w-0 flex-1">
+              <p className="font-display text-lg text-cream">{i.name} {i.low && <span className="text-sm text-ember-hot">· running low</span>}</p>
+              <p className="text-sm text-parchment/80">{i.kind}{i.notes ? ` · ${i.notes}` : ""}</p>
+            </div>
+            <button className={btnGhost} onClick={() => persist(items.map((x) => x.id === i.id ? { ...x, low: !x.low } : x))}>{i.low ? "Got more" : "Running low"}</button>
+            <button className="text-sm text-subtle hover:text-cream" onClick={() => persist(items.filter((x) => x.id !== i.id))}>Delete</button>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function BackupBar() {
+  const [msg, setMsg] = useState("");
+  function exportBackup() {
+    const data: Record<string, string> = {};
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("ember-")) data[k] = localStorage.getItem(k) ?? ""; }
+    const blob = new Blob([JSON.stringify({ app: "smoke-and-ember", exportedAt: new Date().toISOString(), data }, null, 2)], { type: "application/json" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+    a.download = `smoke-and-ember-my-cooks-backup-${new Date().toISOString().slice(0,10)}.json`; a.click();
+    setMsg("Backup downloaded. Keep it somewhere safe.");
+  }
+  function importBackup(file: File | undefined) {
+    if (!file) return;
+    file.text().then((text) => {
+      try {
+        const parsed = JSON.parse(text) as { data?: Record<string, string> };
+        if (!parsed.data) throw new Error("bad file");
+        if (!confirm("Restore this backup? It replaces My Cooks on this device.")) return;
+        Object.entries(parsed.data).forEach(([k, v]) => { if (k.startsWith("ember-")) localStorage.setItem(k, v); });
+        setMsg("Backup restored. Reloading…"); setTimeout(() => window.location.reload(), 600);
+      } catch { setMsg("That file did not read as a Smoke and Ember backup."); }
+    });
+  }
+  return (
+    <div className="mt-6 flex flex-wrap items-center gap-3 rounded-2xl border border-ink/20 bg-cream p-4">
+      <p className="text-sm font-medium text-ink">Back up My Cooks — clearing browser data can wipe this device copy.</p>
+      <button onClick={exportBackup} className={btnPrimary}>Download backup</button>
+      <label className={btnGhost + " cursor-pointer !text-ink"}>Restore backup
+        <input type="file" accept="application/json" className="hidden" onChange={(e) => importBackup(e.target.files?.[0])} />
+      </label>
+      {msg && <p className="w-full text-sm text-ink/80">{msg}</p>}
+    </div>
+  );
+}
+
 /* ---------- page ---------- */
 
 export default function CooksPage() {
-  const [tab, setTab] = useState<"cooks" | "cookers">("cooks");
+  const [tab, setTab] = useState<"cooks" | "cookers" | "shelf">("cooks");
   return (
     <main className="relative">
       {/* 1940s pitmaster backdrop */}
@@ -503,7 +661,7 @@ export default function CooksPage() {
       <p className="text-xs font-semibold uppercase tracking-[0.22em] text-ink/70">This device</p>
       <h1 className="mt-2 font-display text-5xl italic text-ink">My cooks</h1>
       <p className="mt-3 max-w-2xl font-medium text-ink/80">
-        Your cook notebook — timers, timestamped notes, temps, wraps, and your cooker profiles.
+        Your cook notebook — photos, ratings, notes, temps, your shelf, and your cooker profiles. Private on this device.
         Lives in the browser on this device, not the cloud.
       </p>
       <div className="mt-4 flex flex-wrap gap-2 text-sm">
@@ -518,17 +676,18 @@ export default function CooksPage() {
         </Link>
       </div>
       <div className="mt-6 flex gap-2">
-        {(["cooks", "cookers"] as const).map((t) => (
+        {(["cooks", "cookers", "shelf"] as const).map((t) => (
           <button
             key={t}
             onClick={() => setTab(t)}
             className={`rounded-full px-4 py-2 text-sm ${tab === t ? "bg-ember font-semibold text-ink" : "border border-ink/20 bg-cream font-medium text-ink hover:border-ember"}`}
           >
-            {t === "cooks" ? "Cook log" : "My cookers"}
+            {t === "cooks" ? "Cook log" : t === "cookers" ? "My cookers" : "My shelf"}
           </button>
         ))}
       </div>
-      <div className="mt-6">{tab === "cooks" ? <CooksTab /> : <CookersTab />}</div>
+      <BackupBar />
+      <div className="mt-6">{tab === "cooks" ? <CooksTab /> : tab === "cookers" ? <CookersTab /> : <ShelfTab />}</div>
       <div className="mt-10">
         <BackButton fallback="/" />
       </div>
