@@ -27109,5 +27109,88 @@
       }
     ],
     "image": "/images/ember-new-york-sour.jpg"
+  },
+  {
+    "title": "Ember Cajun Dirty Cabbage",
+    "slug": "ember-cajun-dirty-cabbage",
+    "region": "southern",
+    "protein": "sausage",
+    "difficulty": "easy",
+    "hours": {
+      "min": 0.5,
+      "max": 0.75
+    },
+    "servings": "4-6",
+    "wood": "Pecan or hickory, your pick",
+    "pitTemp": "Hot skillet heat on the smoker or grill",
+    "finish": "Tender cabbage, sausage and beef all through it, served hot from the skillet",
+    "school": null,
+    "summary": "A cast iron skillet of cabbage wilted down with a pound of sliced smoked sausage and a pound of ground beef, Cajun seasoning, and a little smoke. Cabbage for luck, meat for supper.",
+    "story": "Kelly sent this one Jan 1, 2027 — Justin Wilson Southern Products' Cajun Dirty Cabbage for New Year's Day, cabbage for luck. Kelly's picks: sliced smoked sausage plus ground beef, cast iron skillet on the smoker or grill so it picks up smoke, mild-medium heat with cayenne optional at the table. More meat the better — a full pound of each. Stock and seasoning amounts are ranges to taste and adjust.",
+    "ingredients": [
+      {
+        "group": "Meat and cabbage",
+        "items": [
+          "1 lb smoked sausage or andouille, sliced into coins",
+          "1 lb ground beef",
+          "1 medium head green cabbage, chopped",
+          "1 onion, diced",
+          "1 bell pepper, diced",
+          "3 to 4 cloves garlic, minced"
+        ]
+      },
+      {
+        "group": "Seasoning and liquid",
+        "items": [
+          "1/2 to 1 cup chicken stock — cabbage gives off its own liquid, start low",
+          "1 to 2 tablespoons Cajun seasoning (Justin Wilson Original, Tony Chachere's, or Slap Ya Mama)",
+          "1 to 2 teaspoons paprika",
+          "Black pepper to taste",
+          "Cayenne pepper, optional, at the table or a pinch in the skillet",
+          "Salt only after tasting — sausage and Cajun seasoning are salty"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Hot skillet on the smoker or grill",
+        "body": "Set up the smoker or grill for a hot skillet cook, pecan or hickory if you want smoke on it. You want a hot, clean fire so the skillet browns instead of steams."
+      },
+      {
+        "title": "Brown the meat",
+        "body": "Cast iron skillet on the heat. Brown the sliced sausage and ground beef together, breaking the beef up, until the beef is cooked through and the sausage edges color. Drain off most of the grease, leaving a spoonful or two for the vegetables."
+      },
+      {
+        "title": "Vegetables in",
+        "body": "Onion, bell pepper, and garlic into the same skillet. Cook until the onion softens and picks up the browned bits from the meat."
+      },
+      {
+        "title": "Cabbage down",
+        "body": "Cabbage in, in handfuls if the skillet is full — it wilts down fast. Pour in the chicken stock, sprinkle on the Cajun seasoning, paprika, and black pepper, and stir it all together so the meat and seasoning coat the cabbage."
+      },
+      {
+        "title": "Cook till tender",
+        "body": "Cook, stirring now and then and letting the smoke get to it, 15 to 20 minutes, until the cabbage is tender. Taste before adding salt or cayenne."
+      },
+      {
+        "title": "Serve from the skillet",
+        "body": "Serve hot straight from the skillet, cayenne or hot sauce at the table for whoever wants more heat."
+      }
+    ],
+    "proTips": [
+      {
+        "voice": "Pit note",
+        "text": "Cabbage for luck on New Year's Day, but this eats good any cold night."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Do not drown it in stock. Cabbage makes its own liquid, and too much stock steams it instead of letting it pick up smoke and color."
+      },
+      {
+        "voice": "Pit note",
+        "text": "Leftovers reheat well in the same skillet."
+      }
+    ],
+    "image": "/images/ember-cajun-dirty-cabbage.jpg"
   }
 ]
